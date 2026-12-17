@@ -1,0 +1,16 @@
+{
+  "hidden": 4096,
+  "heads": 32,
+  "ffn": 8192,
+  "seed": 5231,
+  "calibration_lengths": [128],
+  "held_out": {
+    "attention_128": {"tokens": 128, "layout": "attention"},
+    "forward_128": {"tokens": 128, "layout": "single"},
+    "two_layers_128": {"tokens": 128, "layout": "stack"},
+    "overlap_128": {"tokens": 128, "layout": "overlap"}
+  },
+  "validation_order": [
+    "attention_128", "forward_128", "two_layers_128", "overlap_128", "forward_128"
+  ]
+}
