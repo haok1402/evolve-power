@@ -1,0 +1,43 @@
+{
+  "job_id": "2088169",
+  "node": "pool1-00575",
+  "uuid": "bcda815d-5e51-41cd-e229-d3ea727cfbc0",
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "seconds_per_phase": 3,
+  "fixture": {
+    "hidden": 4096,
+    "heads": 32,
+    "ffn": 8192,
+    "seed": 5231,
+    "calibration_lengths": [
+      128
+    ],
+    "held_out": {
+      "attention_128": {
+        "tokens": 128,
+        "layout": "attention"
+      },
+      "forward_128": {
+        "tokens": 128,
+        "layout": "single"
+      },
+      "two_layers_128": {
+        "tokens": 128,
+        "layout": "stack"
+      },
+      "overlap_128": {
+        "tokens": 128,
+        "layout": "overlap"
+      }
+    },
+    "validation_order": [
+      "attention_128",
+      "forward_128",
+      "two_layers_128",
+      "overlap_128",
+      "forward_128"
+    ]
+  }
+}

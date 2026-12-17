@@ -84,6 +84,38 @@ does not establish that energy adds under arbitrary overlap and does
 not identify where the two microbatches contended for GPU resources.
 [Predictions and signed errors](runs/transformer-power-2088065/score.json)
 
+## Shorter prefill made composition worse
+
+The 128-token test calibrated the same block shapes on a second H200
+before running its four held-out schedules. Shorter operation times
+gave a wider spread of isolated steady-loop power. Isolated causal
+attention drew about 195 W after accounting for replay duty. End-to-end
+forward periods still ran near the cap.
+
+| Held-out period | Predicted power | Measured power | Predicted board energy | Measured board energy |
+|---|---:|---:|---:|---:|
+| Attention path | 552 W | 677 W | 33.6 mJ | 45.3 mJ |
+| Full forward | 588 W | 701 W | 71.2 mJ | 89.3 mJ |
+| Two data-dependent layers | 588 W | 698 W | 142.4 mJ | 178.5 mJ |
+| Two microbatches on different streams | 700 W | 701 W | 136.7 mJ | 153.7 mJ |
+
+Power shown here is the active-window estimate. The full forward's
+direct measured wall-phase average was 695.6 W. The short-context
+model missed time by 5.0–11.0% and underestimated incremental energy
+by 11.1–29.5%. Even with the measured time supplied, its mean power
+error was 18.0%. These errors exceed the observed baseline variation
+and point to a difference between isolated-operation energy and the
+actual forward context. Possible contributors include reuse, memory
+traffic, and clock behavior. This experiment did not separate them.
+[Short isolated profiles](runs/transformer-power-2088169/profiles.json) · [Short held-out scores](runs/transformer-power-2088169/score.json)
+
+Across all eleven forward schedules, the nominal 700 W cap gave a
+power estimate within 2% on ten cases because the workloads were
+generally near saturation. That shortcut gives no estimate of how
+much work fits into a second, and the experiment provides limited
+evidence for workloads far below the cap.
+[GPU accounting](runs/transformer-power-accounting.psv)
+
 ## Grad-free and training forward
 
 On the same H200, we alternated a grad-free forward and a grad-enabled

@@ -1,0 +1,4 @@
+2088065|power-transformer|COMPLETED|159|billing=1,cpu=2,gres/gpu=1,mem=12G,node=1
+2088131|power-forward-modes|COMPLETED|45|billing=1,cpu=2,gres/gpu=1,mem=12G,node=1
+2088149|power-transformer-short|CANCELLED by 101759|0|
+2088169|power-transformer-short|COMPLETED|111|billing=1,cpu=2,gres/gpu=1,mem=12G,node=1

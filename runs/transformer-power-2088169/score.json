@@ -1,0 +1,223 @@
+{
+  "cases": {
+    "attention_128": {
+      "time_us": 66.81905971111163,
+      "board_w": 668.324706317595,
+      "active_board_w": 677.4638615814608,
+      "active_board_energy_uj": 45267.4982191319,
+      "incremental_energy_uj": 37017.485217461515,
+      "temperature_c": 52,
+      "effective_window_clock_mhz": 1821.8955081572171,
+      "device_duty": 0.9835032078030705,
+      "repeats": 1,
+      "observed_power_range_w": [
+        677.4638615814608,
+        677.4638615814608
+      ],
+      "prediction": {
+        "time_us": 60.98025602504577,
+        "active_board_w": 551.6241302819378,
+        "incremental_energy_uj": 26109.072873350102,
+        "active_board_energy_uj": 33638.18069418577,
+        "cap_model_time_us": 60.98025602504577,
+        "cap_model_board_w": 551.6241302819378,
+        "cap_model_board_energy_uj": 33638.18069418577
+      },
+      "power_with_actual_time_w": 514.2108557583722,
+      "errors_pct": {
+        "uncapped_power": -18.575120893646602,
+        "capped_power": -18.575120893646602,
+        "always_report_cap": 3.3265447349370314,
+        "power_with_actual_time": -24.09767001327472,
+        "incremental_energy": -29.468269602943764,
+        "capped_time": -8.738230845075634,
+        "capped_energy": -25.690214795283516
+      }
+    },
+    "forward_128": {
+      "time_us": 127.41843397909231,
+      "board_w": 695.5779892298675,
+      "active_board_w": 700.8137408165396,
+      "active_board_energy_uj": 89296.61669143233,
+      "incremental_energy_uj": 73564.52256252944,
+      "temperature_c": 54.75,
+      "effective_window_clock_mhz": 1796.6381332069939,
+      "device_duty": 0.9909312988917455,
+      "repeats": 2,
+      "observed_power_range_w": [
+        700.4194926711792,
+        701.2079889619
+      ],
+      "prediction": {
+        "time_us": 121.05183985624365,
+        "active_board_w": 588.3517639722493,
+        "incremental_energy_uj": 56275.03977205524,
+        "active_board_energy_uj": 71221.06351150718,
+        "cap_model_time_us": 121.05183985624365,
+        "cap_model_board_w": 588.3517639722493,
+        "cap_model_board_energy_uj": 71221.06351150718
+      },
+      "power_with_actual_time_w": 565.1233628626574,
+      "errors_pct": {
+        "uncapped_power": -16.047341867649088,
+        "capped_power": -16.047341867649088,
+        "always_report_cap": -0.11611370741554383,
+        "power_with_actual_time": -19.361831832204835,
+        "incremental_energy": -23.502474002707263,
+        "capped_time": -4.996603649903076,
+        "capped_energy": -20.242147854700775
+      }
+    },
+    "two_layers_128": {
+      "time_us": 255.69504021126548,
+      "board_w": 695.3410835427145,
+      "active_board_w": 698.1794847708478,
+      "active_board_energy_uj": 178521.03143316257,
+      "incremental_energy_uj": 146950.88639781158,
+      "temperature_c": 54.5,
+      "effective_window_clock_mhz": 1790.9746814430707,
+      "device_duty": 0.9950611722463618,
+      "repeats": 1,
+      "observed_power_range_w": [
+        698.1794847708478,
+        698.1794847708478
+      ],
+      "prediction": {
+        "time_us": 242.10367971248735,
+        "active_board_w": 588.3517639722492,
+        "incremental_energy_uj": 112550.07954411049,
+        "active_board_energy_uj": 142442.12702301436,
+        "cap_model_time_us": 242.10367971248735,
+        "cap_model_board_w": 588.3517639722492,
+        "cap_model_board_energy_uj": 142442.12702301436
+      },
+      "power_with_actual_time_w": 563.6410642161208,
+      "errors_pct": {
+        "uncapped_power": -15.730585500467065,
+        "capped_power": -15.730585500467065,
+        "always_report_cap": 0.26075175064042,
+        "power_with_actual_time": -19.269890263086776,
+        "incremental_energy": -23.40973075900643,
+        "capped_time": -5.315457228872489,
+        "capped_energy": -20.209890185211023
+      }
+    },
+    "overlap_128": {
+      "time_us": 219.2734314569736,
+      "board_w": 697.7895620486144,
+      "active_board_w": 700.9261809092617,
+      "active_board_energy_uj": 153694.48888600527,
+      "incremental_energy_uj": 126621.24558892722,
+      "temperature_c": 54.0,
+      "effective_window_clock_mhz": 1486.8681681461376,
+      "device_duty": 0.9945682323882703,
+      "repeats": 1,
+      "observed_power_range_w": [
+        700.9261809092617,
+        700.9261809092617
+      ],
+      "prediction": {
+        "time_us": 121.05183985624365,
+        "active_board_w": 1053.235567794523,
+        "incremental_energy_uj": 112550.07954411049,
+        "active_board_energy_uj": 127496.10328356242,
+        "cap_model_time_us": 195.21912359526215,
+        "cap_model_board_w": 700.0,
+        "cap_model_board_energy_uj": 136653.3865166835
+      },
+      "power_with_actual_time_w": 636.7544025441395,
+      "errors_pct": {
+        "uncapped_power": 50.263408113567024,
+        "capped_power": -0.13213672630407736,
+        "always_report_cap": -0.13213672630407736,
+        "power_with_actual_time": -9.155283411139925,
+        "incremental_energy": -11.112800209293816,
+        "capped_time": -10.970005669123417,
+        "capped_energy": -11.08764698906094
+      }
+    }
+  },
+  "metrics": {
+    "uncapped_power": {
+      "mape_pct": 25.154114093832444,
+      "max_abs_error_pct": 50.263408113567024,
+      "within_2_pct": 0
+    },
+    "capped_power": {
+      "mape_pct": 12.621296247016708,
+      "max_abs_error_pct": 18.575120893646602,
+      "within_2_pct": 1
+    },
+    "always_report_cap": {
+      "mape_pct": 0.9588867298242681,
+      "max_abs_error_pct": 3.3265447349370314,
+      "within_2_pct": 3
+    },
+    "power_with_actual_time": {
+      "mape_pct": 17.971168879926562,
+      "max_abs_error_pct": 24.09767001327472,
+      "within_2_pct": 0
+    },
+    "incremental_energy": {
+      "mape_pct": 21.873318643487817,
+      "max_abs_error_pct": 29.468269602943764,
+      "within_2_pct": 0
+    },
+    "capped_time": {
+      "mape_pct": 7.505074348243654,
+      "max_abs_error_pct": 10.970005669123417,
+      "within_2_pct": 0
+    },
+    "capped_energy": {
+      "mape_pct": 19.307474956064063,
+      "max_abs_error_pct": 25.690214795283516,
+      "within_2_pct": 0
+    }
+  },
+  "controls": {
+    "begin": {
+      "time_us": 207.0349532365799,
+      "elapsed_wall_us_per_period": 207.39498135416667,
+      "device_duty": 0.9982640461440484,
+      "board_w": 695.0942329628723,
+      "nvml_w": 692.985,
+      "active_board_w": 696.0882754071392,
+      "incremental_energy_uj": 118552.42019158248,
+      "active_board_energy_uj": 144114.6035474486,
+      "effective_window_clock_mhz": 1375.0563063063064,
+      "temperature_c": 46.0,
+      "samples": 40,
+      "phase_seconds": 3.0161577000000004
+    },
+    "before-validation": {
+      "time_us": 208.82127006848654,
+      "elapsed_wall_us_per_period": 209.15494583333333,
+      "device_duty": 0.9984046479823017,
+      "board_w": 695.9930220508769,
+      "nvml_w": 691.6815,
+      "active_board_w": 696.9078605530136,
+      "incremental_energy_uj": 119746.4483101088,
+      "active_board_energy_uj": 145529.18456139203,
+      "effective_window_clock_mhz": 1369.6712874504137,
+      "temperature_c": 53.0,
+      "samples": 40,
+      "phase_seconds": 3.0133702970000003
+    },
+    "end": {
+      "time_us": 209.7708556700397,
+      "elapsed_wall_us_per_period": 210.1234388724662,
+      "device_duty": 0.9983220186937808,
+      "board_w": 695.4554760917,
+      "nvml_w": 692.3,
+      "active_board_w": 696.4168736579851,
+      "incremental_energy_uj": 120187.98384179469,
+      "active_board_energy_uj": 146087.96349028946,
+      "effective_window_clock_mhz": 1353.19814692535,
+      "temperature_c": 59,
+      "samples": 39,
+      "phase_seconds": 3.003024044
+    }
+  },
+  "idle_power_w": 123.46796014997575,
+  "cap_w": 700.0
+}

@@ -10,3 +10,4 @@ independent-streams-nccl,collective_overlap,1,0,31.2965,31.2965,,0,runs/allreduc
 isolated-activity-trace,per-operation,3,0,4.3835,4.8589,3,0,runs/operation-clock-score.json; 7.5331 pct activity MAPE
 energy-clock-ratio,per-operation,3,0,3.9844,5.1991,3,0,runs/operation-clock-score.json; 3.7125 pct activity MAPE and separate GPC/duty calibrations
 transformer-constant-incremental-energy,transformer-prefill-1024-4096,7,7,0.3681,0.9287,3,0,runs/transformer-power-2088065/score.json; capped power 2.4955 pct MAPE and 5 of 7 within 2 pct
+transformer-constant-incremental-energy,transformer-prefill-128,4,0,7.5051,10.9700,3,0,runs/transformer-power-2088169/score.json; capped power 12.6213 pct MAPE and 1 of 4 within 2 pct

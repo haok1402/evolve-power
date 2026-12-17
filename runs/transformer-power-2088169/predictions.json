@@ -1,0 +1,38 @@
+{
+  "attention_128": {
+    "time_us": 60.98025602504577,
+    "active_board_w": 551.6241302819378,
+    "incremental_energy_uj": 26109.072873350102,
+    "active_board_energy_uj": 33638.18069418577,
+    "cap_model_time_us": 60.98025602504577,
+    "cap_model_board_w": 551.6241302819378,
+    "cap_model_board_energy_uj": 33638.18069418577
+  },
+  "forward_128": {
+    "time_us": 121.05183985624365,
+    "active_board_w": 588.3517639722493,
+    "incremental_energy_uj": 56275.03977205524,
+    "active_board_energy_uj": 71221.06351150718,
+    "cap_model_time_us": 121.05183985624365,
+    "cap_model_board_w": 588.3517639722493,
+    "cap_model_board_energy_uj": 71221.06351150718
+  },
+  "two_layers_128": {
+    "time_us": 242.10367971248735,
+    "active_board_w": 588.3517639722492,
+    "incremental_energy_uj": 112550.07954411049,
+    "active_board_energy_uj": 142442.12702301436,
+    "cap_model_time_us": 242.10367971248735,
+    "cap_model_board_w": 588.3517639722492,
+    "cap_model_board_energy_uj": 142442.12702301436
+  },
+  "overlap_128": {
+    "time_us": 121.05183985624365,
+    "active_board_w": 1053.235567794523,
+    "incremental_energy_uj": 112550.07954411049,
+    "active_board_energy_uj": 127496.10328356242,
+    "cap_model_time_us": 195.21912359526215,
+    "cap_model_board_w": 700.0,
+    "cap_model_board_energy_uj": 136653.3865166835
+  }
+}
