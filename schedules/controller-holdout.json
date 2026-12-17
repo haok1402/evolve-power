@@ -1,0 +1,6 @@
+{
+  "conditioning": "1.5 seconds of repeated random 4096 cubed BF16 GEMMs",
+  "gap_us": [2500, 24000, 42000],
+  "burst_groups": 128,
+  "gemms_per_group": 4
+}
