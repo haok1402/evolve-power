@@ -1,0 +1,223 @@
+{
+  "clustered_dense": {
+    "gemm_clock_from_energy_mhz": 1399.6882241219255,
+    "operations": [
+      {
+        "op": "norm",
+        "active_clock_mhz": null,
+        "activity_us": 30.337,
+        "isolated_activity_us": 30.337,
+        "cycles": null,
+        "non_activity_us": 0.5110001986026766
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1399.6882241219255,
+        "activity_us": 198.0383111626644,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1399.6882241219255,
+        "activity_us": 198.0383111626644,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1399.6882241219255,
+        "activity_us": 198.0383111626644,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1399.6882241219255,
+        "activity_us": 198.0383111626644,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "hbm_copy",
+        "active_clock_mhz": null,
+        "activity_us": 126.561,
+        "isolated_activity_us": 126.561,
+        "cycles": null,
+        "non_activity_us": 0.7070014371871878
+      },
+      {
+        "op": "hbm_copy",
+        "active_clock_mhz": null,
+        "activity_us": 126.561,
+        "isolated_activity_us": 126.561,
+        "cycles": null,
+        "non_activity_us": 0.7070014371871878
+      },
+      {
+        "op": "attention",
+        "active_clock_mhz": 1488.370257328722,
+        "activity_us": 119.62490979532971,
+        "isolated_activity_us": 98.336,
+        "cycles": 178046.15777500003,
+        "non_activity_us": 0.5610026373863235
+      }
+    ],
+    "total_us": 1228.3151634484345,
+    "isolated_total_us": 1219.2290090024471
+  },
+  "alternating_attention": {
+    "gemm_clock_from_energy_mhz": 1552.337909393044,
+    "operations": [
+      {
+        "op": "attention",
+        "active_clock_mhz": 1650.691585344933,
+        "activity_us": 107.86155291256,
+        "isolated_activity_us": 98.336,
+        "cycles": 178046.15777500003,
+        "non_activity_us": 0.5610026373863235
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1552.337909393044,
+        "activity_us": 178.56414533338017,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "norm",
+        "active_clock_mhz": null,
+        "activity_us": 30.337,
+        "isolated_activity_us": 30.337,
+        "cycles": null,
+        "non_activity_us": 0.5110001986026766
+      },
+      {
+        "op": "attention",
+        "active_clock_mhz": 1650.691585344933,
+        "activity_us": 107.86155291256,
+        "isolated_activity_us": 98.336,
+        "cycles": 178046.15777500003,
+        "non_activity_us": 0.5610026373863235
+      },
+      {
+        "op": "elementwise",
+        "active_clock_mhz": null,
+        "activity_us": 24.193,
+        "isolated_activity_us": 24.193,
+        "cycles": null,
+        "non_activity_us": 0.8634999878406511
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1552.337909393044,
+        "activity_us": 178.56414533338017,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "attention",
+        "active_clock_mhz": 1650.691585344933,
+        "activity_us": 107.86155291256,
+        "isolated_activity_us": 98.336,
+        "cycles": 178046.15777500003,
+        "non_activity_us": 0.5610026373863235
+      },
+      {
+        "op": "hbm_copy",
+        "active_clock_mhz": null,
+        "activity_us": 126.561,
+        "isolated_activity_us": 126.561,
+        "cycles": null,
+        "non_activity_us": 0.7070014371871878
+      }
+    ],
+    "total_us": 880.8644605862717,
+    "isolated_total_us": 897.3375111818314
+  },
+  "memory_clustered": {
+    "gemm_clock_from_energy_mhz": 1459.1810099648442,
+    "operations": [
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1459.1810099648442,
+        "activity_us": 189.96402102714683,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "attention",
+        "active_clock_mhz": 1551.6324120344789,
+        "activity_us": 114.74764022333639,
+        "isolated_activity_us": 98.336,
+        "cycles": 178046.15777500003,
+        "non_activity_us": 0.5610026373863235
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1459.1810099648442,
+        "activity_us": 189.96402102714683,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "hbm_copy",
+        "active_clock_mhz": null,
+        "activity_us": 126.561,
+        "isolated_activity_us": 126.561,
+        "cycles": null,
+        "non_activity_us": 0.7070014371871878
+      },
+      {
+        "op": "norm",
+        "active_clock_mhz": null,
+        "activity_us": 30.337,
+        "isolated_activity_us": 30.337,
+        "cycles": null,
+        "non_activity_us": 0.5110001986026766
+      },
+      {
+        "op": "elementwise",
+        "active_clock_mhz": null,
+        "activity_us": 24.193,
+        "isolated_activity_us": 24.193,
+        "cycles": null,
+        "non_activity_us": 0.8634999878406511
+      },
+      {
+        "op": "hbm_copy",
+        "active_clock_mhz": null,
+        "activity_us": 126.561,
+        "isolated_activity_us": 126.561,
+        "cycles": null,
+        "non_activity_us": 0.7070014371871878
+      },
+      {
+        "op": "gemm",
+        "active_clock_mhz": 1459.1810099648442,
+        "activity_us": 189.96402102714683,
+        "isolated_activity_us": 201.089,
+        "cycles": 277191.892059375,
+        "non_activity_us": 7.648000823020936
+      },
+      {
+        "op": "attention",
+        "active_clock_mhz": 1551.6324120344789,
+        "activity_us": 114.74764022333639,
+        "isolated_activity_us": 98.336,
+        "cycles": 178046.15777500003,
+        "non_activity_us": 0.5610026373863235
+      }
+    ],
+    "total_us": 1133.8938543327665,
+    "isolated_total_us": 1134.4455108046532
+  }
+}

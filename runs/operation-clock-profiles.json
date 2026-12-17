@@ -1,0 +1,42 @@
+{
+  "gemm": {
+    "name": "gemm",
+    "activity_us": 201.089,
+    "isolated_clock_mhz": 1377.4899854876114,
+    "activity_cycles": 277191.892059375,
+    "per_call_non_activity_us": 7.648000823020936,
+    "active_clock_ratio_to_gemm": 1.0
+  },
+  "attention": {
+    "name": "attention",
+    "activity_us": 98.336,
+    "isolated_clock_mhz": 1809.40381445647,
+    "activity_cycles": 178046.15777500003,
+    "per_call_non_activity_us": 0.5610026373863235,
+    "active_clock_ratio_to_gemm": 1.0633584191668326
+  },
+  "norm": {
+    "name": "norm",
+    "activity_us": 30.337,
+    "isolated_clock_mhz": 1972.2926470845555,
+    "activity_cycles": 59791.183159374996,
+    "per_call_non_activity_us": 0.5110001986026766,
+    "active_clock_ratio_to_gemm": 1.1474658762299363
+  },
+  "elementwise": {
+    "name": "elementwise",
+    "activity_us": 24.193,
+    "isolated_clock_mhz": 1975.0048035587097,
+    "activity_cycles": 47768.82869856,
+    "per_call_non_activity_us": 0.8634999878406511,
+    "active_clock_ratio_to_gemm": 1.0947989677031043
+  },
+  "hbm_copy": {
+    "name": "hbm_copy",
+    "activity_us": 126.561,
+    "isolated_clock_mhz": 1979.6820970721046,
+    "activity_cycles": 250434.63956875,
+    "per_call_non_activity_us": 0.7070014371871878,
+    "active_clock_ratio_to_gemm": 1.1319066865635814
+  }
+}
