@@ -1,0 +1,21 @@
+{
+  "hidden": 4096,
+  "heads": 32,
+  "ffn": 8192,
+  "seed": 5231,
+  "calibration_lengths": [1024, 4096],
+  "held_out": {
+    "attention_1024": {"tokens": 1024, "layout": "attention"},
+    "forward_1024": {"tokens": 1024, "layout": "single"},
+    "forward_4096": {"tokens": 4096, "layout": "single"},
+    "serial_microbatches": {"tokens": 4096, "layout": "serial"},
+    "interleaved_microbatches": {"tokens": 4096, "layout": "interleaved"},
+    "two_layers": {"tokens": 4096, "layout": "stack"},
+    "overlapped_microbatches": {"tokens": 4096, "layout": "overlap"}
+  },
+  "validation_order": [
+    "attention_1024", "forward_1024", "forward_4096", "serial_microbatches",
+    "interleaved_microbatches", "two_layers", "overlapped_microbatches",
+    "interleaved_microbatches", "serial_microbatches"
+  ]
+}
