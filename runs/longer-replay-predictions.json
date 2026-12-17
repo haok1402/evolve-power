@@ -1,0 +1,342 @@
+{
+  "dense_reordered": {
+    "method": "isolated",
+    "total_us": 1110.5324476957321,
+    "operations": [
+      {
+        "id": "0.0",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 0.0,
+        "end_us": 207.60200172662735,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.1",
+        "op": "elementwise",
+        "stream": 0,
+        "start_us": 207.60200172662735,
+        "end_us": 232.14525170624256,
+        "time_us": 24.54324997961521,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.2",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 232.14525170624256,
+        "end_us": 439.7472534328699,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.3",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 439.7472534328699,
+        "end_us": 647.3492551594973,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.4",
+        "op": "norm",
+        "stream": 0,
+        "start_us": 647.3492551594973,
+        "end_us": 677.8043806552887,
+        "time_us": 30.455125495791435,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.5",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 677.8043806552887,
+        "end_us": 885.406382381916,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.6",
+        "op": "attention",
+        "stream": 0,
+        "start_us": 885.406382381916,
+        "end_us": 983.7572574615479,
+        "time_us": 98.3508750796318,
+        "effective_clock_mhz": 1812.0621760866688
+      },
+      {
+        "id": "0.7",
+        "op": "hbm_copy",
+        "stream": 0,
+        "start_us": 983.7572574615479,
+        "end_us": 1110.5324476957321,
+        "time_us": 126.77519023418427,
+        "effective_clock_mhz": null
+      }
+    ],
+    "effective_clock_mhz": 1397.81320161847,
+    "error_range": null,
+    "assumptions": [
+      "Isolated durations outside measured GEMM clock scaling",
+      "Independent progress on concurrent streams",
+      "Empirical residual range when supplied"
+    ]
+  },
+  "attention_reordered": {
+    "method": "isolated",
+    "total_us": 765.2550041675568,
+    "operations": [
+      {
+        "id": "0.0",
+        "op": "attention",
+        "stream": 0,
+        "start_us": 0.0,
+        "end_us": 98.3508750796318,
+        "time_us": 98.3508750796318,
+        "effective_clock_mhz": 1812.0621760866688
+      },
+      {
+        "id": "0.1",
+        "op": "norm",
+        "stream": 0,
+        "start_us": 98.3508750796318,
+        "end_us": 128.80600057542324,
+        "time_us": 30.455125495791435,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.2",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 128.80600057542324,
+        "end_us": 336.4080023020506,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.3",
+        "op": "attention",
+        "stream": 0,
+        "start_us": 336.4080023020506,
+        "end_us": 434.7588773816824,
+        "time_us": 98.3508750796318,
+        "effective_clock_mhz": 1812.0621760866688
+      },
+      {
+        "id": "0.4",
+        "op": "elementwise",
+        "stream": 0,
+        "start_us": 434.7588773816824,
+        "end_us": 459.3021273612976,
+        "time_us": 24.54324997961521,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.5",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 459.3021273612976,
+        "end_us": 666.904129087925,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.6",
+        "op": "attention",
+        "stream": 0,
+        "start_us": 666.904129087925,
+        "end_us": 765.2550041675568,
+        "time_us": 98.3508750796318,
+        "effective_clock_mhz": 1812.0621760866688
+      }
+    ],
+    "effective_clock_mhz": 1541.2182312019613,
+    "error_range": null,
+    "assumptions": [
+      "Isolated durations outside measured GEMM clock scaling",
+      "Independent progress on concurrent streams",
+      "Empirical residual range when supplied"
+    ]
+  },
+  "copy_reordered": {
+    "method": "isolated",
+    "total_us": 1925.2755343914032,
+    "operations": [
+      {
+        "id": "0.0",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 0.0,
+        "end_us": 207.60200172662735,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "1.0",
+        "op": "h2d",
+        "stream": 1,
+        "start_us": 0.0,
+        "end_us": 608.7775528430939,
+        "time_us": 608.7775528430939,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.1",
+        "op": "norm",
+        "stream": 0,
+        "start_us": 207.60200172662735,
+        "end_us": 238.05712722241879,
+        "time_us": 30.455125495791435,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.2",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 238.05712722241879,
+        "end_us": 445.65912894904613,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.3",
+        "op": "attention",
+        "stream": 0,
+        "start_us": 445.65912894904613,
+        "end_us": 544.0100040286779,
+        "time_us": 98.3508750796318,
+        "effective_clock_mhz": 1812.0621760866688
+      },
+      {
+        "id": "0.4",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 544.0100040286779,
+        "end_us": 751.6120057553053,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "1.1",
+        "op": "d2h",
+        "stream": 1,
+        "start_us": 608.7775528430939,
+        "end_us": 1316.4979815483093,
+        "time_us": 707.7204287052155,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.5",
+        "op": "elementwise",
+        "stream": 0,
+        "start_us": 751.6120057553053,
+        "end_us": 776.1552557349205,
+        "time_us": 24.54324997961521,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "1.2",
+        "op": "h2d",
+        "stream": 1,
+        "start_us": 1316.4979815483093,
+        "end_us": 1925.2755343914032,
+        "time_us": 608.7775528430939,
+        "effective_clock_mhz": null
+      }
+    ],
+    "effective_clock_mhz": null,
+    "error_range": null,
+    "assumptions": [
+      "Isolated durations outside measured GEMM clock scaling",
+      "Independent progress on concurrent streams",
+      "Empirical residual range when supplied"
+    ]
+  },
+  "idle_reordered": {
+    "method": "isolated",
+    "total_us": 8402.930445969105,
+    "operations": [
+      {
+        "id": "0.0",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 0.0,
+        "end_us": 207.60200172662735,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.1",
+        "op": "elementwise",
+        "stream": 0,
+        "start_us": 207.60200172662735,
+        "end_us": 232.14525170624256,
+        "time_us": 24.54324997961521,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.2",
+        "op": "idle",
+        "stream": 0,
+        "start_us": 232.14525170624256,
+        "end_us": 7732.145251706243,
+        "time_us": 7500.0,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.3",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 7732.145251706243,
+        "end_us": 7939.74725343287,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.4",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 7939.74725343287,
+        "end_us": 8147.349255159497,
+        "time_us": 207.60200172662735,
+        "effective_clock_mhz": 1348.7508746648066
+      },
+      {
+        "id": "0.5",
+        "op": "attention",
+        "stream": 0,
+        "start_us": 8147.349255159497,
+        "end_us": 8245.700130239129,
+        "time_us": 98.3508750796318,
+        "effective_clock_mhz": 1812.0621760866688
+      },
+      {
+        "id": "0.6",
+        "op": "norm",
+        "stream": 0,
+        "start_us": 8245.700130239129,
+        "end_us": 8276.15525573492,
+        "time_us": 30.455125495791435,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.7",
+        "op": "hbm_copy",
+        "stream": 0,
+        "start_us": 8276.15525573492,
+        "end_us": 8402.930445969105,
+        "time_us": 126.77519023418427,
+        "effective_clock_mhz": null
+      }
+    ],
+    "effective_clock_mhz": 1411.9369485641855,
+    "error_range": null,
+    "assumptions": [
+      "Isolated durations outside measured GEMM clock scaling",
+      "Independent progress on concurrent streams",
+      "Empirical residual range when supplied"
+    ]
+  }
+}

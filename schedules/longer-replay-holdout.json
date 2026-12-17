@@ -1,0 +1,8 @@
+{
+  "held_out": {
+    "dense_reordered": {"streams": [["gemm", "elementwise", "gemm", "gemm", "norm", "gemm", "attention", "hbm_copy"]]},
+    "attention_reordered": {"streams": [["attention", "norm", "gemm", "attention", "elementwise", "gemm", "attention"]]},
+    "copy_reordered": {"streams": [["gemm", "norm", "gemm", "attention", "gemm", "elementwise"], ["h2d", "d2h", "h2d"]]},
+    "idle_reordered": {"streams": [["gemm", "elementwise", {"idle_us": 7500}, "gemm", "gemm", "attention", "norm", "hbm_copy"]]}
+  }
+}
