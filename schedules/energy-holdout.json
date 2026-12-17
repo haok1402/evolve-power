@@ -1,0 +1,8 @@
+{
+  "held_out": {
+    "dense_memory_mix": {"streams": [["gemm", "hbm_copy", "norm", "gemm", "elementwise", "gemm", "hbm_copy", "gemm"]]},
+    "attention_mix": {"streams": [["attention", "gemm", "attention", "gemm", "norm", "elementwise"]]},
+    "host_overlap": {"streams": [["gemm", "gemm", "attention", "norm", "gemm", "gemm"], ["h2d"]]},
+    "short_idle": {"streams": [["gemm", "norm", "gemm", {"idle_us": 3600}, "gemm", "hbm_copy", "gemm"]]}
+  }
+}
