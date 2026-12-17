@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "measurement_unit": "repeated workload period",
+  "description": "Synthetic open workloads with seeded random buffers. Each named operation has a fixed shape and implementation across schedules. Different streams use separate buffers.",
+  "calibration": {
+    "single_operations": ["gemm", "attention", "norm", "elementwise", "hbm_copy", "h2d", "d2h", "peer", "allreduce"],
+    "serial_pairs": [["gemm", "hbm_copy"], ["attention", "gemm"]],
+    "idle_step_probe_us": [100, 1000, 10000, 59000],
+    "concurrent_pairs": [["gemm", "h2d"], ["gemm", "peer"], ["gemm", "allreduce"]]
+  },
+  "held_out": {
+    "serial_order": {"streams": [["gemm", "norm", "gemm", "hbm_copy", "attention", "elementwise"]]},
+    "transformer": {"streams": [["norm", "gemm", "attention", "gemm", "elementwise", "norm", "gemm", "elementwise", "gemm"]]},
+    "moe": {"streams": [["norm", "gemm", "hbm_copy", "gemm", "gemm", "elementwise", "gemm", "hbm_copy"]]},
+    "microbatch_interleave": {"streams": [["norm", "gemm", "norm", "gemm", "attention", "attention", "gemm", "elementwise", "gemm", "elementwise"]]},
+    "idle_bursts": {"streams": [["gemm", "gemm", {"idle_us": 1700}, "gemm", "attention", {"idle_us": 17000}, "norm", "gemm"]]},
+    "copy_overlap": {"streams": [["gemm", "norm", "attention", "gemm"], ["d2h", "h2d"]]},
+    "peer_overlap": {"streams": [["norm", "gemm", "gemm", "hbm_copy"], ["peer", "peer"]]},
+    "collective_overlap": {"streams": [["gemm", "attention", "gemm", "elementwise"], ["allreduce", "allreduce"]]}
+  }
+}

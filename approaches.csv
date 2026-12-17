@@ -1,0 +1,5 @@
+approach,held_out_set,status,unseen_total_mape_pct,unseen_total_max_error_pct,unseen_op_mape_pct,gpu_seconds_per_new_kernel,gpu_seconds_per_new_schedule,evidence
+isolated,initial,planned,,,,,0,
+energy-balance,initial,planned,,,,,0,
+power-history,initial,planned,,,,,0,
+short-replay,initial,planned,,,,,,
