@@ -1,0 +1,10 @@
+{
+  "job_id": "2087080",
+  "node": "pool1-00619",
+  "uuid": "01539670-05ba-1d47-4cbb-0b9f5b8f9ca8",
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.1+cu132",
+  "delay_ns": 16000,
+  "seed": 749,
+  "seconds_per_phase": 3
+}

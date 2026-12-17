@@ -18,6 +18,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     parser.add_argument("--name", default="serial_order")
+    parser.add_argument("--batches", type=int, default=8)
+    parser.add_argument("--queue", type=int, default=8)
     args = parser.parse_args()
     streams = read_json(Path("schedules/split.json"))["held_out"][args.name]["streams"]
     torch.manual_seed(749)
@@ -31,7 +33,7 @@ def main():
     try:
         untraced = graph.measure_for(queue=8, seconds=2, phase="without-tracing")
         torch.cuda.cudart().cudaProfilerStart()
-        traced = [{"phase": "with-tracing", **graph.measure(8)} for _ in range(8)]
+        traced = [{"phase": "with-tracing", **graph.measure(args.queue)} for _ in range(args.batches)]
         torch.cuda.cudart().cudaProfilerStop()
     finally:
         telemetry.close()

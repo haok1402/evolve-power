@@ -1,0 +1,75 @@
+{
+  "source": "runs/trace-2087169/trace-metadata.json",
+  "cases": {
+    "serial_order": {
+      "name": "serial_order",
+      "periods_per_graph": 8,
+      "operations": [
+        {
+          "op": "gemm",
+          "position": 0,
+          "activity": "nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_TNT",
+          "time_us": 174.784,
+          "clock_mhz": 1626.0079631587848,
+          "clock_cycles": 284398.659,
+          "windows": 24,
+          "full_clock_windows": 24
+        },
+        {
+          "op": "norm",
+          "position": 1,
+          "activity": "vectorized_layer_norm_kernel",
+          "time_us": 30.272,
+          "clock_mhz": 1829.0446740183993,
+          "clock_cycles": 55399.9718,
+          "windows": 24,
+          "full_clock_windows": 24
+        },
+        {
+          "op": "gemm",
+          "position": 2,
+          "activity": "nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_TNT",
+          "time_us": 171.9515,
+          "clock_mhz": 1653.802849795067,
+          "clock_cycles": 284406.4022,
+          "windows": 24,
+          "full_clock_windows": 24
+        },
+        {
+          "op": "hbm_copy",
+          "position": 3,
+          "activity": "memcpy",
+          "time_us": 124.2405,
+          "clock_mhz": 1943.604961710128,
+          "clock_cycles": 241543.28247,
+          "windows": 24,
+          "full_clock_windows": 24
+        },
+        {
+          "op": "attention",
+          "position": 4,
+          "activity": "flash_fwd_kernel",
+          "time_us": 104.497,
+          "clock_mhz": 1847.176576758573,
+          "clock_cycles": 193105.82885877503,
+          "windows": 24,
+          "full_clock_windows": 24
+        },
+        {
+          "op": "elementwise",
+          "position": 5,
+          "activity": "vectorized_elementwise_kernel",
+          "time_us": 23.7925,
+          "clock_mhz": 1805.6026954467516,
+          "clock_cycles": 43023.480599999995,
+          "windows": 24,
+          "full_clock_windows": 24
+        }
+      ],
+      "without_tracing_us": 673.2402443885803,
+      "with_tracing_us": 643.9800262451172,
+      "capture_time_shift_pct": -4.346177815028951,
+      "median_clock_sample_interval_us": 20.0
+    }
+  }
+}

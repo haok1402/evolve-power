@@ -1,0 +1,82 @@
+{
+  "dense-00-off": {
+    "time_us": 208.27800035476685,
+    "power_w": 689.8845,
+    "temperature_c": 60.5,
+    "effective_clock_mhz": 1346.4051296889481,
+    "cycles": 280328.5625,
+    "gpu_seconds": 3.018576985
+  },
+  "dense-01-on": {
+    "time_us": 234.45012420415878,
+    "power_w": 681.018,
+    "temperature_c": 62.0,
+    "effective_clock_mhz": 1533.93151707531,
+    "cycles": 359549.828125,
+    "gpu_seconds": 2.7524022940000004
+  },
+  "dense-02-off": {
+    "time_us": 207.74799585342407,
+    "power_w": 691.5455,
+    "temperature_c": 64.0,
+    "effective_clock_mhz": 1355.5807519724697,
+    "cycles": 281198.4375,
+    "gpu_seconds": 3.015371429
+  },
+  "dense-03-on": {
+    "time_us": 233.69824886322021,
+    "power_w": 681.033,
+    "temperature_c": 66.0,
+    "effective_clock_mhz": 1544.021486599916,
+    "cycles": 359843.875,
+    "gpu_seconds": 3.0241217590000002
+  },
+  "dense-04-off": {
+    "time_us": 208.61725509166718,
+    "power_w": 691.844,
+    "temperature_c": 67.0,
+    "effective_clock_mhz": 1347.1691899025932,
+    "cycles": 281391.46875,
+    "gpu_seconds": 3.023804379
+  },
+  "mixed-00-off": {
+    "time_us": 679.2036056518555,
+    "power_w": 692.807,
+    "temperature_c": 67.0,
+    "effective_clock_mhz": 1574.9063965791909,
+    "cycles": 1066919.45,
+    "gpu_seconds": 3.021700788
+  },
+  "mixed-01-on": {
+    "time_us": 727.072811126709,
+    "power_w": 676.8309999999999,
+    "temperature_c": 68.0,
+    "effective_clock_mhz": 1726.347286057813,
+    "cycles": 1253125.4,
+    "gpu_seconds": 3.0096894950000004
+  },
+  "mixed-02-off": {
+    "time_us": 681.5872192382812,
+    "power_w": 692.168,
+    "temperature_c": 69.0,
+    "effective_clock_mhz": 1564.0474702429901,
+    "cycles": 1066283.4,
+    "gpu_seconds": 3.001156871
+  },
+  "mixed-03-on": {
+    "time_us": 728.108811378479,
+    "power_w": 686.527,
+    "temperature_c": 70.0,
+    "effective_clock_mhz": 1722.1229944804822,
+    "cycles": 1252811.6,
+    "gpu_seconds": 3.018419478
+  },
+  "mixed-04-off": {
+    "time_us": 679.6319961547852,
+    "power_w": 691.801,
+    "temperature_c": 71.0,
+    "effective_clock_mhz": 1570.7361641961554,
+    "cycles": 1069151.1,
+    "gpu_seconds": 3.0020230970000004
+  }
+}
