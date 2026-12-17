@@ -92,3 +92,7 @@ Use Slurm and the provided launch wrapper for GPU measurements.
 
 The [per-operation follow-up](PER-OPERATION.md) describes the hardware
 clock traces and the experimental clock-ratio predictor.
+
+The [transformer forward power study](TRANSFORMER-POWER.md) profiles board
+energy and tests composition for serial, interleaved, and concurrent forward
+schedules. The power-budget CLI accepts new mixtures of profiled operations.

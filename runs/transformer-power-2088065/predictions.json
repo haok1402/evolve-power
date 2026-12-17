@@ -1,0 +1,65 @@
+{
+  "attention_1024": {
+    "time_us": 277.0067165525915,
+    "active_board_w": 637.7735180865936,
+    "incremental_energy_uj": 144211.76926353044,
+    "active_board_energy_uj": 176667.54814936215,
+    "cap_model_time_us": 277.0067165525915,
+    "cap_model_board_w": 637.7735180865936,
+    "cap_model_board_energy_uj": 176667.54814936215
+  },
+  "forward_1024": {
+    "time_us": 507.3060031482672,
+    "active_board_w": 655.1059399836013,
+    "incremental_energy_uj": 272900.14269349625,
+    "active_board_energy_uj": 332339.1760517694,
+    "cap_model_time_us": 507.3060031482672,
+    "cap_model_board_w": 655.1059399836013,
+    "cap_model_board_energy_uj": 332339.1760517694
+  },
+  "forward_4096": {
+    "time_us": 2302.061762753927,
+    "active_board_w": 686.2845029840151,
+    "incremental_energy_uj": 1310145.8616369248,
+    "active_board_energy_uj": 1579869.3126900843,
+    "cap_model_time_us": 2302.061762753927,
+    "cap_model_board_w": 686.2845029840151,
+    "cap_model_board_energy_uj": 1579869.3126900843
+  },
+  "serial_microbatches": {
+    "time_us": 4604.123525507854,
+    "active_board_w": 686.2845029840151,
+    "incremental_energy_uj": 2620291.7232738496,
+    "active_board_energy_uj": 3159738.6253801687,
+    "cap_model_time_us": 4604.123525507854,
+    "cap_model_board_w": 686.2845029840151,
+    "cap_model_board_energy_uj": 3159738.6253801687
+  },
+  "interleaved_microbatches": {
+    "time_us": 4604.123525507854,
+    "active_board_w": 686.2845029840151,
+    "incremental_energy_uj": 2620291.7232738496,
+    "active_board_energy_uj": 3159738.6253801687,
+    "cap_model_time_us": 4604.123525507854,
+    "cap_model_board_w": 686.2845029840151,
+    "cap_model_board_energy_uj": 3159738.6253801687
+  },
+  "two_layers": {
+    "time_us": 4604.123525507854,
+    "active_board_w": 686.2845029840151,
+    "incremental_energy_uj": 2620291.7232738496,
+    "active_board_energy_uj": 3159738.6253801687,
+    "cap_model_time_us": 4604.123525507854,
+    "cap_model_board_w": 686.2845029840151,
+    "cap_model_board_energy_uj": 3159738.6253801687
+  },
+  "overlapped_microbatches": {
+    "time_us": 2302.061762753927,
+    "active_board_w": 1255.402970105251,
+    "incremental_energy_uj": 2620291.7232738496,
+    "active_board_energy_uj": 2890015.1743270094,
+    "cap_model_time_us": 4495.77733026028,
+    "cap_model_board_w": 700.0,
+    "cap_model_board_energy_uj": 3147044.131182196
+  }
+}

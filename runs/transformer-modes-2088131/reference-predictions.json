@@ -1,0 +1,42 @@
+{
+  "inference": {
+    "1024": {
+      "time_us": 507.3060031482672,
+      "active_board_w": 655.1059399836013,
+      "incremental_energy_uj": 272900.14269349625,
+      "active_board_energy_uj": 332339.1760517694,
+      "cap_model_time_us": 507.3060031482672,
+      "cap_model_board_w": 655.1059399836013,
+      "cap_model_board_energy_uj": 332339.1760517694
+    },
+    "4096": {
+      "time_us": 2302.061762753927,
+      "active_board_w": 686.2845029840151,
+      "incremental_energy_uj": 1310145.8616369248,
+      "active_board_energy_uj": 1579869.3126900843,
+      "cap_model_time_us": 2302.061762753927,
+      "cap_model_board_w": 686.2845029840151,
+      "cap_model_board_energy_uj": 1579869.3126900843
+    }
+  },
+  "training_forward": {
+    "1024": {
+      "time_us": 507.3060031482672,
+      "active_board_w": 655.1059399836013,
+      "incremental_energy_uj": 272900.14269349625,
+      "active_board_energy_uj": 332339.1760517694,
+      "cap_model_time_us": 507.3060031482672,
+      "cap_model_board_w": 655.1059399836013,
+      "cap_model_board_energy_uj": 332339.1760517694
+    },
+    "4096": {
+      "time_us": 2302.061762753927,
+      "active_board_w": 686.2845029840151,
+      "incremental_energy_uj": 1310145.8616369248,
+      "active_board_energy_uj": 1579869.3126900843,
+      "cap_model_time_us": 2302.061762753927,
+      "cap_model_board_w": 686.2845029840151,
+      "cap_model_board_energy_uj": 1579869.3126900843
+    }
+  }
+}

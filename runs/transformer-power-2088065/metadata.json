@@ -1,0 +1,60 @@
+{
+  "job_id": "2088065",
+  "node": "pool1-00619",
+  "uuid": "1403d7f8-ad96-9726-053d-772c1e6f7ff1",
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "seconds_per_phase": 3,
+  "fixture": {
+    "hidden": 4096,
+    "heads": 32,
+    "ffn": 8192,
+    "seed": 5231,
+    "calibration_lengths": [
+      1024,
+      4096
+    ],
+    "held_out": {
+      "attention_1024": {
+        "tokens": 1024,
+        "layout": "attention"
+      },
+      "forward_1024": {
+        "tokens": 1024,
+        "layout": "single"
+      },
+      "forward_4096": {
+        "tokens": 4096,
+        "layout": "single"
+      },
+      "serial_microbatches": {
+        "tokens": 4096,
+        "layout": "serial"
+      },
+      "interleaved_microbatches": {
+        "tokens": 4096,
+        "layout": "interleaved"
+      },
+      "two_layers": {
+        "tokens": 4096,
+        "layout": "stack"
+      },
+      "overlapped_microbatches": {
+        "tokens": 4096,
+        "layout": "overlap"
+      }
+    },
+    "validation_order": [
+      "attention_1024",
+      "forward_1024",
+      "forward_4096",
+      "serial_microbatches",
+      "interleaved_microbatches",
+      "two_layers",
+      "overlapped_microbatches",
+      "interleaved_microbatches",
+      "serial_microbatches"
+    ]
+  }
+}
