@@ -1,0 +1,101 @@
+{
+  "source": "runs/duty-2086577",
+  "metadata": {
+    "mode": "duty",
+    "node": "pool1-00684",
+    "pci_bus": "0000:44:00.0",
+    "uuid": "d4e8d1e0-eb76-aea8-bf53-c52a1814036d",
+    "gpu": "NVIDIA H200",
+    "job_id": "2086577",
+    "torch": "2.14.1+cu132",
+    "torch_cuda": "13.2",
+    "seed": 749,
+    "seconds_per_phase": 3.0,
+    "repeats": 2,
+    "operations": [
+      "gemm"
+    ]
+  },
+  "idle_power_w": 127.425,
+  "idle_power_sample_count": 17,
+  "cap_w": 700.0,
+  "gemm": [
+    {
+      "phase": "00-0us",
+      "gap_us": 0,
+      "duty": 0.9867754367319043,
+      "board_power_w": 690.371,
+      "temperature_c": 50.0,
+      "clock_mhz": 1346.986509404278,
+      "time_us": 208.8409960269928,
+      "dynamic_energy_uj": 119141.80164311579,
+      "seconds": 3.001890994
+    },
+    {
+      "phase": "01-400us",
+      "gap_us": 400,
+      "duty": 0.8626791438412825,
+      "board_power_w": 695.215,
+      "temperature_c": 52.0,
+      "clock_mhz": 1428.353348259719,
+      "time_us": 197.1540004014969,
+      "dynamic_energy_uj": 129760.95537619866,
+      "seconds": 3.0031242920000003
+    },
+    {
+      "phase": "02-1800us",
+      "gap_us": 1800,
+      "duty": 0.5974812981362669,
+      "board_power_w": 638.5909999999999,
+      "temperature_c": 52.0,
+      "clock_mhz": 1599.538032000366,
+      "time_us": 177.19799280166626,
+      "dynamic_energy_uj": 151599.03660749993,
+      "seconds": 2.9982090730000004
+    },
+    {
+      "phase": "03-0us",
+      "gap_us": 0,
+      "duty": 0.9870527633584231,
+      "board_power_w": 691.389,
+      "temperature_c": 55.0,
+      "clock_mhz": 1329.6109092856932,
+      "time_us": 211.54600381851196,
+      "dynamic_energy_uj": 120869.25332296644,
+      "seconds": 3.003223407
+    },
+    {
+      "phase": "04-6000us",
+      "gap_us": 6000,
+      "duty": 0.31614713205919953,
+      "board_power_w": 400.7,
+      "temperature_c": 48.0,
+      "clock_mhz": 1602.6502087493193,
+      "time_us": 176.89399421215057,
+      "dynamic_energy_uj": 152905.7244753797,
+      "seconds": 2.9964672890000004
+    },
+    {
+      "phase": "05-10000us",
+      "gap_us": 10000,
+      "duty": 0.21817367490450618,
+      "board_power_w": 318.203,
+      "temperature_c": 46.0,
+      "clock_mhz": 1604.1622888719771,
+      "time_us": 177.35999822616577,
+      "dynamic_energy_uj": 155089.2230989899,
+      "seconds": 2.992456879
+    },
+    {
+      "phase": "06-0us",
+      "gap_us": 0,
+      "duty": 0.9867695721931345,
+      "board_power_w": 690.785,
+      "temperature_c": 57.0,
+      "clock_mhz": 1340.4639175257732,
+      "time_us": 210.06600558757782,
+      "dynamic_energy_uj": 119929.50354640173,
+      "seconds": 3.0026567940000004
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "dense_memory_mix": {
+    "isolated": {
+      "method": "isolated",
+      "total_us": 1138.9567628502846,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 207.60200172662735,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.1",
+          "op": "hbm_copy",
+          "stream": 0,
+          "start_us": 207.60200172662735,
+          "end_us": 334.3771919608116,
+          "time_us": 126.77519023418427,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.2",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 334.3771919608116,
+          "end_us": 364.83231745660305,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.3",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 364.83231745660305,
+          "end_us": 572.4343191832304,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.4",
+          "op": "elementwise",
+          "stream": 0,
+          "start_us": 572.4343191832304,
+          "end_us": 596.9775691628456,
+          "time_us": 24.54324997961521,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.5",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 596.9775691628456,
+          "end_us": 804.579570889473,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.6",
+          "op": "hbm_copy",
+          "stream": 0,
+          "start_us": 804.579570889473,
+          "end_us": 931.3547611236572,
+          "time_us": 126.77519023418427,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.7",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 931.3547611236572,
+          "end_us": 1138.9567628502846,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        }
+      ],
+      "effective_clock_mhz": 1348.7508746648064,
+      "error_range": null,
+      "assumptions": [
+        "Isolated durations outside measured GEMM clock scaling",
+        "Independent progress on concurrent streams",
+        "Empirical residual range when supplied"
+      ]
+    },
+    "energy": {
+      "method": "steady-energy-balance",
+      "total_us": 1123.4831181978989,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 203.7335905635309,
+          "time_us": 203.7335905635309,
+          "effective_clock_mhz": 1374.3604117340628
+        },
+        {
+          "id": "0.1",
+          "op": "hbm_copy",
+          "stream": 0,
+          "start_us": 203.7335905635309,
+          "end_us": 330.5087807977152,
+          "time_us": 126.77519023418427,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.2",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 330.5087807977152,
+          "end_us": 360.9639062935066,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.3",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 360.9639062935066,
+          "end_us": 564.6974968570375,
+          "time_us": 203.7335905635309,
+          "effective_clock_mhz": 1374.3604117340628
+        },
+        {
+          "id": "0.4",
+          "op": "elementwise",
+          "stream": 0,
+          "start_us": 564.6974968570375,
+          "end_us": 589.2407468366528,
+          "time_us": 24.54324997961521,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.5",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 589.2407468366528,
+          "end_us": 792.9743374001837,
+          "time_us": 203.7335905635309,
+          "effective_clock_mhz": 1374.3604117340628
+        },
+        {
+          "id": "0.6",
+          "op": "hbm_copy",
+          "stream": 0,
+          "start_us": 792.9743374001837,
+          "end_us": 919.749527634368,
+          "time_us": 126.77519023418427,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.7",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 919.749527634368,
+          "end_us": 1123.4831181978989,
+          "time_us": 203.7335905635309,
+          "effective_clock_mhz": 1374.3604117340628
+        }
+      ],
+      "effective_clock_mhz": 1374.3604117340628,
+      "error_range": null,
+      "assumptions": [
+        "Linear interpolation of measured GEMM energy in effective clock",
+        "Other operations retain their measured duration and incremental energy",
+        "Concurrent operations make independent progress and add their incremental energy",
+        "A common idle board power is charged once over the period",
+        "Clock history and thermal changes are outside the model"
+      ],
+      "predicted_board_power_w": 699.9950115196548,
+      "gemm_effective_clock_mhz": 1374.3604117340628,
+      "clock_scope": "interpolated inside measured clock range"
+    }
+  },
+  "attention_mix": {
+    "isolated": {
+      "method": "isolated",
+      "total_us": 666.904129087925,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "attention",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 98.3508750796318,
+          "time_us": 98.3508750796318,
+          "effective_clock_mhz": 1812.0621760866688
+        },
+        {
+          "id": "0.1",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 98.3508750796318,
+          "end_us": 305.95287680625916,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.2",
+          "op": "attention",
+          "stream": 0,
+          "start_us": 305.95287680625916,
+          "end_us": 404.30375188589096,
+          "time_us": 98.3508750796318,
+          "effective_clock_mhz": 1812.0621760866688
+        },
+        {
+          "id": "0.3",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 404.30375188589096,
+          "end_us": 611.9057536125183,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.4",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 611.9057536125183,
+          "end_us": 642.3608791083097,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.5",
+          "op": "elementwise",
+          "stream": 0,
+          "start_us": 642.3608791083097,
+          "end_us": 666.904129087925,
+          "time_us": 24.54324997961521,
+          "effective_clock_mhz": null
+        }
+      ],
+      "effective_clock_mhz": 1497.685810020809,
+      "error_range": null,
+      "assumptions": [
+        "Isolated durations outside measured GEMM clock scaling",
+        "Independent progress on concurrent streams",
+        "Empirical residual range when supplied"
+      ]
+    },
+    "energy": {
+      "method": "steady-energy-balance",
+      "total_us": 633.6261676758045,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "attention",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 98.3508750796318,
+          "time_us": 98.3508750796318,
+          "effective_clock_mhz": 1812.0621760866688
+        },
+        {
+          "id": "0.1",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 98.3508750796318,
+          "end_us": 289.3138961001989,
+          "time_us": 190.96302102056708,
+          "effective_clock_mhz": 1466.2701706043727
+        },
+        {
+          "id": "0.2",
+          "op": "attention",
+          "stream": 0,
+          "start_us": 289.3138961001989,
+          "end_us": 387.6647711798307,
+          "time_us": 98.3508750796318,
+          "effective_clock_mhz": 1812.0621760866688
+        },
+        {
+          "id": "0.3",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 387.6647711798307,
+          "end_us": 578.6277922003978,
+          "time_us": 190.96302102056708,
+          "effective_clock_mhz": 1466.2701706043727
+        },
+        {
+          "id": "0.4",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 578.6277922003978,
+          "end_us": 609.0829176961893,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.5",
+          "op": "elementwise",
+          "stream": 0,
+          "start_us": 609.0829176961893,
+          "end_us": 633.6261676758045,
+          "time_us": 24.54324997961521,
+          "effective_clock_mhz": null
+        }
+      ],
+      "effective_clock_mhz": 1583.8205088119305,
+      "error_range": null,
+      "assumptions": [
+        "Linear interpolation of measured GEMM energy in effective clock",
+        "Other operations retain their measured duration and incremental energy",
+        "Concurrent operations make independent progress and add their incremental energy",
+        "A common idle board power is charged once over the period",
+        "Clock history and thermal changes are outside the model"
+      ],
+      "predicted_board_power_w": 699.9972874405784,
+      "gemm_effective_clock_mhz": 1466.2701706043727,
+      "clock_scope": "interpolated inside measured clock range"
+    }
+  },
+  "host_overlap": {
+    "isolated": {
+      "method": "isolated",
+      "total_us": 959.2140074819326,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 207.60200172662735,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "1.0",
+          "op": "h2d",
+          "stream": 1,
+          "start_us": 0.0,
+          "end_us": 608.7775528430939,
+          "time_us": 608.7775528430939,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.1",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 207.60200172662735,
+          "end_us": 415.2040034532547,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.2",
+          "op": "attention",
+          "stream": 0,
+          "start_us": 415.2040034532547,
+          "end_us": 513.5548785328865,
+          "time_us": 98.3508750796318,
+          "effective_clock_mhz": 1812.0621760866688
+        },
+        {
+          "id": "0.3",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 513.5548785328865,
+          "end_us": 544.0100040286779,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.4",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 544.0100040286779,
+          "end_us": 751.6120057553053,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.5",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 751.6120057553053,
+          "end_us": 959.2140074819326,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        }
+      ],
+      "effective_clock_mhz": null,
+      "error_range": null,
+      "assumptions": [
+        "Isolated durations outside measured GEMM clock scaling",
+        "Independent progress on concurrent streams",
+        "Empirical residual range when supplied"
+      ]
+    },
+    "energy": {
+      "method": "steady-energy-balance",
+      "total_us": 945.9726975911265,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 204.2916742539258,
+          "time_us": 204.2916742539258,
+          "effective_clock_mhz": 1370.6059360153909
+        },
+        {
+          "id": "1.0",
+          "op": "h2d",
+          "stream": 1,
+          "start_us": 0.0,
+          "end_us": 608.7775528430939,
+          "time_us": 608.7775528430939,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.1",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 204.2916742539258,
+          "end_us": 408.5833485078516,
+          "time_us": 204.2916742539258,
+          "effective_clock_mhz": 1370.6059360153909
+        },
+        {
+          "id": "0.2",
+          "op": "attention",
+          "stream": 0,
+          "start_us": 408.5833485078516,
+          "end_us": 506.9342235874834,
+          "time_us": 98.3508750796318,
+          "effective_clock_mhz": 1812.0621760866688
+        },
+        {
+          "id": "0.3",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 506.9342235874834,
+          "end_us": 537.3893490832749,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.4",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 537.3893490832749,
+          "end_us": 741.6810233372007,
+          "time_us": 204.2916742539258,
+          "effective_clock_mhz": 1370.6059360153909
+        },
+        {
+          "id": "0.5",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 741.6810233372007,
+          "end_us": 945.9726975911265,
+          "time_us": 204.2916742539258,
+          "effective_clock_mhz": 1370.6059360153909
+        }
+      ],
+      "effective_clock_mhz": null,
+      "error_range": null,
+      "assumptions": [
+        "Linear interpolation of measured GEMM energy in effective clock",
+        "Other operations retain their measured duration and incremental energy",
+        "Concurrent operations make independent progress and add their incremental energy",
+        "A common idle board power is charged once over the period",
+        "Clock history and thermal changes are outside the model"
+      ],
+      "predicted_board_power_w": 699.9988672536297,
+      "gemm_effective_clock_mhz": 1370.6059360153909,
+      "clock_scope": "interpolated inside measured clock range"
+    }
+  },
+  "short_idle": {
+    "isolated": {
+      "method": "isolated",
+      "total_us": 4587.638322636485,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 207.60200172662735,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.1",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 207.60200172662735,
+          "end_us": 238.05712722241879,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.2",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 238.05712722241879,
+          "end_us": 445.65912894904613,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.3",
+          "op": "idle",
+          "stream": 0,
+          "start_us": 445.65912894904613,
+          "end_us": 4045.659128949046,
+          "time_us": 3600.0,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.4",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 4045.659128949046,
+          "end_us": 4253.2611306756735,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        },
+        {
+          "id": "0.5",
+          "op": "hbm_copy",
+          "stream": 0,
+          "start_us": 4253.2611306756735,
+          "end_us": 4380.036320909858,
+          "time_us": 126.77519023418427,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.6",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 4380.036320909858,
+          "end_us": 4587.638322636485,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066
+        }
+      ],
+      "effective_clock_mhz": 1348.7508746648064,
+      "error_range": null,
+      "assumptions": [
+        "Isolated durations outside measured GEMM clock scaling",
+        "Independent progress on concurrent streams",
+        "Empirical residual range when supplied"
+      ]
+    },
+    "energy": {
+      "method": "steady-energy-balance",
+      "total_us": 4455.422470858738,
+      "operations": [
+        {
+          "id": "0.0",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 0.0,
+          "end_us": 174.5480387821905,
+          "time_us": 174.5480387821905,
+          "effective_clock_mhz": 1604.1622888719771
+        },
+        {
+          "id": "0.1",
+          "op": "norm",
+          "stream": 0,
+          "start_us": 174.5480387821905,
+          "end_us": 205.00316427798194,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.2",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 205.00316427798194,
+          "end_us": 379.55120306017244,
+          "time_us": 174.5480387821905,
+          "effective_clock_mhz": 1604.1622888719771
+        },
+        {
+          "id": "0.3",
+          "op": "idle",
+          "stream": 0,
+          "start_us": 379.55120306017244,
+          "end_us": 3979.5512030601726,
+          "time_us": 3600.0,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.4",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 3979.5512030601726,
+          "end_us": 4154.099241842363,
+          "time_us": 174.5480387821905,
+          "effective_clock_mhz": 1604.1622888719771
+        },
+        {
+          "id": "0.5",
+          "op": "hbm_copy",
+          "stream": 0,
+          "start_us": 4154.099241842363,
+          "end_us": 4280.874432076547,
+          "time_us": 126.77519023418427,
+          "effective_clock_mhz": null
+        },
+        {
+          "id": "0.6",
+          "op": "gemm",
+          "stream": 0,
+          "start_us": 4280.874432076547,
+          "end_us": 4455.422470858738,
+          "time_us": 174.5480387821905,
+          "effective_clock_mhz": 1604.1622888719771
+        }
+      ],
+      "effective_clock_mhz": 1604.1622888719771,
+      "error_range": null,
+      "assumptions": [
+        "Linear interpolation of measured GEMM energy in effective clock",
+        "Other operations retain their measured duration and incremental energy",
+        "Concurrent operations make independent progress and add their incremental energy",
+        "A common idle board power is charged once over the period",
+        "Clock history and thermal changes are outside the model"
+      ],
+      "predicted_board_power_w": 284.2121897214618,
+      "gemm_effective_clock_mhz": 1604.1622888719771,
+      "clock_scope": "upper edge of calibrated clock range"
+    }
+  }
+}
