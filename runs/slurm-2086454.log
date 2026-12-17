@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/validate_local.py", line 137, in <module>
+    main()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/validate_local.py", line 131, in main
+    run(args, clock, local, read_json(args.profiles)["kernels"])
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/validate_local.py", line 69, in run
+    rows.extend(baseline.measure_for(queue=4, seconds=1, phase=f"{name}/baseline-before"))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/replay.py", line 86, in measure_for
+    rows.append({"phase": phase, **self.measure(queue)})
+                                   ^^^^^^^^^^^^^^^^^^^
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/replay.py", line 59, in measure
+    self.stream.synchronize()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/cuda/streams.py", line 108, in synchronize
+    super().synchronize()
+torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuStreamSynchronize
+
+
+[W1217 13:42:52.291189527 CUDAEvent.h:57] Warning: CUDA warning: an illegal memory access was encountered (function ~CUDAEvent)
+[W1217 13:42:52.291225611 CUDAEvent.h:57] Warning: CUDA warning: an illegal memory access was encountered (function ~CUDAEvent)
+[W1217 13:42:52.304128775 CachingHostAllocator.cpp:26] Warning: Exception in pinned allocator free(), rethrowing (function free)
+terminate called after throwing an instance of 'c10::AcceleratorError'
+  what():  CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+The CUDA driver logged these messages, which may provide useful details:
+Sticky error detected
+Returning 700 (CUDA_ERROR_ILLEGAL_ADDRESS) from cuEventCreate
+
+
+Exception raised from createEvent at /__w/pytorch/pytorch/c10/cuda/CUDAEvent.h:262 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x9d (0x795ff0d5e60d in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0xc4f4 (0x79601e9564f4 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libc10_cuda.so)
+frame #2: <unknown function> + 0xf31a75 (0x795f667cca75 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #3: <unknown function> + 0xfd1c35 (0x795f6686cc35 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #4: <unknown function> + 0xfcb5ab (0x795f668665ab in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so)
+frame #5: <unknown function> + 0x88d54 (0x795ff0d3cd54 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #6: c10::TensorImpl::~TensorImpl() + 0x9 (0x795ff0d36869 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libc10.so)
+frame #7: <unknown function> + 0x8a3285 (0x795f96156285 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #8: <unknown function> + 0x8a3311 (0x795f96156311 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/lib/libtorch_python.so)
+frame #9: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x59f0c3]
+frame #10: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x579f72]
+frame #11: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x59ef69]
+frame #12: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x5592d1]
+frame #13: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x6107c5]
+frame #14: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x6107d5]
+frame #15: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x6107d5]
+frame #16: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x5738f6]
+frame #17: PyDict_SetItemString + 0x94 (0x574d74 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python)
+frame #18: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x6b8825]
+frame #19: /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python() [0x6b1f82]
+frame #20: Py_FinalizeEx + 0xad (0x6b166d in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python)
+frame #21: Py_RunMain + 0x281 (0x6bd021 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python)
+frame #22: Py_BytesMain + 0x2d (0x6bcc3d in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python)
+frame #23: <unknown function> + 0x2a1ca (0x79601fa001ca in /lib/x86_64-linux-gnu/libc.so.6)
+frame #24: __libc_start_main + 0x8b (0x79601fa0028b in /lib/x86_64-linux-gnu/libc.so.6)
+frame #25: _start + 0x25 (0x657c75 in /scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/../spec-evolve/.venv-cu132/bin/python)
+
+Aborted (core dumped)

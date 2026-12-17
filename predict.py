@@ -64,29 +64,46 @@ def predict(schedule, profiles, *, clock_mhz=None, validation=None):
                 "effective_clock_mhz": frequency,
             })
     total = max(end_times.values(), default=0.0)
-    error_range = None
-    if validation is not None:
-        errors = validation.get("signed_errors_pct", [])
-        if errors:
-            # Error is (prediction / measurement - 1). Invert the observed ratios.
-            lo, hi = min(errors), max(errors)
-            if lo <= -100:
-                raise ValueError("Validation timing ratios must be positive")
-            error_range = {"total_us": [total / (1 + hi / 100), total / (1 + lo / 100)],
-                           "source": "extrema of observed validation residuals",
-                           "validation_count": len(errors)}
     active = [row for row in intervals if row["effective_clock_mhz"] is not None]
     active_time = sum(row["time_us"] for row in active)
-    return {
+    result = {
         "method": "isolated" if clock_mhz is None else "gemm-clock-replay",
         "total_us": total, "operations": sorted(intervals, key=lambda row: row["start_us"]),
         "effective_clock_mhz": sum(row["time_us"] * row["effective_clock_mhz"] for row in active)
         / active_time if active_time and len(schedule["streams"]) == 1 else None,
-        "error_range": error_range,
+        "error_range": None,
         "assumptions": ["Isolated durations outside measured GEMM clock scaling",
                         "Independent progress on concurrent streams",
                         "Empirical residual range when supplied"],
     }
+
+    return attach_error_range(result, validation)
+
+
+def observed_interval(estimate, errors):
+    if not errors:
+        return None
+    lo, hi = min(0, *errors), max(0, *errors)
+    if lo <= -100:
+        raise ValueError("Validation timing ratios must be positive")
+    return [estimate / (1 + hi / 100), estimate / (1 + lo / 100)]
+
+
+def attach_error_range(result, validation):
+    if validation is None:
+        return result
+    if validation.get("method") != result["method"]:
+        raise ValueError("Validation residuals must match the prediction method")
+    errors = validation.get("signed_errors_pct", [])
+    result["error_range"] = {
+        "total_us": observed_interval(result["total_us"], errors),
+        "source": "envelope of observed validation errors",
+        "validation_count": len(errors), "scope": validation.get("scope"),
+    }
+    for row in result["operations"]:
+        op_errors = validation.get("operation_signed_errors_pct", {}).get(row["op"], [])
+        row["observed_time_range_us"] = observed_interval(row["time_us"], op_errors)
+    return result
 
 
 def main():
@@ -94,7 +111,9 @@ def main():
     parser.add_argument("schedule", type=Path)
     parser.add_argument("profiles", type=Path)
     parser.add_argument("--name", help="Entry in a frozen schedule split")
-    parser.add_argument("--clock-mhz", type=float, help="Effective clock measured in a short replay")
+    clocks = parser.add_mutually_exclusive_group()
+    clocks.add_argument("--clock-mhz", type=float, help="Effective clock measured in a short replay")
+    clocks.add_argument("--energy-profile", type=Path, help="Measured free-clock duty profile")
     parser.add_argument("--validation", type=Path, help="Residual file from previously validated schedules")
     args = parser.parse_args()
     schedule = read_json(args.schedule)
@@ -102,8 +121,14 @@ def main():
         schedule = schedule["held_out"][args.name]
     validation = read_json(args.validation) if args.validation else None
     try:
-        result = predict(schedule, read_json(args.profiles)["kernels"],
-                         clock_mhz=args.clock_mhz, validation=validation)
+        profiles = read_json(args.profiles)["kernels"]
+        if args.energy_profile:
+            from energy import energy_prediction
+            result = attach_error_range(
+                energy_prediction(schedule, profiles, read_json(args.energy_profile)), validation,
+            )
+        else:
+            result = predict(schedule, profiles, clock_mhz=args.clock_mhz, validation=validation)
     except ValueError as error:
         parser.error(str(error))
     print(json.dumps(result, indent=2))

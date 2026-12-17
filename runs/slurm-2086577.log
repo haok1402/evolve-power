@@ -1,0 +1,1 @@
+{"mode": "duty", "node": "pool1-00684", "pci_bus": "0000:44:00.0", "uuid": "d4e8d1e0-eb76-aea8-bf53-c52a1814036d", "gpu": "NVIDIA H200", "job_id": "2086577", "torch": "2.14.1+cu132", "torch_cuda": "13.2", "seed": 749, "seconds_per_phase": 3.0, "repeats": 2, "operations": ["gemm"]}

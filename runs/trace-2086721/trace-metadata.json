@@ -1,0 +1,16 @@
+{
+  "name": "serial_order",
+  "periods_per_graph": 8,
+  "operations": [
+    [
+      "gemm",
+      "norm",
+      "gemm",
+      "hbm_copy",
+      "attention",
+      "elementwise"
+    ]
+  ],
+  "without_tracing_us": 666.8624877929688,
+  "with_tracing_us": 669.1587567329407
+}

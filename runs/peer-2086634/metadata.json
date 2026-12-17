@@ -1,0 +1,13 @@
+{
+  "variant": "peer",
+  "rank": 0,
+  "node": "pool1-00198",
+  "gpu": "NVIDIA H200",
+  "uuid": "1558eb2f-e22e-0a34-b6cd-8475e3d21256",
+  "pci_bus": "0000:0F:00.0",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "payload_bytes": 67108864,
+  "requested_nccl_algorithm": null,
+  "job_id": "2086634"
+}

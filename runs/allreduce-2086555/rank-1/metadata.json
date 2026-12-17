@@ -1,0 +1,13 @@
+{
+  "variant": "allreduce",
+  "rank": 1,
+  "node": "pool1-00081",
+  "gpu": "NVIDIA H200",
+  "uuid": "f7be3144-d0ac-bc9c-054e-b097482ecc9b",
+  "pci_bus": "0000:44:00.0",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "payload_bytes": 67108864,
+  "requested_nccl_algorithm": "Ring",
+  "job_id": "2086555"
+}

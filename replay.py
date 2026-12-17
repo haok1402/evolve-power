@@ -8,6 +8,8 @@ import torch
 
 class Replay:
     def __init__(self, clock, streams, periods_per_graph, *, instrument=False):
+        # Captured kernels keep pointers, so retain the closures that own their buffers.
+        self.operations = streams
         self.stream = torch.cuda.Stream()
         self.workers = [self.stream, *(torch.cuda.Stream() for _ in streams[1:])]
         self.periods_per_graph = periods_per_graph
@@ -93,6 +95,6 @@ def external_event():
 
 def write_rows(path, rows):
     with path.open("w") as file:
-        writer = csv.DictWriter(file, list(rows[0]))
+        writer = csv.DictWriter(file, list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)

@@ -1,0 +1,136 @@
+{
+  "source": "runs/validation-2086523",
+  "schedules": {
+    "serial_order": {
+      "actual_us": 672.7715134620667,
+      "predictions_us": {
+        "isolated": 695.3284442424774,
+        "short-replay": 662.6614928245544,
+        "gemm-clock-replay": 624.1680277084517
+      },
+      "signed_errors_pct": {
+        "isolated": 3.3528367847106555,
+        "short-replay": -1.5027420803663705,
+        "gemm-clock-replay": -7.224367378978713
+      },
+      "short_replay_gpu_seconds": 0.5165212570000001,
+      "instrumented_period_difference_pct": 9.469557330835654
+    },
+    "transformer": {
+      "actual_us": 1029.392957687378,
+      "predictions_us": {
+        "isolated": 1038.7556329369545,
+        "short-replay": 1020.5659866333008,
+        "gemm-clock-replay": 971.5206998028596
+      },
+      "signed_errors_pct": {
+        "isolated": 0.9095336411287125,
+        "short-replay": -0.8574928542262161,
+        "gemm-clock-replay": -5.621979191943716
+      },
+      "short_replay_gpu_seconds": 0.526359978,
+      "instrumented_period_difference_pct": 6.849763536901521
+    },
+    "moe": {
+      "actual_us": 1112.2570037841797,
+      "predictions_us": {
+        "isolated": 1138.9567628502846,
+        "short-replay": 1088.9170169830322,
+        "gemm-clock-replay": 1053.6389870176945
+      },
+      "signed_errors_pct": {
+        "isolated": 2.400502669370974,
+        "short-replay": -2.0984346892614636,
+        "gemm-clock-replay": -5.270186347854122
+      },
+      "short_replay_gpu_seconds": 0.524717694,
+      "instrumented_period_difference_pct": 10.011984624697545
+    },
+    "microbatch_interleave": {
+      "actual_us": 1123.7950325012207,
+      "predictions_us": {
+        "isolated": 1137.1065080165863,
+        "short-replay": 1114.4975423812866,
+        "gemm-clock-replay": 1050.3398816887689
+      },
+      "signed_errors_pct": {
+        "isolated": 1.184510976680353,
+        "short-replay": -0.8273297043537187,
+        "gemm-clock-replay": -6.536347704702283
+      },
+      "short_replay_gpu_seconds": 0.5023709190000001,
+      "instrumented_period_difference_pct": 7.618205263222655
+    },
+    "idle_bursts": {
+      "actual_us": 19751.216,
+      "predictions_us": {
+        "isolated": 19659.214007481933,
+        "short-replay": 19760.944
+      },
+      "signed_errors_pct": {
+        "isolated": -0.4658041941218549,
+        "short-replay": 0.04925266373472237
+      },
+      "short_replay_gpu_seconds": 0.515994485,
+      "instrumented_period_difference_pct": null
+    },
+    "copy_overlap": {
+      "actual_us": 1331.7275047302246,
+      "predictions_us": {
+        "isolated": 1316.4979815483093,
+        "short-replay": 1331.1294913291931
+      },
+      "signed_errors_pct": {
+        "isolated": -1.1435915476567748,
+        "short-replay": -0.04490508748279387
+      },
+      "short_replay_gpu_seconds": 0.512117245,
+      "instrumented_period_difference_pct": 3.0529103939187285
+    }
+  },
+  "methods": {
+    "gemm-clock-replay": {
+      "method": "gemm-clock-replay",
+      "signed_errors_pct": [
+        -7.224367378978713,
+        -5.621979191943716,
+        -5.270186347854122,
+        -6.536347704702283
+      ],
+      "cases": 4,
+      "mape_pct": 6.163220155869709,
+      "max_error_pct": 7.224367378978713,
+      "within_2_pct": 0
+    },
+    "isolated": {
+      "method": "isolated",
+      "signed_errors_pct": [
+        3.3528367847106555,
+        0.9095336411287125,
+        2.400502669370974,
+        1.184510976680353,
+        -0.4658041941218549,
+        -1.1435915476567748
+      ],
+      "cases": 6,
+      "mape_pct": 1.5761299689448875,
+      "max_error_pct": 3.3528367847106555,
+      "within_2_pct": 4
+    },
+    "short-replay": {
+      "method": "short-replay",
+      "signed_errors_pct": [
+        -1.5027420803663705,
+        -0.8574928542262161,
+        -2.0984346892614636,
+        -0.8273297043537187,
+        0.04925266373472237,
+        -0.04490508748279387
+      ],
+      "cases": 6,
+      "mape_pct": 0.8966928465708809,
+      "max_error_pct": 2.0984346892614636,
+      "within_2_pct": 5
+    }
+  }
+}

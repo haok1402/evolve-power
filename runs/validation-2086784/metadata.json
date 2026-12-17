@@ -1,0 +1,16 @@
+{
+  "gpu": "NVIDIA H200",
+  "uuid": "972fc882-70d9-58d7-d543-0fa2c66362ff",
+  "pci_bus": "0000:D8:00.0",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "seed": 749,
+  "validation_seconds": 5.0,
+  "short_seconds": 1.5,
+  "schedules": [
+    "dense_reordered",
+    "attention_reordered",
+    "copy_reordered",
+    "idle_reordered"
+  ]
+}

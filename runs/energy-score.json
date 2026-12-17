@@ -1,0 +1,121 @@
+{
+  "source": "runs/validation-2086701",
+  "schedules": {
+    "dense_memory_mix": {
+      "actual_us": 1104.5697331428528,
+      "predictions_us": {
+        "isolated": 1138.9567628502846,
+        "steady-energy-balance": 1123.4831181978989,
+        "short-replay": 1092.216968536377,
+        "gemm-clock-replay": 1065.2520696364925
+      },
+      "signed_errors_pct": {
+        "isolated": 3.1131605978003574,
+        "steady-energy-balance": 1.7122852896966023,
+        "short-replay": -1.1183327078253646,
+        "gemm-clock-replay": -3.5595456155121163
+      },
+      "short_replay_gpu_seconds": 0.527362263,
+      "instrumented_period_difference_pct": 9.615891338068128
+    },
+    "attention_mix": {
+      "actual_us": 654.6140015125275,
+      "predictions_us": {
+        "isolated": 666.904129087925,
+        "steady-energy-balance": 633.6261676758045,
+        "short-replay": 654.5344889163971,
+        "gemm-clock-replay": 604.0319413925106
+      },
+      "signed_errors_pct": {
+        "isolated": 1.8774617632681734,
+        "steady-energy-balance": -3.2061388525496337,
+        "short-replay": -0.012146485707098531,
+        "gemm-clock-replay": -7.7270055335119325
+      },
+      "short_replay_gpu_seconds": 0.5115537560000001,
+      "instrumented_period_difference_pct": 9.792949311048883
+    },
+    "host_overlap": {
+      "actual_us": 965.0154709815979,
+      "predictions_us": {
+        "isolated": 959.2140074819326,
+        "steady-energy-balance": 945.9726975911265,
+        "short-replay": 946.6469883918762
+      },
+      "signed_errors_pct": {
+        "isolated": -0.601178289272819,
+        "steady-energy-balance": -1.9733127564370956,
+        "short-replay": -1.9034391822793872
+      },
+      "short_replay_gpu_seconds": 0.519979288,
+      "instrumented_period_difference_pct": 9.81627054713654
+    },
+    "short_idle": {
+      "actual_us": 4559.232,
+      "predictions_us": {
+        "isolated": 4587.638322636485,
+        "steady-energy-balance": 4455.422470858738,
+        "short-replay": 4566.912
+      },
+      "signed_errors_pct": {
+        "isolated": 0.6230506066917663,
+        "steady-energy-balance": -2.2769082411524977,
+        "short-replay": 0.16844942306073474
+      },
+      "short_replay_gpu_seconds": 0.504270328,
+      "instrumented_period_difference_pct": null
+    }
+  },
+  "methods": {
+    "gemm-clock-replay": {
+      "method": "gemm-clock-replay",
+      "signed_errors_pct": [
+        -3.5595456155121163,
+        -7.7270055335119325
+      ],
+      "cases": 2,
+      "mape_pct": 5.643275574512025,
+      "max_error_pct": 7.7270055335119325,
+      "within_2_pct": 0
+    },
+    "isolated": {
+      "method": "isolated",
+      "signed_errors_pct": [
+        3.1131605978003574,
+        1.8774617632681734,
+        -0.601178289272819,
+        0.6230506066917663
+      ],
+      "cases": 4,
+      "mape_pct": 1.553712814258279,
+      "max_error_pct": 3.1131605978003574,
+      "within_2_pct": 3
+    },
+    "short-replay": {
+      "method": "short-replay",
+      "signed_errors_pct": [
+        -1.1183327078253646,
+        -0.012146485707098531,
+        -1.9034391822793872,
+        0.16844942306073474
+      ],
+      "cases": 4,
+      "mape_pct": 0.8005919497181463,
+      "max_error_pct": 1.9034391822793872,
+      "within_2_pct": 4
+    },
+    "steady-energy-balance": {
+      "method": "steady-energy-balance",
+      "signed_errors_pct": [
+        1.7122852896966023,
+        -3.2061388525496337,
+        -1.9733127564370956,
+        -2.2769082411524977
+      ],
+      "cases": 4,
+      "mape_pct": 2.2921612849589574,
+      "max_error_pct": 3.2061388525496337,
+      "within_2_pct": 2
+    }
+  }
+}

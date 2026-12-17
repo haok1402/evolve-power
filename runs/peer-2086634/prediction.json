@@ -1,0 +1,69 @@
+{
+  "schedule": "peer_overlap",
+  "method": "isolated",
+  "total_us": 572.4343191832304,
+  "operations": [
+    {
+      "id": "0.0",
+      "op": "norm",
+      "stream": 0,
+      "start_us": 0.0,
+      "end_us": 30.455125495791435,
+      "time_us": 30.455125495791435,
+      "effective_clock_mhz": null
+    },
+    {
+      "id": "1.0",
+      "op": "peer",
+      "stream": 1,
+      "start_us": 0.0,
+      "end_us": 171.98000103235245,
+      "time_us": 171.98000103235245,
+      "effective_clock_mhz": null
+    },
+    {
+      "id": "0.1",
+      "op": "gemm",
+      "stream": 0,
+      "start_us": 30.455125495791435,
+      "end_us": 238.05712722241879,
+      "time_us": 207.60200172662735,
+      "effective_clock_mhz": 1348.7508746648066
+    },
+    {
+      "id": "1.1",
+      "op": "peer",
+      "stream": 1,
+      "start_us": 171.98000103235245,
+      "end_us": 343.9600020647049,
+      "time_us": 171.98000103235245,
+      "effective_clock_mhz": null
+    },
+    {
+      "id": "0.2",
+      "op": "gemm",
+      "stream": 0,
+      "start_us": 238.05712722241879,
+      "end_us": 445.65912894904613,
+      "time_us": 207.60200172662735,
+      "effective_clock_mhz": 1348.7508746648066
+    },
+    {
+      "id": "0.3",
+      "op": "hbm_copy",
+      "stream": 0,
+      "start_us": 445.65912894904613,
+      "end_us": 572.4343191832304,
+      "time_us": 126.77519023418427,
+      "effective_clock_mhz": null
+    }
+  ],
+  "effective_clock_mhz": null,
+  "error_range": null,
+  "assumptions": [
+    "Isolated durations outside measured GEMM clock scaling",
+    "Independent progress on concurrent streams",
+    "Empirical residual range when supplied"
+  ],
+  "traffic_profile_gpu_seconds_one_rank": 1.588879906
+}

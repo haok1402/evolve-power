@@ -1,0 +1,39 @@
+pool1-00081:150984:150984 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+pool1-00081:150984:150984 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+pool1-00081:150984:150984 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+pool1-00081:150984:150984 [0] NCCL INFO   Algorithm   |                            Tree                  |                            Ring                  |                   CollNetDirect                  |
+pool1-00081:150984:150984 [0] NCCL INFO   Protocol    |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |
+pool1-00081:150984:150984 [0] NCCL INFO  Max NThreads |            512 |            640 |            512 |            512 |            640 |            512 |              0 |              0 |            640 |
+pool1-00081:150984:150984 [0] NCCL INFO     Broadcast |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     7.2/ 141.0 |    15.9/ 331.2 |    11.8/ 360.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO        Reduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     7.2/ 141.0 |    15.9/ 331.2 |    11.8/ 360.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO     AllGather |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     7.2/ 282.0 |    15.9/ 662.4 |    11.8/ 720.0 |     0.8/   0.0 |     0.8/   0.0 |    39.2/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO ReduceScatter |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     7.2/ 282.0 |    15.9/ 662.4 |    11.8/ 720.0 |     0.8/   0.0 |     0.8/   0.0 |    39.2/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO     AllReduce |     8.0/   0.0 |    16.5/   0.0 |    16.4/   0.0 |     7.8/ 141.0 |    17.8/ 331.2 |    15.2/ 360.0 |     0.8/   0.0 |     0.8/   0.0 |    39.2/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO   Algorithm   |                    CollNetChain                  |                            NVLS                  |                        NVLSTree                  |
+pool1-00081:150984:150984 [0] NCCL INFO   Protocol    |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |
+pool1-00081:150984:150984 [0] NCCL INFO  Max NThreads |              0 |              0 |            640 |              0 |              0 |            640 |              0 |              0 |            640 |
+pool1-00081:150984:150984 [0] NCCL INFO     Broadcast |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO        Reduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO     AllGather |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO ReduceScatter |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO     AllReduce |     0.0/   0.0 |     0.0/   0.0 |    35.6/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO   Algorithm   |                             PAT                  |
+pool1-00081:150984:150984 [0] NCCL INFO   Protocol    |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |             LL |          LL128 |         Simple |
+pool1-00081:150984:150984 [0] NCCL INFO  Max NThreads |              0 |              0 |              0 |
+pool1-00081:150984:150984 [0] NCCL INFO     Broadcast |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO        Reduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO     AllGather |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO ReduceScatter |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO     AllReduce |     0.0/   0.0 |     0.0/   0.0 |     0.0/   0.0 |
+pool1-00081:150984:150984 [0] NCCL INFO AllReduce: opCount 0 sendbuff 0x7d5000000000 recvbuff 0x7d4ffc000000 count 33554432 datatype 9 op 0 root 0 comm 0x36012a60 [nranks=2] stream 0x4860dba0
+
+[2026-12-17 13:45:00] pool1-00081:150984:150984 [0] transport/p2p.cc:290 (ncclP2pImportShareableBuffer) NCCL WARN Cuda failure 101 'invalid device ordinal'
+pool1-00081:150984:150984 [0] NCCL INFO transport/p2p.cc:382 (p2pMap) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO transport/p2p.cc:543 (p2pSendConnect) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO transport.cc:246 (ncclTransportP2pSetup) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO transport/generic.cc:28 (ncclTransportRingConnect) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO group.cc:153 (ncclCollPreconnect) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO group.cc:220 (ncclCollPreconnectFunc) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO group.cc:678 (groupLaunch) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO group.cc:862 (ncclGroupEndInternal) -> 1
+pool1-00081:150984:150984 [0] NCCL INFO enqueue.cc:3164 (ncclEnqueueCheck) -> 1

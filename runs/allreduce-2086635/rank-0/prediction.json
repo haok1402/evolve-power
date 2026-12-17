@@ -1,0 +1,69 @@
+{
+  "schedule": "collective_overlap",
+  "method": "isolated",
+  "total_us": 538.0981285125017,
+  "operations": [
+    {
+      "id": "0.0",
+      "op": "gemm",
+      "stream": 0,
+      "start_us": 0.0,
+      "end_us": 207.60200172662735,
+      "time_us": 207.60200172662735,
+      "effective_clock_mhz": 1348.7508746648066
+    },
+    {
+      "id": "1.0",
+      "op": "allreduce",
+      "stream": 1,
+      "start_us": 0.0,
+      "end_us": 243.80899965763092,
+      "time_us": 243.80899965763092,
+      "effective_clock_mhz": null
+    },
+    {
+      "id": "0.1",
+      "op": "attention",
+      "stream": 0,
+      "start_us": 207.60200172662735,
+      "end_us": 305.95287680625916,
+      "time_us": 98.3508750796318,
+      "effective_clock_mhz": 1812.0621760866688
+    },
+    {
+      "id": "1.1",
+      "op": "allreduce",
+      "stream": 1,
+      "start_us": 243.80899965763092,
+      "end_us": 487.61799931526184,
+      "time_us": 243.80899965763092,
+      "effective_clock_mhz": null
+    },
+    {
+      "id": "0.2",
+      "op": "gemm",
+      "stream": 0,
+      "start_us": 305.95287680625916,
+      "end_us": 513.5548785328865,
+      "time_us": 207.60200172662735,
+      "effective_clock_mhz": 1348.7508746648066
+    },
+    {
+      "id": "0.3",
+      "op": "elementwise",
+      "stream": 0,
+      "start_us": 513.5548785328865,
+      "end_us": 538.0981285125017,
+      "time_us": 24.54324997961521,
+      "effective_clock_mhz": null
+    }
+  ],
+  "effective_clock_mhz": null,
+  "error_range": null,
+  "assumptions": [
+    "Isolated durations outside measured GEMM clock scaling",
+    "Independent progress on concurrent streams",
+    "Empirical residual range when supplied"
+  ],
+  "traffic_profile_gpu_seconds_one_rank": 2.255203299
+}

@@ -64,10 +64,19 @@ def summarize(path):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("runs", nargs="+", type=Path)
+    parser.add_argument("--ignore-incomplete", action="store_true")
     args = parser.parse_args()
-    runs = [summarize(path) for path in args.runs]
+    incomplete = [
+        path for path in args.runs
+        if not all((path / name).is_file() for name in ("metadata.json", "timing.csv", "telemetry.csv"))
+    ]
+    if incomplete and not args.ignore_incomplete:
+        parser.error(f"Incomplete run directories: {', '.join(map(str, incomplete))}")
+    runs = [summarize(path) for path in args.runs if path not in incomplete]
+    if not runs:
+        parser.error("No complete measurements")
     print(json.dumps({
-        "runs": runs,
+        "runs": runs, "excluded_incomplete_runs": [str(path) for path in incomplete],
         "between_run_median_span_pct": span([run["settled_event_us"] for run in runs]),
     }, indent=2))
 

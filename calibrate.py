@@ -75,8 +75,8 @@ class Burst:
 
 def idle(args, clock, operations):
     load = Replay(clock, [[operations["gemm"]]], 48)
-    burst = Burst(clock, operations["gemm"])
-    gaps_us = [0, 100, 1000, 0, 10000, 59000, 0]
+    burst = Burst(clock, operations["gemm"], groups=args.burst_groups)
+    gaps_us = args.gaps_us
     rows = []
     for trial in range(args.repeats):
         for index, gap_us in enumerate(gaps_us):
@@ -92,16 +92,51 @@ def idle(args, clock, operations):
     return rows
 
 
+def duty(args, clock, operations):
+    graph = Replay(clock, [[operations["gemm"]]], 16)
+    rows = []
+    for index, gap_us in enumerate([0, 400, 1800, 0, 6000, 10000, 0]):
+        phase = f"{index:02d}-{gap_us}us"
+        deadline = time.monotonic() + args.seconds
+        while time.monotonic() < deadline:
+            rows.append({"phase": phase, **graph.measure(1), "requested_gap_us": gap_us})
+            if gap_us:
+                time.sleep(gap_us * 1e-6)
+    return rows
+
+
+def host_overlap(args, clock, operations):
+    gemm = Replay(clock, [[operations["gemm"]]], 32)
+    graphs = {
+        "baseline-start": gemm,
+        "h2d": Replay(clock, [[operations["h2d"]]], 16),
+        "gemm-h2d": Replay(clock, [[operations["gemm"]], [operations["h2d"]]], 16),
+        "baseline-middle": gemm,
+        "d2h": Replay(clock, [[operations["d2h"]]], 16),
+        "gemm-d2h": Replay(clock, [[operations["gemm"]], [operations["d2h"]]], 16),
+        "baseline-end": gemm,
+    }
+    rows = []
+    for phase, graph in graphs.items():
+        rows.extend(graph.measure_for(queue=4, seconds=args.seconds, phase=phase))
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["isolated", "idle"])
+    parser.add_argument("mode", choices=["isolated", "idle", "duty", "host"])
     parser.add_argument("output", type=Path)
     parser.add_argument("--seconds", type=float, default=3)
     parser.add_argument("--repeats", type=int, default=2)
+    parser.add_argument("--burst-groups", type=int, default=8)
+    parser.add_argument("--gaps-us", type=int, nargs="+", default=[0, 100, 1000, 0, 10000, 59000, 0])
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     torch.manual_seed(749)
-    names = LOCAL_OPERATIONS if args.mode == "isolated" else ("gemm",)
+    names = {
+        "isolated": LOCAL_OPERATIONS, "idle": ("gemm",), "duty": ("gemm",),
+        "host": ("gemm", "h2d", "d2h"),
+    }[args.mode]
     operations = {name: LOCAL_OPERATIONS[name]() for name in names}
     torch.cuda.synchronize()
     clock = Clock()
@@ -111,12 +146,13 @@ def main():
         "uuid": str(properties.uuid), "gpu": properties.name, "job_id": os.environ.get("SLURM_JOB_ID"),
         "torch": torch.__version__, "torch_cuda": torch.version.cuda, "seed": 749,
         "seconds_per_phase": args.seconds, "repeats": args.repeats, "operations": list(names),
+        "burst_groups": args.burst_groups, "gaps_us": args.gaps_us if args.mode == "idle" else None,
     }
     (args.output / "metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
     telemetry = Telemetry(clock.pci_bus.value)
     telemetry.start(args.output / "telemetry.csv")
     try:
-        benchmark = isolated if args.mode == "isolated" else idle
+        benchmark = {"isolated": isolated, "idle": idle, "duty": duty, "host": host_overlap}[args.mode]
         rows = benchmark(args, clock, operations)
     finally:
         telemetry.close()

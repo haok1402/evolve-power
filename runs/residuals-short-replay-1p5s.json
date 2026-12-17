@@ -1,0 +1,10 @@
+{
+  "method": "short-replay",
+  "scope": "Synthetic one-GPU schedules on observed H200s",
+  "signed_errors_pct": [
+    -1.6845426955914289,
+    -0.5878515070724122,
+    -0.0835885555032001,
+    -0.01957010372154455
+  ]
+}

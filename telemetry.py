@@ -42,7 +42,7 @@ class Telemetry:
     def poll(self, path, interval=0.05):
         deadline = time.monotonic()
         with path.open("w") as file:
-            writer = csv.DictWriter(file, ["host_ns", *self.fields])
+            writer = csv.DictWriter(file, ["host_ns", *self.fields], lineterminator="\n")
             writer.writeheader()
             while not self.stop.is_set():
                 writer.writerow(self.read())

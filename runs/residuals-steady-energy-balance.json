@@ -1,0 +1,10 @@
+{
+  "method": "steady-energy-balance",
+  "scope": "Synthetic one-GPU schedules on observed H200s",
+  "signed_errors_pct": [
+    1.7122852896966023,
+    -3.2061388525496337,
+    -1.9733127564370956,
+    -2.2769082411524977
+  ]
+}

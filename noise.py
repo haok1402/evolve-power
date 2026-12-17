@@ -84,7 +84,7 @@ def main():
     finally:
         telemetry.close()
     with (args.output / "timing.csv").open("w") as file:
-        writer = csv.DictWriter(file, list(rows[0]))
+        writer = csv.DictWriter(file, list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     print(json.dumps(metadata))

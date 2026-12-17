@@ -1,0 +1,1 @@
+{"mode": "idle", "node": "pool1-00067", "pci_bus": "0000:D8:00.0", "uuid": "972fc882-70d9-58d7-d543-0fa2c66362ff", "gpu": "NVIDIA H200", "job_id": "2086850", "torch": "2.14.1+cu132", "torch_cuda": "13.2", "seed": 749, "seconds_per_phase": 1.5, "repeats": 3, "operations": ["gemm"], "burst_groups": 128, "gaps_us": [0, 2500, 0, 24000, 0, 42000, 0]}

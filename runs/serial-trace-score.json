@@ -1,0 +1,64 @@
+{
+  "name": "serial_order",
+  "periods_per_graph": 8,
+  "operations": [
+    {
+      "id": "0.0",
+      "op": "gemm",
+      "predicted_us": 207.60200172662735,
+      "activity_us": 183.296,
+      "since_previous_activity_us": 187.296,
+      "activity_error_pct": 13.26051944757516,
+      "activity_samples": 512
+    },
+    {
+      "id": "0.1",
+      "op": "norm",
+      "predicted_us": 30.455125495791435,
+      "activity_us": 31.552,
+      "since_previous_activity_us": 31.808,
+      "activity_error_pct": -3.4764024600930643,
+      "activity_samples": 512
+    },
+    {
+      "id": "0.2",
+      "op": "gemm",
+      "predicted_us": 207.60200172662735,
+      "activity_us": 177.98450000000003,
+      "since_previous_activity_us": 183.3275,
+      "activity_error_pct": 16.640494945698812,
+      "activity_samples": 512
+    },
+    {
+      "id": "0.3",
+      "op": "hbm_copy",
+      "predicted_us": 126.77519023418427,
+      "activity_us": 124.577,
+      "since_previous_activity_us": 124.5775,
+      "activity_error_pct": 1.7645233343107192,
+      "activity_samples": 512
+    },
+    {
+      "id": "0.4",
+      "op": "attention",
+      "predicted_us": 98.3508750796318,
+      "activity_us": 113.888,
+      "since_previous_activity_us": 113.888,
+      "activity_error_pct": -13.64246006635308,
+      "activity_samples": 512
+    },
+    {
+      "id": "0.5",
+      "op": "elementwise",
+      "predicted_us": 24.54324997961521,
+      "activity_us": 23.808,
+      "since_previous_activity_us": 23.904,
+      "activity_error_pct": 3.088247562227875,
+      "activity_samples": 512
+    }
+  ],
+  "without_tracing_us": 666.8624877929688,
+  "with_tracing_us": 669.1587567329407,
+  "period_change_with_tracing_pct": 0.3443391976615251,
+  "scope": "CUDA activity timing; API bundles include auxiliary launches and dispatch gaps"
+}

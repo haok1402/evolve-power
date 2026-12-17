@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 172, in <module>
+    main()
+Traceback (most recent call last):
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 172, in <module>
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 162, in main
+    main()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 162, in main
+    benchmark(args, args.output, traffic, clock, args.variant)
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 92, in benchmark
+    benchmark(args, args.output, traffic, clock, args.variant)
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 92, in benchmark
+    traffic_only = Replay(clock, [[traffic]], 32)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/replay.py", line 28, in __init__
+    traffic_only = Replay(clock, [[traffic]], 32)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/replay.py", line 28, in __init__
+    operation()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 71, in __call__
+    operation()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 71, in __call__
+    self.call(
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 68, in call
+    self.call(
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 68, in call
+    raise RuntimeError(f"{name} failed: {self.lib.ncclGetErrorString(status)!r}")
+RuntimeError: ncclAllReduce failed: b'unhandled cuda error (run with NCCL_DEBUG=INFO for details)'
+    raise RuntimeError(f"{name} failed: {self.lib.ncclGetErrorString(status)!r}")
+RuntimeError: ncclAllReduce failed: b'unhandled cuda error (run with NCCL_DEBUG=INFO for details)'
+srun: error: pool1-00081: tasks 0-1: Exited with exit code 1
+srun: Terminating StepId=2086555.0

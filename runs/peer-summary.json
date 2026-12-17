@@ -1,0 +1,42 @@
+{
+  "baseline-start": {
+    "time_us": 205.5567502975464,
+    "power_w": 691.0635,
+    "temperature_c": 50.0,
+    "effective_clock_mhz": 1369.0071790865838,
+    "cycles": 280353.28125,
+    "gpu_seconds": 2.082736526
+  },
+  "traffic-only": {
+    "time_us": 171.98000103235245,
+    "power_w": 217.397,
+    "temperature_c": 37.0,
+    "effective_clock_mhz": 1979.9718884521599,
+    "cycles": 340285.0625,
+    "gpu_seconds": 1.588879906
+  },
+  "baseline-middle": {
+    "time_us": 205.9783786535263,
+    "power_w": 689.498,
+    "temperature_c": 51.0,
+    "effective_clock_mhz": 1365.594546450112,
+    "cycles": 280348.78125,
+    "gpu_seconds": 1.9099846630000001
+  },
+  "same-gemm-overlap": {
+    "time_us": 219.78475153446198,
+    "power_w": 693.0395,
+    "temperature_c": 52.0,
+    "effective_clock_mhz": 1287.4265902876782,
+    "cycles": 282468.046875,
+    "gpu_seconds": 2.024830017
+  },
+  "baseline-end": {
+    "time_us": 207.96700567007065,
+    "power_w": 690.572,
+    "temperature_c": 53.0,
+    "effective_clock_mhz": 1354.7881836012446,
+    "cycles": 280329.34375,
+    "gpu_seconds": 1.9244249690000002
+  }
+}

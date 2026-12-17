@@ -67,7 +67,7 @@ def run(args, clock, local, profiles):
             operations = [[local_ops[key] for key in stream] for local_ops, stream in zip(ops, streams)]
             replay = Replay(clock, operations, 8)
         rows.extend(baseline.measure_for(queue=4, seconds=1, phase=f"{name}/baseline-before"))
-        short = replay.measure_for(queue=4, seconds=0.5, phase=f"{name}/short")
+        short = replay.measure_for(queue=4, seconds=args.short_seconds, phase=f"{name}/short")
         rows.extend(short)
         short_us = median(row["event_us_per_period"] for row in short)
         clocks = [1000 * row["stamp_cycles_per_period"] / row["stamp_ns_per_period"]
@@ -102,10 +102,13 @@ def main():
     parser.add_argument("predictions", type=Path)
     parser.add_argument("profiles", type=Path)
     parser.add_argument("--seconds", type=float, default=3)
+    parser.add_argument("--short-seconds", type=float, default=0.5)
+    parser.add_argument("--schedules", type=Path, default=Path("schedules/split.json"))
     args = parser.parse_args()
+    frozen_predictions = read_json(args.predictions)
     local = {
-        name: schedule for name, schedule in read_json(Path("schedules/split.json"))["held_out"].items()
-        if name in read_json(args.predictions)
+        name: schedule for name, schedule in read_json(args.schedules)["held_out"].items()
+        if name in frozen_predictions
     }
     for schedule in local.values():
         for stream in schedule["streams"]:
@@ -123,7 +126,8 @@ def main():
     store(args.output / "metadata.json", {
         "gpu": properties.name, "uuid": str(properties.uuid), "pci_bus": clock.pci_bus.value.decode(),
         "torch": torch.__version__, "torch_cuda": torch.version.cuda,
-        "seed": 749, "validation_seconds": args.seconds, "schedules": list(local),
+        "seed": 749, "validation_seconds": args.seconds, "short_seconds": args.short_seconds,
+        "schedules": list(local),
     })
     telemetry = Telemetry(clock.pci_bus.value)
     telemetry.start(args.output / "telemetry.csv")

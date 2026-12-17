@@ -1,5 +1,9 @@
-approach,held_out_set,status,unseen_total_mape_pct,unseen_total_max_error_pct,unseen_op_mape_pct,gpu_seconds_per_new_kernel,gpu_seconds_per_new_schedule,evidence
-isolated,initial,planned,,,,,0,
-energy-balance,initial,planned,,,,,0,
-power-history,initial,planned,,,,,0,
-short-replay,initial,planned,,,,,,
+approach,held_out_set,cases,within_2_pct,total_mape_pct,total_max_abs_error_pct,active_gpu_seconds_per_new_kernel,active_gpu_seconds_per_new_schedule,evidence
+isolated,local+energy+longer-replay,14,9,1.5601,3.3528,3,0,runs/local-score.json + runs/energy-score.json + runs/longer-replay-score.json
+steady-energy-balance,energy,4,2,2.2922,3.2061,3,0,runs/energy-score.json and runs/duty-profile.json; separate 21-second GEMM calibration
+short-replay-0.5s,local+energy,10,9,0.8583,2.0984,,0.50-0.53,runs/local-score.json + runs/energy-score.json
+short-replay-1.5s,longer-replay,4,4,0.5939,1.6845,,1.50-1.56,runs/longer-replay-score.json
+gemm-clock-replay,local+energy+longer-replay,8,0,6.1815,7.7270,3,0.50-1.56,runs/local-score.json + runs/energy-score.json + runs/longer-replay-score.json
+gap-history,controller,3,3,0.5598,1.1944,,0,runs/controller-score.json; max four-GEMM group error 11.5928 pct
+independent-streams-peer,peer_overlap,1,1,1.3015,1.3015,,0,runs/peer-2086634/prediction.json + truth.json
+independent-streams-nccl,collective_overlap,1,0,31.2965,31.2965,,0,runs/allreduce-2086635/rank-0/prediction.json + rank-1/truth.json

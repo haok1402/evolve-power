@@ -53,7 +53,10 @@ def duty_profile(path):
 def energy_prediction(schedule, profiles, calibration, *, cap_w=None):
     idle = calibration["idle_power_w"]
     cap = calibration["cap_w"] if cap_w is None else cap_w
-    points = sorted(calibration["gemm"], key=lambda point: point["clock_mhz"])
+    by_clock = defaultdict(list)
+    for point in calibration["gemm"]:
+        by_clock[point["clock_mhz"]].append(point["dynamic_energy_uj"])
+    points = [{"clock_mhz": key, "dynamic_energy_uj": median(by_clock[key])} for key in sorted(by_clock)]
     clocks = [point["clock_mhz"] for point in points]
     fixed = {
         name: (median(row["power_w"] for row in profile["measurements"]) - idle) * profile["time_us"]
@@ -70,6 +73,8 @@ def energy_prediction(schedule, profiles, calibration, *, cap_w=None):
             gemm_uj if row["op"] == "gemm" else fixed.get(row["op"], 0)
             for row in result["operations"]
         )
+        if result["total_us"] <= 0:
+            raise ValueError("Energy model requires a nonempty period")
         return result, idle + dynamic / result["total_us"]
 
     if len(set(clocks)) < 2:
@@ -120,6 +125,8 @@ def main():
     if args.schedule is None:
         print(json.dumps(calibration, indent=2))
         return
+    if args.profiles is None:
+        parser.error("--profiles is required with --schedule")
     profiles = read_json(args.profiles)["kernels"]
     result = {}
     for name, schedule in read_json(args.schedule)["held_out"].items():

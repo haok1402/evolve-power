@@ -22,7 +22,7 @@ by [env.sh](env.sh):
 sbatch -A nvr_elm_llm -p batch -q interactive --gpus=1 --cpus-per-task=2 \
   --mem=8G --time=00:02:00 --array=1-3 -J power-noise \
   --output=runs/slurm-%A_%a.log --wrap='bash run-noise.sh'
-python3 summarize_noise.py runs/noise-*/ > runs/noise-summary.json
+python3 -B summarize_noise.py --ignore-incomplete runs/noise-*/ > runs/noise-summary.json
 ```
 
 Each job writes a device UUID, SM and memory clock, CUDA timing, on-device
@@ -54,3 +54,38 @@ recorded with each sample. [NVML device commands](https://docs.nvidia.com/deploy
 event counts and voltage scaling. [Dédale](https://arxiv.org/abs/2612.19598)
 models shared-resource contention and controller dynamics for concurrent
 kernels. These are candidate designs for comparison on this cluster.
+
+## Predict a new schedule
+
+`predict.py` uses only the Python standard library. The input is a JSON
+object with a `streams` array. Each stream contains operation names from
+the supplied profile or objects such as `{"op":"gemm","id":"a"}`.
+An operation can depend on a different stream's ID with `"after":["a"]`.
+An `{"idle_us":1000}` node represents a timed gap on its stream.
+
+```bash
+python3 -B predict.py schedules/split.json runs/all-kernel-profiles.json \
+  --name serial_order --validation runs/residuals-isolated.json
+
+python3 -B predict.py schedules/energy-holdout.json runs/kernel-profiles.json \
+  --name dense_memory_mix --energy-profile runs/duty-profile.json \
+  --validation runs/residuals-steady-energy-balance.json
+```
+
+For a standalone schedule JSON, omit `--name`. The output gives an ordered
+list of predicted intervals, estimated active clock when available, and
+a total period. Pass matching validation residuals for an empirical range.
+The included residuals are scoped to the measured one-GPU workloads.
+The default predictor assumes independent progress on concurrent streams.
+Its NCCL example documents how far this assumption can fail.
+
+The experimental runners, raw logs, predictions, and scores are in
+[the report](REPORT.md) and [run directory](runs/). The approach ledger
+separates per-operation measurement time from per-schedule replay time.
+For these runs, the short slice times exclude the CUDA and Python
+initialization cost measured by Slurm.
+
+The `validate_local.py` runner compares a short replay to a separate
+longer sample. It accepts a schedule file with named entries in the
+`held_out` object and a JSON file of predictions keyed by those names.
+Use Slurm and the provided launch wrapper for GPU measurements.

@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/replay.py", line 42, in __init__
+    operation()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 38, in __call__
+    raise RuntimeError(f"cudaMemcpyPeerAsync failed with status {status}")
+RuntimeError: cudaMemcpyPeerAsync failed with status 900
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 172, in <module>
+    main()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 162, in main
+    benchmark(args, args.output, traffic, clock, args.variant)
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/traffic.py", line 92, in benchmark
+    traffic_only = Replay(clock, [[traffic]], 32)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/replay.py", line 31, in __init__
+    with torch.cuda.graph(self.graph, stream=self.stream):
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/cuda/graphs.py", line 1210, in __exit__
+    self.cuda_graph.capture_end()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/cuda/graphs.py", line 649, in capture_end
+    self.capture_end_pre()
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/spec-evolve/.venv-cu132/lib/python3.12/site-packages/torch/cuda/graphs.py", line 630, in capture_end_pre
+    super().capture_end_pre()
+torch.AcceleratorError: CUDA error: operation failed due to a previous error during capture
+Search for `cudaErrorStreamCaptureInvalidated' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.

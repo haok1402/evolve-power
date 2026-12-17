@@ -1,0 +1,90 @@
+{
+  "time_us": 1070.0204968452454,
+  "effective_clock_mhz": 1514.3613553443142,
+  "gpu_seconds": 1.528735189,
+  "gemm_clock_scaling": {
+    "method": "gemm-clock-replay",
+    "total_us": 1019.7190703610796,
+    "operations": [
+      {
+        "id": "0.0",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 0.0,
+        "end_us": 184.89865739296422,
+        "time_us": 184.89865739296422,
+        "effective_clock_mhz": 1514.3613553443142
+      },
+      {
+        "id": "0.1",
+        "op": "elementwise",
+        "stream": 0,
+        "start_us": 184.89865739296422,
+        "end_us": 209.44190737257944,
+        "time_us": 24.54324997961521,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.2",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 209.44190737257944,
+        "end_us": 394.34056476554366,
+        "time_us": 184.89865739296422,
+        "effective_clock_mhz": 1514.3613553443142
+      },
+      {
+        "id": "0.3",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 394.34056476554366,
+        "end_us": 579.2392221585079,
+        "time_us": 184.89865739296422,
+        "effective_clock_mhz": 1514.3613553443142
+      },
+      {
+        "id": "0.4",
+        "op": "norm",
+        "stream": 0,
+        "start_us": 579.2392221585079,
+        "end_us": 609.6943476542993,
+        "time_us": 30.455125495791435,
+        "effective_clock_mhz": null
+      },
+      {
+        "id": "0.5",
+        "op": "gemm",
+        "stream": 0,
+        "start_us": 609.6943476542993,
+        "end_us": 794.5930050472635,
+        "time_us": 184.89865739296422,
+        "effective_clock_mhz": 1514.3613553443142
+      },
+      {
+        "id": "0.6",
+        "op": "attention",
+        "stream": 0,
+        "start_us": 794.5930050472635,
+        "end_us": 892.9438801268954,
+        "time_us": 98.3508750796318,
+        "effective_clock_mhz": 1812.0621760866688
+      },
+      {
+        "id": "0.7",
+        "op": "hbm_copy",
+        "stream": 0,
+        "start_us": 892.9438801268954,
+        "end_us": 1019.7190703610796,
+        "time_us": 126.77519023418427,
+        "effective_clock_mhz": null
+      }
+    ],
+    "effective_clock_mhz": 1549.3029309830695,
+    "error_range": null,
+    "assumptions": [
+      "Isolated durations outside measured GEMM clock scaling",
+      "Independent progress on concurrent streams",
+      "Empirical residual range when supplied"
+    ]
+  }
+}

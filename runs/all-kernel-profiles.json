@@ -1,0 +1,236 @@
+{
+  "source": "runs/isolated-2086244",
+  "metadata": {
+    "mode": "isolated",
+    "node": "pool1-00052",
+    "pci_bus": "0000:89:00.0",
+    "uuid": "f81f7725-b7f9-e109-b792-cd05ba3f0de2",
+    "gpu": "NVIDIA H200",
+    "job_id": "2086244",
+    "torch": "2.14.1+cu132",
+    "torch_cuda": "13.2",
+    "seed": 749,
+    "seconds_per_phase": 3.0,
+    "repeats": 2,
+    "operations": [
+      "gemm",
+      "attention",
+      "norm",
+      "elementwise",
+      "hbm_copy",
+      "h2d",
+      "d2h"
+    ]
+  },
+  "kernels": {
+    "gemm": {
+      "time_us": 207.60200172662735,
+      "effective_clock_mhz": 1348.7508746648066,
+      "within_device_phase_span_pct": 0.6927645259888352,
+      "profile_gpu_seconds": 9.104204642000001,
+      "measurements": [
+        {
+          "phase": "00-gemm",
+          "seconds": 3.025410041,
+          "time_us": 206.966370344162,
+          "effective_clock_mhz": 1352.7017162761433,
+          "valid_clock_windows": 28,
+          "total_windows": 28,
+          "window_cycles": 280035.265625,
+          "nvml_clock_mhz": 1515.0,
+          "cap_w": 700.0,
+          "power_w": 690.829,
+          "energy_slope_w": 689.3169093724314,
+          "temperature_c": 49.0
+        },
+        {
+          "phase": "04-gemm",
+          "seconds": 3.043039196,
+          "time_us": 208.4045633673668,
+          "effective_clock_mhz": 1344.1473719537548,
+          "valid_clock_windows": 28,
+          "total_windows": 28,
+          "window_cycles": 279967.515625,
+          "nvml_clock_mhz": 1500.0,
+          "cap_w": 700.0,
+          "power_w": 690.058,
+          "energy_slope_w": 686.9592810713683,
+          "temperature_c": 53.0
+        },
+        {
+          "phase": "08-gemm",
+          "seconds": 3.035755405,
+          "time_us": 207.60200172662735,
+          "effective_clock_mhz": 1348.7508746648066,
+          "valid_clock_windows": 28,
+          "total_windows": 28,
+          "window_cycles": 280102.359375,
+          "nvml_clock_mhz": 1485.0,
+          "cap_w": 700.0,
+          "power_w": 690.173,
+          "energy_slope_w": 709.5155916932445,
+          "temperature_c": 56.0
+        }
+      ]
+    },
+    "attention": {
+      "time_us": 98.3508750796318,
+      "effective_clock_mhz": 1812.0621760866688,
+      "within_device_phase_span_pct": null,
+      "profile_gpu_seconds": 3.017738941,
+      "measurements": [
+        {
+          "phase": "01-attention",
+          "seconds": 3.017738941,
+          "time_us": 98.3508750796318,
+          "effective_clock_mhz": 1812.0621760866688,
+          "valid_clock_windows": 59,
+          "total_windows": 59,
+          "window_cycles": 177987.5625,
+          "nvml_clock_mhz": 1980.0,
+          "cap_w": 700.0,
+          "power_w": 459.963,
+          "energy_slope_w": 476.0628013903148,
+          "temperature_c": 44.0
+        }
+      ]
+    },
+    "d2h": {
+      "time_us": 707.7204287052155,
+      "effective_clock_mhz": null,
+      "within_device_phase_span_pct": null,
+      "profile_gpu_seconds": 3.082553742,
+      "measurements": [
+        {
+          "phase": "02-d2h",
+          "seconds": 3.082553742,
+          "time_us": 707.7204287052155,
+          "effective_clock_mhz": 1979.312103252459,
+          "valid_clock_windows": 8,
+          "total_windows": 8,
+          "window_cycles": 1400336.828125,
+          "nvml_clock_mhz": 1980.0,
+          "cap_w": 700.0,
+          "power_w": 132.817,
+          "energy_slope_w": 132.67761365852175,
+          "temperature_c": 35.0
+        }
+      ]
+    },
+    "elementwise": {
+      "time_us": 24.54324997961521,
+      "effective_clock_mhz": null,
+      "within_device_phase_span_pct": null,
+      "profile_gpu_seconds": 3.003357635,
+      "measurements": [
+        {
+          "phase": "03-elementwise",
+          "seconds": 3.003357635,
+          "time_us": 24.54324997961521,
+          "effective_clock_mhz": 1975.3651966797513,
+          "valid_clock_windows": 237,
+          "total_windows": 237,
+          "window_cycles": 48272.28125,
+          "nvml_clock_mhz": 1980.0,
+          "cap_w": 700.0,
+          "power_w": 620.691,
+          "energy_slope_w": 643.0301367022033,
+          "temperature_c": 44.0
+        }
+      ]
+    },
+    "h2d": {
+      "time_us": 608.7775528430939,
+      "effective_clock_mhz": null,
+      "within_device_phase_span_pct": null,
+      "profile_gpu_seconds": 3.118690631,
+      "measurements": [
+        {
+          "phase": "05-h2d",
+          "seconds": 3.118690631,
+          "time_us": 608.7775528430939,
+          "effective_clock_mhz": 1979.6448243363823,
+          "valid_clock_windows": 10,
+          "total_windows": 10,
+          "window_cycles": 1204936.625,
+          "nvml_clock_mhz": 1980.0,
+          "cap_w": 700.0,
+          "power_w": 133.918,
+          "energy_slope_w": 133.68117994136247,
+          "temperature_c": 39.0
+        }
+      ]
+    },
+    "hbm_copy": {
+      "time_us": 126.77519023418427,
+      "effective_clock_mhz": null,
+      "within_device_phase_span_pct": null,
+      "profile_gpu_seconds": 3.0228575610000004,
+      "measurements": [
+        {
+          "phase": "06-hbm_copy",
+          "seconds": 3.0228575610000004,
+          "time_us": 126.77519023418427,
+          "effective_clock_mhz": 1975.1640870979538,
+          "valid_clock_windows": 46,
+          "total_windows": 46,
+          "window_cycles": 250256.53125,
+          "nvml_clock_mhz": 1980.0,
+          "cap_w": 700.0,
+          "power_w": 617.3685,
+          "energy_slope_w": 596.2395258237657,
+          "temperature_c": 46.0
+        }
+      ]
+    },
+    "norm": {
+      "time_us": 30.455125495791435,
+      "effective_clock_mhz": null,
+      "within_device_phase_span_pct": null,
+      "profile_gpu_seconds": 3.0028244610000003,
+      "measurements": [
+        {
+          "phase": "07-norm",
+          "seconds": 3.0028244610000003,
+          "time_us": 30.455125495791435,
+          "effective_clock_mhz": 1968.8548692219115,
+          "valid_clock_windows": 191,
+          "total_windows": 191,
+          "window_cycles": 59791.65625,
+          "nvml_clock_mhz": 1980.0,
+          "cap_w": 700.0,
+          "power_w": 655.533,
+          "energy_slope_w": 656.1795761166389,
+          "temperature_c": 52.0
+        }
+      ]
+    },
+    "peer": {
+      "time_us": 171.98000103235245,
+      "effective_clock_mhz": null,
+      "profile_gpu_seconds": 3.177759812,
+      "measurements": [
+        {
+          "power_w": 217.397,
+          "temperature_c": 37.0,
+          "source": "runs/peer-2086634",
+          "payload_bytes": 67108864
+        }
+      ]
+    },
+    "allreduce": {
+      "time_us": 243.80899965763092,
+      "effective_clock_mhz": null,
+      "profile_gpu_seconds": 4.510406598,
+      "measurements": [
+        {
+          "power_w": 327.782,
+          "temperature_c": 40.0,
+          "source": "runs/allreduce-2086635/rank-0",
+          "payload_bytes": 67108864
+        }
+      ]
+    }
+  },
+  "traffic_scope": "Two same-node H200s and 64 MiB per operation; NCCL Ring/Simple"
+}

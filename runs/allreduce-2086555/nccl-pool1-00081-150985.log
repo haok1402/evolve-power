@@ -1,0 +1,15 @@
+pool1-00081:150985:150985 [0] NCCL INFO NCCL version 2.30.7+cuda13.3
+pool1-00081:150985:150985 [0] NCCL INFO NCCL git version HEAD a5187fa2e
+pool1-00081:150985:150985 [0] NCCL INFO TUNER/Plugin: Could not find: libnccl-tuner.so
+pool1-00081:150985:150985 [0] NCCL INFO AllReduce: opCount 0 sendbuff 0x7ff870000000 recvbuff 0x7ff86c000000 count 33554432 datatype 9 op 0 root 0 comm 0xbbf5bd0 [nranks=2] stream 0x1e1f03b0
+
+[2026-12-17 13:45:00] pool1-00081:150985:150985 [0] transport/p2p.cc:290 (ncclP2pImportShareableBuffer) NCCL WARN Cuda failure 101 'invalid device ordinal'
+pool1-00081:150985:150985 [0] NCCL INFO transport/p2p.cc:382 (p2pMap) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO transport/p2p.cc:543 (p2pSendConnect) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO transport.cc:246 (ncclTransportP2pSetup) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO transport/generic.cc:28 (ncclTransportRingConnect) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO group.cc:153 (ncclCollPreconnect) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO group.cc:220 (ncclCollPreconnectFunc) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO group.cc:678 (groupLaunch) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO group.cc:862 (ncclGroupEndInternal) -> 1
+pool1-00081:150985:150985 [0] NCCL INFO enqueue.cc:3164 (ncclEnqueueCheck) -> 1

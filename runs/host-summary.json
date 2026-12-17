@@ -1,0 +1,58 @@
+{
+  "baseline-start": {
+    "time_us": 207.6600044965744,
+    "power_w": 691.904,
+    "temperature_c": 58.0,
+    "effective_clock_mhz": 1354.901207384995,
+    "cycles": 280724.34375,
+    "gpu_seconds": 3.016612003
+  },
+  "h2d": {
+    "time_us": 609.4844937324524,
+    "power_w": 139.562,
+    "temperature_c": 43.0,
+    "effective_clock_mhz": 1979.9986963024185,
+    "cycles": 1206401.0625,
+    "gpu_seconds": 3.007062051
+  },
+  "gemm-h2d": {
+    "time_us": 609.5975041389465,
+    "power_w": 379.432,
+    "temperature_c": 50.0,
+    "effective_clock_mhz": 1864.06837396372,
+    "cycles": 1136335.25,
+    "gpu_seconds": 3.007943351
+  },
+  "baseline-middle": {
+    "time_us": 209.430992603302,
+    "power_w": 691.631,
+    "temperature_c": 59.0,
+    "effective_clock_mhz": 1340.3180638513063,
+    "cycles": 280781.59375,
+    "gpu_seconds": 3.023133838
+  },
+  "d2h": {
+    "time_us": 707.2735130786896,
+    "power_w": 141.285,
+    "temperature_c": 44.0,
+    "effective_clock_mhz": 1979.9996781294835,
+    "cycles": 1400014.28125,
+    "gpu_seconds": 3.0356586410000004
+  },
+  "gemm-d2h": {
+    "time_us": 707.5467705726624,
+    "power_w": 349.007,
+    "temperature_c": 50.0,
+    "effective_clock_mhz": 1882.5161184890499,
+    "cycles": 1331649.96875,
+    "gpu_seconds": 3.03705158
+  },
+  "baseline-end": {
+    "time_us": 207.67425000667572,
+    "power_w": 691.759,
+    "temperature_c": 60.0,
+    "effective_clock_mhz": 1355.4488901686193,
+    "cycles": 280786.90625,
+    "gpu_seconds": 3.020212578
+  }
+}
