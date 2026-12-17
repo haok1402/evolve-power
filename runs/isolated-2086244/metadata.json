@@ -1,0 +1,22 @@
+{
+  "mode": "isolated",
+  "node": "pool1-00052",
+  "pci_bus": "0000:89:00.0",
+  "uuid": "f81f7725-b7f9-e109-b792-cd05ba3f0de2",
+  "gpu": "NVIDIA H200",
+  "job_id": "2086244",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "seed": 749,
+  "seconds_per_phase": 3.0,
+  "repeats": 2,
+  "operations": [
+    "gemm",
+    "attention",
+    "norm",
+    "elementwise",
+    "hbm_copy",
+    "h2d",
+    "d2h"
+  ]
+}

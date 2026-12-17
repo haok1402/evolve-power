@@ -1,0 +1,14 @@
+{
+  "node": "pool1-00404",
+  "pci_bus": "0000:0F:00.0",
+  "uuid": "8f69606e-a7e8-d6d0-a12e-fdd07c66c5c4",
+  "gpu": "NVIDIA H200",
+  "job_id": "2085978",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "seed": 749,
+  "size": 4096,
+  "gemms_per_graph": 48,
+  "graphs_per_batch": 8,
+  "requested_seconds": 24
+}

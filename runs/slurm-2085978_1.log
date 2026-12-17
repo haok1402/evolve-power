@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/noise.py", line 95, in <module>
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/noise.py", line 28, in main
+    graph = torch.cuda.CUDAGraph()
+            ^^^^^^^
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/gpu_clock.py", line 37, in __init__
+    self.call("cuModuleLoadData", C.byref(self.module), PTX)
+  File "/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/gpu_clock.py", line 45, in call
+    raise RuntimeError(f"{name} returned {status}: {message.value!r}")
+RuntimeError: cuModuleLoadData returned 201: b'CUDA_ERROR_INVALID_CONTEXT'

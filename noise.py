@@ -24,8 +24,6 @@ def main():
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     properties = torch.cuda.get_device_properties(0)
-    torch.cuda.init()
-    clock = Clock()
     stream = torch.cuda.Stream()
     graph = torch.cuda.CUDAGraph()
     torch.manual_seed(749)
@@ -39,6 +37,7 @@ def main():
         stream_pointer = stream.cuda_stream
         torch.mm(a, b.T, out=c)
     stream.synchronize()
+    clock = Clock()
 
     with torch.cuda.graph(graph, stream=stream):
         clock.stamp(start_mark, stream_pointer)

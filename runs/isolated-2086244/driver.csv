@@ -1,0 +1,2 @@
+pci.bus_id, uuid, name, driver_version
+00000000:89:00.0, GPU-f81f7725-b7f9-e109-b792-cd05ba3f0de2, NVIDIA H200, 580.126.20
