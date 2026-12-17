@@ -1,0 +1,16 @@
+{
+  "calibration": {
+    "gemm": {"streams": [["gemm"]]},
+    "attention": {"streams": [["attention"]]},
+    "norm": {"streams": [["norm"]]},
+    "elementwise": {"streams": [["elementwise"]]},
+    "hbm_copy": {"streams": [["hbm_copy"]]},
+    "dense_mix": {"streams": [["gemm", "gemm", "attention", "norm", "hbm_copy"]]},
+    "light_mix": {"streams": [["attention", "norm", "elementwise", "gemm", "hbm_copy"]]}
+  },
+  "held_out": {
+    "clustered_dense": {"streams": [["norm", "gemm", "gemm", "gemm", "gemm", "hbm_copy", "hbm_copy", "attention"]]},
+    "alternating_attention": {"streams": [["attention", "gemm", "norm", "attention", "elementwise", "gemm", "attention", "hbm_copy"]]},
+    "memory_clustered": {"streams": [["gemm", "attention", "gemm", "hbm_copy", "norm", "elementwise", "hbm_copy", "gemm", "attention"]]}
+  }
+}
