@@ -8,7 +8,7 @@ shift
 out="$POWER_ROOT/runs/per-op-$section-$SLURM_JOB_ID"
 mkdir -p -- "$out"
 nvidia-smi --query-gpu=pci.bus_id,uuid,name,driver_version --format=csv >"$out/driver.csv"
-exec nsys profile --discard-environment=true --sample=none --cpuctxsw=none --trace=cuda,nvtx --cuda-graph-trace=node \
+power_nsys profile --sample=none --cpuctxsw=none --trace=cuda,nvtx --cuda-graph-trace=node \
     --capture-range=cudaProfilerApi --capture-range-end=repeat \
     --gpu-metrics-devices=cuda-visible --gpu-metrics-set=gh100 \
     "--gpu-metrics-frequency=${POWER_METRICS_RATE:-50000}" \

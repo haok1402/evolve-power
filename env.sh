@@ -10,3 +10,13 @@ export CUDA_CACHE_PATH="$TMPDIR/cuda"
 export XDG_CACHE_HOME="$TMPDIR/cache"
 export POWER_PYTHON="${POWER_PYTHON:-$POWER_ROOT/../spec-evolve/.venv-cu132/bin/python}"
 mkdir -p -- "$TMPDIR"
+
+# Keep profiler reports scoped to the variables needed for CUDA and the job.
+power_nsys() {
+    exec env -i "PATH=$PATH" "HOME=$HOME" "CUDA_HOME=$CUDA_HOME" \
+        "LD_LIBRARY_PATH=$LD_LIBRARY_PATH" "CUDA_VISIBLE_DEVICES=$CUDA_VISIBLE_DEVICES" \
+        "TMPDIR=$TMPDIR" "XDG_CACHE_HOME=$XDG_CACHE_HOME" "CUDA_CACHE_PATH=$CUDA_CACHE_PATH" \
+        "PYTHONDONTWRITEBYTECODE=$PYTHONDONTWRITEBYTECODE" "PYTHONNOUSERSITE=$PYTHONNOUSERSITE" \
+        "OMP_NUM_THREADS=$OMP_NUM_THREADS" "MKL_NUM_THREADS=$MKL_NUM_THREADS" \
+        "SLURM_JOB_ID=${SLURM_JOB_ID:-}" nsys "$@"
+}

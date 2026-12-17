@@ -1,0 +1,63 @@
+{
+  "job": "2087418",
+  "node": "pool1-00059",
+  "uuid": "59f01ab5-127a-43d0-c7a0-4b4106f9479c",
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.1+cu132",
+  "precondition_seconds": 10.0,
+  "section": "held_out",
+  "captures": [
+    {
+      "ordinal": 0,
+      "name": "clustered_dense",
+      "operations": [
+        "norm",
+        "gemm",
+        "gemm",
+        "gemm",
+        "gemm",
+        "hbm_copy",
+        "hbm_copy",
+        "attention"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 1167.6100492477417,
+      "with_tracing_us": 1148.77450466156
+    },
+    {
+      "ordinal": 1,
+      "name": "alternating_attention",
+      "operations": [
+        "attention",
+        "gemm",
+        "norm",
+        "attention",
+        "elementwise",
+        "gemm",
+        "attention",
+        "hbm_copy"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 855.7572662830353,
+      "with_tracing_us": 857.074499130249
+    },
+    {
+      "ordinal": 2,
+      "name": "memory_clustered",
+      "operations": [
+        "gemm",
+        "attention",
+        "gemm",
+        "hbm_copy",
+        "norm",
+        "elementwise",
+        "hbm_copy",
+        "gemm",
+        "attention"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 1092.170000076294,
+      "with_tracing_us": 1090.2572274208069
+    }
+  ]
+}

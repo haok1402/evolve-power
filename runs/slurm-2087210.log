@@ -1,0 +1,37 @@
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/tmp/2087210/nsys-report-8634.qdstrm'
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/tmp/2087210/nsys-report-489b.qdstrm'
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/tmp/2087210/nsys-report-557f.qdstrm'
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/tmp/2087210/nsys-report-ad51.qdstrm'
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/tmp/2087210/nsys-report-d974.qdstrm'
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/tmp/2087210/nsys-report-eda3.qdstrm'
+Capture range started in the application.
+Capture range ended in the application.
+Generating '/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/tmp/2087210/nsys-report-3739.qdstrm'
+[1/7] [0%                          ] case.1.nsys-repProcessing events...
+[1/7] [0%                          ] case.1.nsys-rep[1/7] [8%                          ] case.1.nsys-rep[1/7] [9%                          ] case.1.nsys-rep[1/7] [11%                         ] case.1.nsys-rep[1/7] [=====32%                    ] case.1.nsys-rep[1/7] [===========51%              ] case.1.nsys-rep[1/7] [========================100%] case.1.nsys-rep[1/7] [========================100%] case.1.nsys-rep
+[2/7] [0%                          ] case.2.nsys-rep[2/7] [0%                          ] case.2.nsys-rep[2/7] [===23%                      ] case.2.nsys-rep[2/7] [========42%                 ] case.2.nsys-rep[2/7] [===========51%              ] case.2.nsys-rep[2/7] [========================100%] case.2.nsys-rep[2/7] [========================100%] case.2.nsys-rep
+[3/7] [0%                          ] case.3.nsys-rep[3/7] [0%                          ] case.3.nsys-rep[3/7] [==18%                       ] case.3.nsys-rep[3/7] [=====32%                    ] case.3.nsys-rep[3/7] [===========51%              ] case.3.nsys-rep[3/7] [========================100%] case.3.nsys-rep[3/7] [========================100%] case.3.nsys-rep
+[4/7] [0%                          ] case.4.nsys-rep[4/7] [0%                          ] case.4.nsys-rep[4/7] [=17%                        ] case.4.nsys-rep[4/7] [=====29%                    ] case.4.nsys-rep[4/7] [===========51%              ] case.4.nsys-rep[4/7] [========================100%] case.4.nsys-rep[4/7] [========================100%] case.4.nsys-rep
+[5/7] [0%                          ] case.5.nsys-rep[5/7] [0%                          ] case.5.nsys-rep[5/7] [8%                          ] case.5.nsys-rep[5/7] [9%                          ] case.5.nsys-rep[5/7] [=====30%                    ] case.5.nsys-rep[5/7] [=====32%                    ] case.5.nsys-rep[5/7] [======33%                   ] case.5.nsys-rep[5/7] [===========51%              ] case.5.nsys-rep[5/7] [========================100%] case.5.nsys-rep[5/7] [========================100%] case.5.nsys-rep
+[6/7] [0%                          ] case.6.nsys-rep[6/7] [0%                          ] case.6.nsys-rep[6/7] [12%                         ] case.6.nsys-rep[6/7] [=====32%                    ] case.6.nsys-rep[6/7] [===========51%              ] case.6.nsys-rep[6/7] [========================100%] case.6.nsys-rep[6/7] [========================100%] case.6.nsys-rep
+[7/7] [0%                          ] case.7.nsys-rep[7/7] [0%                          ] case.7.nsys-rep[7/7] [12%                         ] case.7.nsys-rep[7/7] [======33%                   ] case.7.nsys-rep[7/7] [===========51%              ] case.7.nsys-rep[7/7] [========================100%] case.7.nsys-rep[7/7] [========================100%] case.7.nsys-rep
+Generated:
+	/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/runs/per-op-calibration-2087210/case.1.nsys-rep
+	/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/runs/per-op-calibration-2087210/case.2.nsys-rep
+	/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/runs/per-op-calibration-2087210/case.3.nsys-rep
+	/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/runs/per-op-calibration-2087210/case.4.nsys-rep
+	/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/runs/per-op-calibration-2087210/case.5.nsys-rep
+	/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/runs/per-op-calibration-2087210/case.6.nsys-rep
+	/scratch/fsw/portfolios/nvr/projects/nvr_elm_llm/users/hcai/workspace/haok1402/evolve-power/runs/per-op-calibration-2087210/case.7.nsys-rep

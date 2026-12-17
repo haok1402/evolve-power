@@ -7,3 +7,5 @@ gemm-clock-replay,local+energy+longer-replay,8,0,6.1815,7.7270,3,0.50-1.56,runs/
 gap-history,controller,3,3,0.5598,1.1944,,0,runs/controller-score.json; max four-GEMM group error 11.5928 pct
 independent-streams-peer,peer_overlap,1,1,1.3015,1.3015,,0,runs/peer-2086634/prediction.json + truth.json
 independent-streams-nccl,collective_overlap,1,0,31.2965,31.2965,,0,runs/allreduce-2086635/rank-0/prediction.json + rank-1/truth.json
+isolated-activity-trace,per-operation,3,0,4.3835,4.8589,3,0,runs/operation-clock-score.json; 7.5331 pct activity MAPE
+energy-clock-ratio,per-operation,3,0,3.9844,5.1991,3,0,runs/operation-clock-score.json; 3.7125 pct activity MAPE and separate GPC/duty calibrations

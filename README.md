@@ -89,3 +89,6 @@ The `validate_local.py` runner compares a short replay to a separate
 longer sample. It accepts a schedule file with named entries in the
 `held_out` object and a JSON file of predictions keyed by those names.
 Use Slurm and the provided launch wrapper for GPU measurements.
+
+The [per-operation follow-up](PER-OPERATION.md) describes the hardware
+clock traces and the experimental clock-ratio predictor.

@@ -1,0 +1,10 @@
+2087080|power-sampler|COMPLETED|83|billing=1,cpu=2,gres/gpu=1,mem=8G,node=1
+2087169|power-gpc-metrics|COMPLETED|32|billing=1,cpu=2,gres/gpu=1,mem=12G,node=1
+2087210|power-trace-calibration|COMPLETED|129|billing=1,cpu=2,gres/gpu=1,mem=12G,node=1
+2087282|power-export|COMPLETED|17|cpu=2,mem=8G,node=1
+2087324|power-trace-heldout|FAILED|10|billing=1,cpu=2,gres/gpu=1,mem=12G,node=1
+2087346|power-trace-heldout|CANCELLED by 101759|0|
+2087376|power-export|COMPLETED|20|cpu=2,mem=8G,node=1
+2087377|power-export|CANCELLED by 101759|0|
+2087418|power-trace-heldout|COMPLETED|126|billing=1,cpu=2,gres/gpu=1,mem=12G,node=1
+2087419|power-export|COMPLETED|9|cpu=2,mem=8G,node=1

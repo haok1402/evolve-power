@@ -1,0 +1,14 @@
+{
+  "attention": {
+    "median_dram_read_throughput_pct": 1.0,
+    "attention_activities": 896
+  },
+  "dense_mix": {
+    "median_dram_read_throughput_pct": 3.8,
+    "attention_activities": 160
+  },
+  "light_mix": {
+    "median_dram_read_throughput_pct": 4.5,
+    "attention_activities": 192
+  }
+}

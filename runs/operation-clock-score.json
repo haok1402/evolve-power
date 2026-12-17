@@ -1,0 +1,338 @@
+{
+  "cases": {
+    "clustered_dense": {
+      "unprofiled_time_us": 1167.6100492477417,
+      "trace_shift_pct": -1.6131708183153126,
+      "isolated_total_error_pct": 4.420907458612744,
+      "energy_clock_total_error_pct": 5.19909144665236,
+      "operations": [
+        {
+          "op": "norm",
+          "actual_activity_us": 33.376,
+          "predicted_activity_us": 30.337,
+          "actual_clock_mhz": 1608.6093317917564,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": -9.105345158197498,
+            "energy-clock-ratio": -9.105345158197498
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 189.21550000000002,
+          "predicted_activity_us": 198.0383111626644,
+          "actual_clock_mhz": 1481.6281152449055,
+          "predicted_clock_mhz": 1399.6882241219255,
+          "signed_errors_pct": {
+            "isolated": 6.275120167216741,
+            "energy-clock-ratio": 4.662837432802491,
+            "observed-clock-diagnostic": -1.1254311722708188
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 180.4795,
+          "predicted_activity_us": 198.0383111626644,
+          "actual_clock_mhz": 1541.6902794158484,
+          "predicted_clock_mhz": 1399.6882241219255,
+          "signed_errors_pct": {
+            "isolated": 11.41930246925551,
+            "energy-clock-ratio": 9.728978173512438,
+            "observed-clock-diagnostic": -0.3779418959613978
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 180.384,
+          "predicted_activity_us": 198.0383111626644,
+          "actual_clock_mhz": 1543.3605570167879,
+          "predicted_clock_mhz": 1399.6882241219255,
+          "signed_errors_pct": {
+            "isolated": 11.478290757495134,
+            "energy-clock-ratio": 9.78707155993015,
+            "observed-clock-diagnostic": -0.43307085656338895
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 180.62349999999998,
+          "predicted_activity_us": 198.0383111626644,
+          "actual_clock_mhz": 1557.8121429658117,
+          "predicted_clock_mhz": 1399.6882241219255,
+          "signed_errors_pct": {
+            "isolated": 11.330474716745066,
+            "energy-clock-ratio": 9.641498012531269,
+            "observed-clock-diagnostic": -1.4875353641433997
+          }
+        },
+        {
+          "op": "hbm_copy",
+          "actual_activity_us": 124.959,
+          "predicted_activity_us": 126.561,
+          "actual_clock_mhz": 1709.8185750256926,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": 1.282020502724901,
+            "energy-clock-ratio": 1.282020502724901
+          }
+        },
+        {
+          "op": "hbm_copy",
+          "actual_activity_us": 127.0395,
+          "predicted_activity_us": 126.561,
+          "actual_clock_mhz": 1685.1039347291517,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": -0.3766545050948644,
+            "energy-clock-ratio": -0.3766545050948644
+          }
+        },
+        {
+          "op": "attention",
+          "actual_activity_us": 119.90299999999999,
+          "predicted_activity_us": 119.62490979532971,
+          "actual_clock_mhz": 1576.2155704538095,
+          "predicted_clock_mhz": 1488.370257328722,
+          "signed_errors_pct": {
+            "isolated": -17.98703952361492,
+            "energy-clock-ratio": -0.2319293134202427,
+            "observed-clock-diagnostic": -5.792182348368502
+          }
+        }
+      ]
+    },
+    "alternating_attention": {
+      "unprofiled_time_us": 855.7572662830353,
+      "trace_shift_pct": 0.15392599036117005,
+      "isolated_total_error_pct": 4.8588830661525195,
+      "energy_clock_total_error_pct": 2.93391540948158,
+      "operations": [
+        {
+          "op": "attention",
+          "actual_activity_us": 106.176,
+          "predicted_activity_us": 107.86155291256,
+          "actual_clock_mhz": 1759.0000728566683,
+          "predicted_clock_mhz": 1650.691585344933,
+          "signed_errors_pct": {
+            "isolated": -7.3839662447257375,
+            "energy-clock-ratio": 1.5875083941380375,
+            "observed-clock-diagnostic": -4.6676302804078755
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 176.624,
+          "predicted_activity_us": 178.56414533338017,
+          "actual_clock_mhz": 1610.6090180451924,
+          "predicted_clock_mhz": 1552.337909393044,
+          "signed_errors_pct": {
+            "isolated": 13.851458465440714,
+            "energy-clock-ratio": 1.0984607603610863,
+            "observed-clock-diagnostic": -2.5592360024957905
+          }
+        },
+        {
+          "op": "norm",
+          "actual_activity_us": 30.0955,
+          "predicted_activity_us": 30.337,
+          "actual_clock_mhz": 1818.2260558409573,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": 0.8024455483377935,
+            "energy-clock-ratio": 0.8024455483377935
+          }
+        },
+        {
+          "op": "attention",
+          "actual_activity_us": 105.1035,
+          "predicted_activity_us": 107.86155291256,
+          "actual_clock_mhz": 1796.5554404353288,
+          "predicted_clock_mhz": 1650.691585344933,
+          "signed_errors_pct": {
+            "isolated": -6.438891188209716,
+            "energy-clock-ratio": 2.624130416741588,
+            "observed-clock-diagnostic": -5.7080094944310105
+          }
+        },
+        {
+          "op": "elementwise",
+          "actual_activity_us": 23.776,
+          "predicted_activity_us": 24.193,
+          "actual_clock_mhz": 1778.9171725220183,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": 1.7538694481830541,
+            "energy-clock-ratio": 1.7538694481830541
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 175.6955,
+          "predicted_activity_us": 178.56414533338017,
+          "actual_clock_mhz": 1603.709662151452,
+          "predicted_clock_mhz": 1552.337909393044,
+          "signed_errors_pct": {
+            "isolated": 14.453130558267002,
+            "energy-clock-ratio": 1.6327369416861304,
+            "observed-clock-diagnostic": -1.622872198514691
+          }
+        },
+        {
+          "op": "attention",
+          "actual_activity_us": 103.0715,
+          "predicted_activity_us": 107.86155291256,
+          "actual_clock_mhz": 1794.0352882250922,
+          "predicted_clock_mhz": 1650.691585344933,
+          "signed_errors_pct": {
+            "isolated": -4.594383510475741,
+            "energy-clock-ratio": 4.64731076249012,
+            "observed-clock-diagnostic": -3.7140258954898364
+          }
+        },
+        {
+          "op": "hbm_copy",
+          "actual_activity_us": 124.48,
+          "predicted_activity_us": 126.561,
+          "actual_clock_mhz": 1904.004471379667,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": 1.6717544987146615,
+            "energy-clock-ratio": 1.6717544987146615
+          }
+        }
+      ]
+    },
+    "memory_clustered": {
+      "unprofiled_time_us": 1092.170000076294,
+      "trace_shift_pct": -0.17513506645975285,
+      "isolated_total_error_pct": 3.8707811719243423,
+      "energy_clock_total_error_pct": 3.820271043295276,
+      "operations": [
+        {
+          "op": "gemm",
+          "actual_activity_us": 184.16,
+          "predicted_activity_us": 189.96402102714683,
+          "actual_clock_mhz": 1523.7035589355223,
+          "predicted_clock_mhz": 1459.1810099648442,
+          "signed_errors_pct": {
+            "isolated": 9.192549956559514,
+            "energy-clock-ratio": 3.1516187158703524,
+            "observed-clock-diagnostic": -1.216426059616782
+          }
+        },
+        {
+          "op": "attention",
+          "actual_activity_us": 111.36,
+          "predicted_activity_us": 114.74764022333639,
+          "actual_clock_mhz": 1630.190015456992,
+          "predicted_clock_mhz": 1551.6324120344789,
+          "signed_errors_pct": {
+            "isolated": -11.695402298850578,
+            "energy-clock-ratio": 3.0420619821627026,
+            "observed-clock-diagnostic": -1.923455757659509
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 184.47899999999998,
+          "predicted_activity_us": 189.96402102714683,
+          "actual_clock_mhz": 1542.171327936489,
+          "predicted_clock_mhz": 1459.1810099648442,
+          "signed_errors_pct": {
+            "isolated": 9.003734842448207,
+            "energy-clock-ratio": 2.9732495444721785,
+            "observed-clock-diagnostic": -2.56814690575492
+          }
+        },
+        {
+          "op": "hbm_copy",
+          "actual_activity_us": 124.608,
+          "predicted_activity_us": 126.561,
+          "actual_clock_mhz": 1798.070490278345,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": 1.5673151001540875,
+            "energy-clock-ratio": 1.5673151001540875
+          }
+        },
+        {
+          "op": "norm",
+          "actual_activity_us": 33.055499999999995,
+          "predicted_activity_us": 30.337,
+          "actual_clock_mhz": 1799.5097154051452,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": -8.224047435373826,
+            "energy-clock-ratio": -8.224047435373826
+          }
+        },
+        {
+          "op": "elementwise",
+          "actual_activity_us": 25.119500000000002,
+          "predicted_activity_us": 24.193,
+          "actual_clock_mhz": 1799.756873854906,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": -3.688369593343821,
+            "energy-clock-ratio": -3.688369593343821
+          }
+        },
+        {
+          "op": "hbm_copy",
+          "actual_activity_us": 125.76,
+          "predicted_activity_us": 126.561,
+          "actual_clock_mhz": 1771.3989274176702,
+          "predicted_clock_mhz": null,
+          "signed_errors_pct": {
+            "isolated": 0.6369274809160386,
+            "energy-clock-ratio": 0.6369274809160386
+          }
+        },
+        {
+          "op": "gemm",
+          "actual_activity_us": 179.136,
+          "predicted_activity_us": 189.96402102714683,
+          "actual_clock_mhz": 1570.5170478475288,
+          "predicted_clock_mhz": 1459.1810099648442,
+          "signed_errors_pct": {
+            "isolated": 12.254934798142191,
+            "energy-clock-ratio": 6.044581227194334,
+            "observed-clock-diagnostic": -1.4730598763809888
+          }
+        },
+        {
+          "op": "attention",
+          "actual_activity_us": 111.568,
+          "predicted_activity_us": 114.74764022333639,
+          "actual_clock_mhz": 1627.9018896414682,
+          "predicted_clock_mhz": 1551.6324120344789,
+          "signed_errors_pct": {
+            "isolated": -11.860031550265305,
+            "energy-clock-ratio": 2.8499571770905563,
+            "observed-clock-diagnostic": -1.9687069916239142
+          }
+        }
+      ]
+    }
+  },
+  "activity_metrics": {
+    "isolated": {
+      "activity_count": 25,
+      "within_2_pct": 7,
+      "activity_mape_pct": 7.533098412750105,
+      "activity_max_abs_error_pct": 17.98703952361492
+    },
+    "energy-clock-ratio": {
+      "activity_count": 25,
+      "within_2_pct": 11,
+      "activity_mape_pct": 3.712507187417769,
+      "activity_max_abs_error_pct": 9.78707155993015
+    },
+    "observed-clock-diagnostic": {
+      "activity_count": 15,
+      "within_2_pct": 9,
+      "activity_mape_pct": 2.442515406645522,
+      "activity_max_abs_error_pct": 5.792182348368502
+    }
+  }
+}

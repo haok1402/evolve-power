@@ -1,0 +1,89 @@
+{
+  "job": "2087210",
+  "node": "pool1-00472",
+  "uuid": "b1dc2efc-e082-438b-9d58-6295d6b9fb2d",
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.1+cu132",
+  "precondition_seconds": 3.0,
+  "section": "calibration",
+  "captures": [
+    {
+      "ordinal": 0,
+      "name": "gemm",
+      "operations": [
+        "gemm"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 208.73700082302094,
+      "with_tracing_us": 207.00949430465698
+    },
+    {
+      "ordinal": 1,
+      "name": "attention",
+      "operations": [
+        "attention"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 98.89700263738632,
+      "with_tracing_us": 99.68600049614906
+    },
+    {
+      "ordinal": 2,
+      "name": "norm",
+      "operations": [
+        "norm"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 30.848000198602676,
+      "with_tracing_us": 31.53499960899353
+    },
+    {
+      "ordinal": 3,
+      "name": "elementwise",
+      "operations": [
+        "elementwise"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 25.056499987840652,
+      "with_tracing_us": 25.584000162780285
+    },
+    {
+      "ordinal": 4,
+      "name": "hbm_copy",
+      "operations": [
+        "hbm_copy"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 127.2680014371872,
+      "with_tracing_us": 128.2545030117035
+    },
+    {
+      "ordinal": 5,
+      "name": "dense_mix",
+      "operations": [
+        "gemm",
+        "gemm",
+        "attention",
+        "norm",
+        "hbm_copy"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 661.9260013103485,
+      "with_tracing_us": 650.82848072052
+    },
+    {
+      "ordinal": 6,
+      "name": "light_mix",
+      "operations": [
+        "attention",
+        "norm",
+        "elementwise",
+        "gemm",
+        "hbm_copy"
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 477.1425127983093,
+      "with_tracing_us": 477.50601172447205
+    }
+  ]
+}

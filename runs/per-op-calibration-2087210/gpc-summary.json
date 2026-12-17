@@ -1,0 +1,247 @@
+{
+  "source": "runs/per-op-calibration-2087210/case-metadata.json",
+  "cases": {
+    "gemm": {
+      "ordinal": 0,
+      "name": "gemm",
+      "operations": [
+        {
+          "op": "gemm",
+          "position": 0,
+          "activity": "nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_TNT",
+          "time_us": 201.089,
+          "clock_mhz": 1377.4899854876114,
+          "clock_cycles": 277191.892059375,
+          "windows": 448,
+          "full_clock_windows": 448,
+          "dram_read_throughput_pct": 14.999970214744875
+        }
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 208.73700082302094,
+      "with_tracing_us": 207.00949430465698,
+      "capture_time_shift_pct": -0.8275995686211068,
+      "median_clock_sample_interval_us": 20.0
+    },
+    "attention": {
+      "ordinal": 1,
+      "name": "attention",
+      "operations": [
+        {
+          "op": "attention",
+          "position": 0,
+          "activity": "flash_fwd_kernel",
+          "time_us": 98.336,
+          "clock_mhz": 1809.40381445647,
+          "clock_cycles": 178046.15777500003,
+          "windows": 896,
+          "full_clock_windows": 896,
+          "dram_read_throughput_pct": 0.9938369470938924
+        }
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 98.89700263738632,
+      "with_tracing_us": 99.68600049614906,
+      "capture_time_shift_pct": 0.7977975446391117,
+      "median_clock_sample_interval_us": 20.0
+    },
+    "norm": {
+      "ordinal": 2,
+      "name": "norm",
+      "operations": [
+        {
+          "op": "norm",
+          "position": 0,
+          "activity": "vectorized_layer_norm_kernel",
+          "time_us": 30.337,
+          "clock_mhz": 1972.2926470845555,
+          "clock_cycles": 59791.183159374996,
+          "windows": 2720,
+          "full_clock_windows": 2720,
+          "dram_read_throughput_pct": 21.781605299542264
+        }
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 30.848000198602676,
+      "with_tracing_us": 31.53499960899353,
+      "capture_time_shift_pct": 2.227046829512047,
+      "median_clock_sample_interval_us": 20.0
+    },
+    "elementwise": {
+      "ordinal": 3,
+      "name": "elementwise",
+      "operations": [
+        {
+          "op": "elementwise",
+          "position": 0,
+          "activity": "vectorized_elementwise_kernel",
+          "time_us": 24.193,
+          "clock_mhz": 1975.0048035587097,
+          "clock_cycles": 47768.82869856,
+          "windows": 3328,
+          "full_clock_windows": 3328,
+          "dram_read_throughput_pct": 56.24917349595485
+        }
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 25.056499987840652,
+      "with_tracing_us": 25.584000162780285,
+      "capture_time_shift_pct": 2.1052428519370947,
+      "median_clock_sample_interval_us": 20.0
+    },
+    "hbm_copy": {
+      "ordinal": 4,
+      "name": "hbm_copy",
+      "operations": [
+        {
+          "op": "hbm_copy",
+          "position": 0,
+          "activity": "memcpy",
+          "time_us": 126.561,
+          "clock_mhz": 1979.6820970721046,
+          "clock_cycles": 250434.63956875,
+          "windows": 704,
+          "full_clock_windows": 704,
+          "dram_read_throughput_pct": 43.940304463031254
+        }
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 127.2680014371872,
+      "with_tracing_us": 128.2545030117035,
+      "capture_time_shift_pct": 0.7751371620329683,
+      "median_clock_sample_interval_us": 20.0
+    },
+    "dense_mix": {
+      "ordinal": 5,
+      "name": "dense_mix",
+      "operations": [
+        {
+          "op": "gemm",
+          "position": 0,
+          "activity": "nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_TNT",
+          "time_us": 184.641,
+          "clock_mhz": 1523.7109981362519,
+          "clock_cycles": 281422.768340625,
+          "windows": 160,
+          "full_clock_windows": 160,
+          "dram_read_throughput_pct": 16.44574587662194
+        },
+        {
+          "op": "gemm",
+          "position": 1,
+          "activity": "nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_TNT",
+          "time_us": 180.929,
+          "clock_mhz": 1538.1386701383972,
+          "clock_cycles": 278485.10405937495,
+          "windows": 160,
+          "full_clock_windows": 160,
+          "dram_read_throughput_pct": 18.036049201606488
+        },
+        {
+          "op": "attention",
+          "position": 2,
+          "activity": "flash_fwd_kernel",
+          "time_us": 116.1925,
+          "clock_mhz": 1578.759815088101,
+          "clock_cycles": 183645.5228625,
+          "windows": 160,
+          "full_clock_windows": 160,
+          "dram_read_throughput_pct": 5.229213450882016
+        },
+        {
+          "op": "norm",
+          "position": 3,
+          "activity": "vectorized_layer_norm_kernel",
+          "time_us": 33.2475,
+          "clock_mhz": 1709.168325082683,
+          "clock_cycles": 56856.402078125,
+          "windows": 160,
+          "full_clock_windows": 160,
+          "dram_read_throughput_pct": 31.793185768749623
+        },
+        {
+          "op": "hbm_copy",
+          "position": 4,
+          "activity": "memcpy",
+          "time_us": 126.44900000000001,
+          "clock_mhz": 1682.547847212317,
+          "clock_cycles": 213392.564625,
+          "windows": 160,
+          "full_clock_windows": 160,
+          "dram_read_throughput_pct": 38.709552655598884
+        }
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 661.9260013103485,
+      "with_tracing_us": 650.82848072052,
+      "capture_time_shift_pct": -1.6765500324598004,
+      "median_clock_sample_interval_us": 20.0
+    },
+    "light_mix": {
+      "ordinal": 6,
+      "name": "light_mix",
+      "operations": [
+        {
+          "op": "attention",
+          "position": 0,
+          "activity": "flash_fwd_kernel",
+          "time_us": 109.61699999999999,
+          "clock_mhz": 1745.0094461267317,
+          "clock_cycles": 191456.87416,
+          "windows": 192,
+          "full_clock_windows": 192,
+          "dram_read_throughput_pct": 5.960136446673362
+        },
+        {
+          "op": "norm",
+          "position": 1,
+          "activity": "vectorized_layer_norm_kernel",
+          "time_us": 31.233,
+          "clock_mhz": 1877.2738025408598,
+          "clock_cycles": 58710.243,
+          "windows": 192,
+          "full_clock_windows": 192,
+          "dram_read_throughput_pct": 38.16486256722492
+        },
+        {
+          "op": "elementwise",
+          "position": 2,
+          "activity": "vectorized_elementwise_kernel",
+          "time_us": 25.312,
+          "clock_mhz": 1743.9388943455351,
+          "clock_cycles": 44178.9249,
+          "windows": 192,
+          "full_clock_windows": 192,
+          "dram_read_throughput_pct": 22.094805994176276
+        },
+        {
+          "op": "gemm",
+          "position": 3,
+          "activity": "nvjet_sm90_tst_256x128_64x4_1x2_h_bz_coopA_TNT",
+          "time_us": 179.2335,
+          "clock_mhz": 1592.9307076388013,
+          "clock_cycles": 285533.388821875,
+          "windows": 192,
+          "full_clock_windows": 192,
+          "dram_read_throughput_pct": 20.823569799957852
+        },
+        {
+          "op": "hbm_copy",
+          "position": 4,
+          "activity": "memcpy",
+          "time_us": 124.497,
+          "clock_mhz": 1855.4030471829349,
+          "clock_cycles": 231003.1471125,
+          "windows": 192,
+          "full_clock_windows": 192,
+          "dram_read_throughput_pct": 41.03177824025899
+        }
+      ],
+      "periods_per_graph": 8,
+      "without_tracing_us": 477.1425127983093,
+      "with_tracing_us": 477.50601172447205,
+      "capture_time_shift_pct": 0.07618246465419531,
+      "median_clock_sample_interval_us": 20.0
+    }
+  }
+}

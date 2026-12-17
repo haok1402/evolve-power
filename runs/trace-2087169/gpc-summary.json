@@ -13,7 +13,8 @@
           "clock_mhz": 1626.0079631587848,
           "clock_cycles": 284398.659,
           "windows": 24,
-          "full_clock_windows": 24
+          "full_clock_windows": 24,
+          "dram_read_throughput_pct": 19.105708586507497
         },
         {
           "op": "norm",
@@ -23,7 +24,8 @@
           "clock_mhz": 1829.0446740183993,
           "clock_cycles": 55399.9718,
           "windows": 24,
-          "full_clock_windows": 24
+          "full_clock_windows": 24,
+          "dram_read_throughput_pct": 12.613527292502209
         },
         {
           "op": "gemm",
@@ -33,7 +35,8 @@
           "clock_mhz": 1653.802849795067,
           "clock_cycles": 284406.4022,
           "windows": 24,
-          "full_clock_windows": 24
+          "full_clock_windows": 24,
+          "dram_read_throughput_pct": 21.620116632281466
         },
         {
           "op": "hbm_copy",
@@ -43,7 +46,8 @@
           "clock_mhz": 1943.604961710128,
           "clock_cycles": 241543.28247,
           "windows": 24,
-          "full_clock_windows": 24
+          "full_clock_windows": 24,
+          "dram_read_throughput_pct": 41.17180109294877
         },
         {
           "op": "attention",
@@ -53,7 +57,8 @@
           "clock_mhz": 1847.176576758573,
           "clock_cycles": 193105.82885877503,
           "windows": 24,
-          "full_clock_windows": 24
+          "full_clock_windows": 24,
+          "dram_read_throughput_pct": 11.215632548303375
         },
         {
           "op": "elementwise",
@@ -63,7 +68,8 @@
           "clock_mhz": 1805.6026954467516,
           "clock_cycles": 43023.480599999995,
           "windows": 24,
-          "full_clock_windows": 24
+          "full_clock_windows": 24,
+          "dram_read_throughput_pct": 23.047002176412537
         }
       ],
       "without_tracing_us": 673.2402443885803,
