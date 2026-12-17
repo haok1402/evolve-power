@@ -1,0 +1,91 @@
+{
+  "job_id": "2088408",
+  "node": "pool1-00984",
+  "rank": 0,
+  "uuid": "13108824-80f6-bb8e-19ea-820da7238ae8",
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.1+cu132",
+  "config": {
+    "seed": 43127,
+    "heads": 32,
+    "head_dim": 128,
+    "global_tokens": [
+      2048,
+      8192
+    ],
+    "sequence_partition": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "held_out": {
+      "preloaded": {
+        "streams": [
+          [
+            "local",
+            "remote",
+            "merge"
+          ]
+        ]
+      },
+      "serial_ring": {
+        "streams": [
+          [
+            "local",
+            "exchange",
+            "remote",
+            "merge"
+          ]
+        ]
+      },
+      "overlapped_ring": {
+        "streams": [
+          [
+            {
+              "op": "local"
+            },
+            {
+              "op": "remote",
+              "after": [
+                "receive"
+              ]
+            },
+            "merge"
+          ],
+          [
+            {
+              "op": "exchange",
+              "id": "receive"
+            }
+          ]
+        ]
+      },
+      "allgather_first": {
+        "streams": [
+          [
+            "allgather",
+            "local",
+            "remote",
+            "merge"
+          ]
+        ]
+      }
+    },
+    "validation_order": [
+      "preloaded",
+      "serial_ring",
+      "overlapped_ring",
+      "allgather_first",
+      "overlapped_ring",
+      "serial_ring"
+    ],
+    "max_relative_rms_error": 0.01,
+    "max_absolute_error": 0.025
+  },
+  "phase_target_seconds": 3
+}

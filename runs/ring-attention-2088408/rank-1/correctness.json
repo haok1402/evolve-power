@@ -1,0 +1,38 @@
+{
+  "2048": {
+    "preloaded": {
+      "relative_rms": 0.0029687590431421995,
+      "max_absolute": 0.001953125
+    },
+    "serial_ring": {
+      "relative_rms": 0.0029687590431421995,
+      "max_absolute": 0.001953125
+    },
+    "overlapped_ring": {
+      "relative_rms": 0.0029687590431421995,
+      "max_absolute": 0.001953125
+    },
+    "allgather_first": {
+      "relative_rms": 0.0029687590431421995,
+      "max_absolute": 0.001953125
+    }
+  },
+  "8192": {
+    "preloaded": {
+      "relative_rms": 0.0030051441863179207,
+      "max_absolute": 0.001953125
+    },
+    "serial_ring": {
+      "relative_rms": 0.0030051441863179207,
+      "max_absolute": 0.001953125
+    },
+    "overlapped_ring": {
+      "relative_rms": 0.0030051441863179207,
+      "max_absolute": 0.001953125
+    },
+    "allgather_first": {
+      "relative_rms": 0.0030051441863179207,
+      "max_absolute": 0.001953125
+    }
+  }
+}

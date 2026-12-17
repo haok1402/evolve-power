@@ -1,0 +1,78 @@
+{
+  "2048": {
+    "preloaded": {
+      "time_us": 145.4092303555446,
+      "active_board_w": 487.7593919653005,
+      "incremental_energy_uj": 53582.04745044177,
+      "active_board_energy_uj": 70924.71778436276,
+      "cap_model_time_us": 145.4092303555446,
+      "cap_model_board_w": 487.7593919653005,
+      "cap_model_board_energy_uj": 70924.71778436276
+    },
+    "serial_ring": {
+      "time_us": 225.33376110162553,
+      "active_board_w": 405.92808101210716,
+      "incremental_energy_uj": 64594.19072872854,
+      "active_board_energy_uj": 91469.30123122345,
+      "cap_model_time_us": 225.33376110162553,
+      "cap_model_board_w": 405.92808101210716,
+      "cap_model_board_energy_uj": 91469.30123122345
+    },
+    "overlapped_ring": {
+      "time_us": 170.79105547282998,
+      "active_board_w": 497.473949896814,
+      "incremental_energy_uj": 64594.19072872854,
+      "active_board_energy_uj": 84964.1009731146,
+      "cap_model_time_us": 170.79105547282998,
+      "cap_model_board_w": 497.473949896814,
+      "cap_model_board_energy_uj": 84964.1009731146
+    },
+    "allgather_first": {
+      "time_us": 235.14156403074279,
+      "active_board_w": 414.7249842317644,
+      "incremental_energy_uj": 69474.2137410189,
+      "active_board_energy_uj": 97519.08143488222,
+      "cap_model_time_us": 235.14156403074279,
+      "cap_model_board_w": 414.7249842317644,
+      "cap_model_board_energy_uj": 97519.08143488222
+    }
+  },
+  "8192": {
+    "preloaded": {
+      "time_us": 1136.393452441334,
+      "active_board_w": 657.3651031025046,
+      "incremental_energy_uj": 611490.0071758714,
+      "active_board_energy_uj": 747025.3990291085,
+      "cap_model_time_us": 1136.393452441334,
+      "cap_model_board_w": 657.3651031025046,
+      "cap_model_board_energy_uj": 747025.3990291085
+    },
+    "serial_ring": {
+      "time_us": 1388.3985243313034,
+      "active_board_w": 593.2929744891181,
+      "incremental_energy_uj": 658135.5536136742,
+      "active_board_energy_uj": 823727.0902768213,
+      "cap_model_time_us": 1388.3985243313034,
+      "cap_model_board_w": 593.2929744891181,
+      "cap_model_board_energy_uj": 823727.0902768213
+    },
+    "overlapped_ring": {
+      "time_us": 1136.393452441334,
+      "active_board_w": 698.4121069703933,
+      "incremental_energy_uj": 658135.5536136742,
+      "active_board_energy_uj": 793670.9454669114,
+      "cap_model_time_us": 1136.393452441334,
+      "cap_model_board_w": 698.4121069703933,
+      "cap_model_board_energy_uj": 793670.9454669114
+    },
+    "allgather_first": {
+      "time_us": 1422.8833403632323,
+      "active_board_w": 592.3302697974632,
+      "incremental_energy_uj": 673112.4006529263,
+      "active_board_energy_uj": 842816.8728876689,
+      "cap_model_time_us": 1422.8833403632323,
+      "cap_model_board_w": 592.3302697974632,
+      "cap_model_board_energy_uj": 842816.8728876689
+    }
+  }
+}

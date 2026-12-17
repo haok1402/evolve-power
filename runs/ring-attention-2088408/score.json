@@ -1,0 +1,336 @@
+{
+  "cases": {
+    "2048": {
+      "preloaded": {
+        "time_us": 150.13837396810595,
+        "time_range_us": [
+          150.13837396810595,
+          150.13837396810595
+        ],
+        "pair_energy_mj": 148.4013590971042,
+        "pair_incremental_energy_mj": 111.27527749838073,
+        "mean_board_w_per_gpu": 494.21528678813735,
+        "board_w_by_rank": [
+          483.5014198291792,
+          502.80298124929647
+        ],
+        "clock_mhz_by_rank": [
+          1875.8587837475177,
+          1874.1670106249833
+        ],
+        "uncapped_time_us": 145.4092303555446,
+        "capped_time_us": 145.4092303555446,
+        "capped_pair_energy_mj": 136.84700811360582,
+        "capped_mean_board_w_per_gpu": 470.55818870300385,
+        "incremental_energy_error_pct": -9.332650390108965,
+        "capped_time_error_pct": -3.149856687249042,
+        "capped_energy_error_pct": -7.785879491803016,
+        "capped_power_error_pct": -4.786800149157456
+      },
+      "serial_ring": {
+        "time_us": 232.09055834795245,
+        "time_range_us": [
+          231.90698894991803,
+          232.27412774598687
+        ],
+        "pair_energy_mj": 198.75957467663818,
+        "pair_incremental_energy_mj": 141.36843089517026,
+        "mean_board_w_per_gpu": 428.1940120516576,
+        "board_w_by_rank": [
+          418.7667191501723,
+          435.5720896545113
+        ],
+        "clock_mhz_by_rank": [
+          1909.1340507051957,
+          1909.5048681937737
+        ],
+        "uncapped_time_us": 225.33376110162553,
+        "capped_time_us": 225.33376110162553,
+        "capped_pair_energy_mj": 179.17802993982468,
+        "capped_mean_board_w_per_gpu": 397.58363119633765,
+        "incremental_energy_error_pct": -12.669540079823783,
+        "capped_time_error_pct": -2.9112762252900715,
+        "capped_energy_error_pct": -9.851874944223793,
+        "capped_power_error_pct": -7.148717635880219,
+        "interval_diagnostic": [
+          {
+            "overlap_us": 0,
+            "transport_us": 81.1840072274208,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 271.40799164772034
+          },
+          {
+            "overlap_us": 0,
+            "transport_us": 82.94399827718735,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 271.38400077819824
+          }
+        ]
+      },
+      "overlapped_ring": {
+        "time_us": 202.5134711973853,
+        "time_range_us": [
+          202.4685817879516,
+          202.558360606819
+        ],
+        "pair_energy_mj": 189.27934543394844,
+        "pair_incremental_energy_mj": 139.2019970665549,
+        "mean_board_w_per_gpu": 467.3253199276362,
+        "board_w_by_rank": [
+          455.7287364708609,
+          476.28776251903605
+        ],
+        "clock_mhz_by_rank": [
+          1898.1911735901879,
+          1899.0466446997914
+        ],
+        "uncapped_time_us": 170.79105547282998,
+        "capped_time_us": 170.79105547282998,
+        "capped_pair_energy_mj": 165.69075892262305,
+        "capped_mean_board_w_per_gpu": 485.0686075565054,
+        "incremental_energy_error_pct": -11.310395336022804,
+        "capped_time_error_pct": -15.664348419387952,
+        "capped_energy_error_pct": -12.462314077241443,
+        "capped_power_error_pct": 3.7967742966755313,
+        "interval_diagnostic": [
+          {
+            "overlap_us": 63.103997614234686,
+            "transport_us": 86.17599634453654,
+            "transport_overlapped_pct": 73.22688485311073,
+            "instrumented_time_us": 209.88799631595612
+          },
+          {
+            "overlap_us": 63.61599825322628,
+            "transport_us": 84.4159978441894,
+            "transport_overlapped_pct": 75.36012115931548,
+            "instrumented_time_us": 210.87199449539185
+          }
+        ]
+      },
+      "allgather_first": {
+        "time_us": 242.55239439662546,
+        "time_range_us": [
+          242.55239439662546,
+          242.55239439662546
+        ],
+        "pair_energy_mj": 212.24842988630385,
+        "pair_incremental_energy_mj": 152.27029272965783,
+        "mean_board_w_per_gpu": 437.5310959396919,
+        "board_w_by_rank": [
+          431.63677885409635,
+          441.48741281676973
+        ],
+        "clock_mhz_by_rank": [
+          1909.4792076940264,
+          1912.5798723857451
+        ],
+        "uncapped_time_us": 235.14156403074279,
+        "capped_time_us": 235.14156403074279,
+        "capped_pair_energy_mj": 190.22643403091848,
+        "capped_mean_board_w_per_gpu": 404.4934267895913,
+        "incremental_energy_error_pct": -13.258956852095771,
+        "capped_time_error_pct": -3.055352384509702,
+        "capped_energy_error_pct": -10.3755753892653,
+        "capped_power_error_pct": -7.5509305410956244,
+        "interval_diagnostic": [
+          {
+            "overlap_us": 0,
+            "transport_us": 91.61600051447749,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 281.76799416542053
+          },
+          {
+            "overlap_us": 0,
+            "transport_us": 93.34399923682213,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 280.9840142726898
+          }
+        ]
+      }
+    },
+    "8192": {
+      "preloaded": {
+        "time_us": 1120.14274086271,
+        "time_range_us": [
+          1120.14274086271,
+          1120.14274086271
+        ],
+        "pair_energy_mj": 1530.1913115676248,
+        "pair_incremental_energy_mj": 1253.203425656985,
+        "mean_board_w_per_gpu": 683.0340704565492,
+        "board_w_by_rank": [
+          690.1502574385804,
+          690.4312066009429
+        ],
+        "clock_mhz_by_rank": [
+          1818.336245077838,
+          1828.2657704609392
+        ],
+        "uncapped_time_us": 1136.393452441334,
+        "capped_time_us": 1136.393452441334,
+        "capped_pair_energy_mj": 1481.7520917116228,
+        "capped_mean_board_w_per_gpu": 651.9538142922017,
+        "incremental_energy_error_pct": -4.185887149138601,
+        "capped_time_error_pct": 1.4507714941854655,
+        "capped_energy_error_pct": -3.1655662589260003,
+        "capped_power_error_pct": -4.550322964646991
+      },
+      "serial_ring": {
+        "time_us": 1346.6992144999297,
+        "time_range_us": [
+          1344.4483435672262,
+          1348.9500854326332
+        ],
+        "pair_energy_mj": 1788.6147987070813,
+        "pair_incremental_energy_mj": 1455.604232487134,
+        "mean_board_w_per_gpu": 664.0736028687921,
+        "board_w_by_rank": [
+          655.1539707408418,
+          672.3156293586519
+        ],
+        "clock_mhz_by_rank": [
+          1862.6733880341953,
+          1871.0899292554782
+        ],
+        "uncapped_time_us": 1388.3985243313034,
+        "capped_time_us": 1388.3985243313034,
+        "capped_pair_energy_mj": 1637.512697524191,
+        "capped_mean_board_w_per_gpu": 589.7127765649524,
+        "incremental_energy_error_pct": -11.089104117542814,
+        "capped_time_error_pct": 3.0964085656542073,
+        "capped_energy_error_pct": -8.447995694328137,
+        "capped_power_error_pct": -11.19767838724528,
+        "interval_diagnostic": [
+          {
+            "overlap_us": 0,
+            "transport_us": 265.4079794883728,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 1387.6880407333374
+          },
+          {
+            "overlap_us": 0,
+            "transport_us": 230.04800081253052,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 1382.5199604034424
+          }
+        ]
+      },
+      "overlapped_ring": {
+        "time_us": 1240.2336299419403,
+        "time_range_us": [
+          1238.5096045640798,
+          1241.9576553198008
+        ],
+        "pair_energy_mj": 1715.6272792864388,
+        "pair_incremental_energy_mj": 1408.943426719294,
+        "mean_board_w_per_gpu": 691.6548777050793,
+        "board_w_by_rank": [
+          691.2774955571599,
+          691.199749410375
+        ],
+        "clock_mhz_by_rank": [
+          1842.3061275899572,
+          1831.9484974016316
+        ],
+        "uncapped_time_us": 1136.393452441334,
+        "capped_time_us": 1136.393452441334,
+        "capped_pair_energy_mj": 1575.197110809054,
+        "capped_mean_board_w_per_gpu": 693.0685439206951,
+        "incremental_energy_error_pct": -8.144589834896232,
+        "capped_time_error_pct": -8.372630365253642,
+        "capped_energy_error_pct": -8.18535413681416,
+        "capped_power_error_pct": 0.20438896061953926,
+        "interval_diagnostic": [
+          {
+            "overlap_us": 550.7200118154287,
+            "transport_us": 554.1120117995888,
+            "transport_overlapped_pct": 99.3878494037435,
+            "instrumented_time_us": 1183.0159425735474
+          },
+          {
+            "overlap_us": 252.6400056667626,
+            "transport_us": 255.8080058079213,
+            "transport_overlapped_pct": 98.76157115131984,
+            "instrumented_time_us": 1181.488037109375
+          }
+        ]
+      },
+      "allgather_first": {
+        "time_us": 1408.4427410906012,
+        "time_range_us": [
+          1408.4427410906012,
+          1408.4427410906012
+        ],
+        "pair_energy_mj": 1824.4935330141432,
+        "pair_incremental_energy_mj": 1476.2150832690606,
+        "mean_board_w_per_gpu": 647.698866196499,
+        "board_w_by_rank": [
+          643.8792621336162,
+          650.8780259154472
+        ],
+        "clock_mhz_by_rank": [
+          1863.9580702254461,
+          1867.7006166017788
+        ],
+        "uncapped_time_us": 1422.8833403632323,
+        "capped_time_us": 1422.8833403632323,
+        "capped_pair_energy_mj": 1674.5954173176,
+        "capped_mean_board_w_per_gpu": 588.4514105316993,
+        "incremental_energy_error_pct": -10.396112042875384,
+        "capped_time_error_pct": 1.0252883451583816,
+        "capped_energy_error_pct": -8.21587541880211,
+        "capped_power_error_pct": -9.147376775988558,
+        "interval_diagnostic": [
+          {
+            "overlap_us": 0,
+            "transport_us": 311.48800579831004,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 1452.2639513015747
+          },
+          {
+            "overlap_us": 0,
+            "transport_us": 291.6159969754517,
+            "transport_overlapped_pct": 0.0,
+            "instrumented_time_us": 1443.8400268554688
+          }
+        ]
+      }
+    }
+  },
+  "contrasts": {
+    "2048": {
+      "isolated_exchange_pair_incremental_mj": 22.567356003855412,
+      "serial_extra_pair_incremental_mj": 30.093153396789532,
+      "overlap_time_change_vs_serial_pct": -12.743770087460815,
+      "overlap_energy_change_vs_serial_pct": -4.769696885351626
+    },
+    "8192": {
+      "isolated_exchange_pair_incremental_mj": 93.4450190974311,
+      "serial_extra_pair_incremental_mj": 202.4008068301489,
+      "overlap_time_change_vs_serial_pct": -7.905669165888929,
+      "overlap_energy_change_vs_serial_pct": -4.080672902483096
+    }
+  },
+  "metrics": {
+    "capped_time_error_pct": {
+      "mape_pct": 4.840741560836058,
+      "max_abs_pct": 15.664348419387952,
+      "within_2_pct": 2,
+      "cases": 8
+    },
+    "capped_energy_error_pct": {
+      "mape_pct": 8.561304426425496,
+      "max_abs_pct": 12.462314077241443,
+      "within_2_pct": 0,
+      "cases": 8
+    },
+    "capped_power_error_pct": {
+      "mape_pct": 6.04787371391365,
+      "max_abs_pct": 11.19767838724528,
+      "within_2_pct": 1,
+      "cases": 8
+    }
+  },
+  "max_relative_rms": 0.0030051441863179207,
+  "max_absolute_error": 0.001953125
+}

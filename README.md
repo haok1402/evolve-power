@@ -96,3 +96,7 @@ clock traces and the experimental clock-ratio predictor.
 The [transformer forward power study](TRANSFORMER-POWER.md) profiles board
 energy and tests composition for serial, interleaved, and concurrent forward
 schedules. The power-budget CLI accepts new mixtures of profiled operations.
+
+The [ring-attention follow-up](RING-ATTENTION-POWER.md) compares preloaded
+K/V, a serialized NCCL exchange, overlapped exchange, and AllGather on two
+H200s.

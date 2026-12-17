@@ -130,13 +130,17 @@ def phase(graph, telemetry, name, seconds, idle_w, rows):
     queue = 8
     batch = graph.measure_for(queue=queue, seconds=seconds, phase=name)
     rows.extend(batch)
+    return phase_statistics(batch, graph.periods_per_graph * queue, telemetry, idle_w)
+
+
+def phase_statistics(batch, periods_per_batch, telemetry, idle_w):
     cutoff = batch[0]["host_start_ns"] + 1_000_000_000
     late = [row for row in batch if row["host_start_ns"] >= cutoff]
     start, end = late[0]["host_start_ns"], late[-1]["host_end_ns"]
     sensors = [row for row in telemetry.samples if start <= row["host_ns"] <= end]
     average_w = energy_slope(sensors)
     event_us = mean(row["event_us_per_period"] for row in late)
-    wall_us = (1e-3 * (end - start)) / (len(late) * queue * graph.periods_per_graph)
+    wall_us = (1e-3 * (end - start)) / (len(late) * periods_per_batch)
     energy_uj = (average_w - idle_w) * wall_us
     clocks = [1000 * row["stamp_cycles_per_period"] / row["stamp_ns_per_period"]
               for row in late if row["stamp_cycles_per_period"] is not None]

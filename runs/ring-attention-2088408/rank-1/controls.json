@@ -1,0 +1,44 @@
+{
+  "start": {
+    "time_us": 207.51720368862152,
+    "elapsed_wall_us_per_period": 207.69517304687503,
+    "device_duty": 0.9991431223189123,
+    "board_w": 692.6204283112324,
+    "nvml_w": 690.929,
+    "active_board_w": 693.1121425361481,
+    "incremental_energy_uj": 119082.52860419547,
+    "active_board_energy_uj": 143832.6936617307,
+    "effective_window_clock_mhz": 1357.9610166107532,
+    "temperature_c": 50,
+    "samples": 43,
+    "phase_seconds": 3.1781792760000003
+  },
+  "after-2048": {
+    "time_us": 208.1090584397316,
+    "elapsed_wall_us_per_period": 208.36872880859374,
+    "device_duty": 0.9987537939577263,
+    "board_w": 692.2537621119017,
+    "nvml_w": 690.764,
+    "active_board_w": 692.968711385622,
+    "incremental_energy_uj": 119392.3116555158,
+    "active_board_energy_uj": 144213.0660546559,
+    "effective_window_clock_mhz": 1359.8149324854605,
+    "temperature_c": 62.0,
+    "samples": 42,
+    "phase_seconds": 3.1430049700000002
+  },
+  "after-8192": {
+    "time_us": 210.7168367275825,
+    "elapsed_wall_us_per_period": 210.90615985576923,
+    "device_duty": 0.9991023347619803,
+    "board_w": 690.2538012495761,
+    "nvml_w": 690.686,
+    "active_board_w": 690.7668158562626,
+    "incremental_energy_uj": 120424.41941332708,
+    "active_board_energy_uj": 145556.1983536161,
+    "effective_window_clock_mhz": 1339.8759092828707,
+    "temperature_c": 74.0,
+    "samples": 42,
+    "phase_seconds": 3.129891809
+  }
+}

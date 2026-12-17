@@ -44,11 +44,9 @@ class UniqueId(C.Structure):
     _fields_ = [("bytes", C.c_char * 128)]
 
 
-class AllReduce:
+class NcclCommunicator:
     def __init__(self, rendezvous, rank):
         self.lib = C.CDLL("libnccl.so.2")
-        self.source = random_tensor((32 << 20,))
-        self.destination = torch.empty_like(self.source)
         token = UniqueId()
         if rank == 0:
             self.call("ncclGetUniqueId", C.byref(token))
@@ -69,15 +67,22 @@ class AllReduce:
             self.lib.ncclGetErrorString.restype = C.c_char_p
             raise RuntimeError(f"{name} failed: {self.lib.ncclGetErrorString(status)!r}")
 
+    def close(self):
+        self.call("ncclCommDestroy", self.comm)
+
+
+class AllReduce(NcclCommunicator):
+    def __init__(self, rendezvous, rank):
+        self.source = random_tensor((32 << 20,))
+        self.destination = torch.empty_like(self.source)
+        super().__init__(rendezvous, rank)
+
     def __call__(self):
         self.call(
             "ncclAllReduce", C.c_void_p(self.source.data_ptr()), C.c_void_p(self.destination.data_ptr()),
             C.c_size_t(self.source.numel()), 9, 0, self.comm,
             C.c_void_p(torch.cuda.current_stream().cuda_stream),
         )
-
-    def close(self):
-        self.call("ncclCommDestroy", self.comm)
 
 
 def phase(graph, name, count):

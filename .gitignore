@@ -4,3 +4,4 @@ __pycache__/
 /runs/per-op-*/case.*.nsys-rep
 /runs/trace-2087169/replay.nsys-rep
 /runs/trace-2087169/replay.sqlite
+/runs/ring-attention-*/nccl-*.log

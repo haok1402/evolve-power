@@ -1,0 +1,5 @@
+NCCL log excerpts with timestamps and process identifiers removed.
+0[0] -> 1[1] via P2P/CUMEM
+1[1] -> 0[0] via P2P/CUMEM
+AllGather: 16777216 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}
+AllGather: 67108864 Bytes -> Algo RING proto SIMPLE channel{Lo..Hi}={0..23}

@@ -1,0 +1,190 @@
+{
+  "2048": {
+    "preloaded": [
+      {
+        "time_us": 149.80609203882264,
+        "elapsed_wall_us_per_period": 150.40125015096618,
+        "device_duty": 0.9960428645935713,
+        "board_w": 502.80298124929647,
+        "nvml_w": 504.2635,
+        "active_board_w": 504.32671064557263,
+        "incremental_energy_uj": 57684.13833147423,
+        "active_board_energy_uj": 75551.21363260734,
+        "effective_window_clock_mhz": 1874.1670106249833,
+        "temperature_c": 51.0,
+        "samples": 40,
+        "phase_seconds": 2.992885084
+      }
+    ],
+    "serial_ring": [
+      {
+        "time_us": 232.27412774598687,
+        "elapsed_wall_us_per_period": 233.0629057800752,
+        "device_duty": 0.996615600275607,
+        "board_w": 434.12627541411496,
+        "nvml_w": 434.069,
+        "active_board_w": 435.195500306762,
+        "incremental_energy_uj": 73381.78097400605,
+        "active_board_energy_uj": 101084.65523273151,
+        "effective_window_clock_mhz": 1909.0015825247756,
+        "temperature_c": 51,
+        "samples": 39,
+        "phase_seconds": 2.997092335
+      },
+      {
+        "time_us": 231.9000626900303,
+        "elapsed_wall_us_per_period": 232.68562383395525,
+        "device_duty": 0.9966239377793038,
+        "board_w": 437.01790389490753,
+        "nvml_w": 437.66600000000005,
+        "active_board_w": 438.0942812056606,
+        "incremental_energy_uj": 73935.83101388748,
+        "active_board_energy_uj": 101594.09127573646,
+        "effective_window_clock_mhz": 1910.008153862772,
+        "temperature_c": 54.0,
+        "samples": 40,
+        "phase_seconds": 3.008283768
+      }
+    ],
+    "overlapped_ring": [
+      {
+        "time_us": 202.558360606819,
+        "elapsed_wall_us_per_period": 203.35300608766235,
+        "device_duty": 0.9960922855475233,
+        "board_w": 475.48682636980607,
+        "nvml_w": 476.29200000000003,
+        "active_board_w": 476.88428864899157,
+        "incremental_energy_uj": 72438.16602369255,
+        "active_board_energy_uj": 96596.8997078888,
+        "effective_window_clock_mhz": 1898.6044944233638,
+        "temperature_c": 52.0,
+        "samples": 40,
+        "phase_seconds": 3.0062664690000003
+      },
+      {
+        "time_us": 202.4685817879516,
+        "elapsed_wall_us_per_period": 203.2322036323052,
+        "device_duty": 0.9962426139622284,
+        "board_w": 477.088698668266,
+        "nvml_w": 478.1275,
+        "active_board_w": 478.43823985459346,
+        "incremental_energy_uj": 72720.68595384367,
+        "active_board_energy_uj": 96868.71189648335,
+        "effective_window_clock_mhz": 1899.488794976219,
+        "temperature_c": 54.0,
+        "samples": 40,
+        "phase_seconds": 3.0046892040000004
+      }
+    ],
+    "allgather_first": [
+      {
+        "time_us": 242.55239439662546,
+        "elapsed_wall_us_per_period": 243.30467346191406,
+        "device_duty": 0.996908078029967,
+        "board_w": 441.48741281676973,
+        "nvml_w": 441.821,
+        "active_board_w": 442.48678001603065,
+        "incremental_energy_uj": 78397.48525723595,
+        "active_board_energy_uj": 107326.22798174112,
+        "effective_window_clock_mhz": 1912.5798723857451,
+        "temperature_c": 53,
+        "samples": 39,
+        "phase_seconds": 3.0045097810000003
+      }
+    ]
+  },
+  "8192": {
+    "preloaded": [
+      {
+        "time_us": 1120.14274086271,
+        "elapsed_wall_us_per_period": 1120.9331796875001,
+        "device_duty": 0.9992948385870687,
+        "board_w": 690.4312066009429,
+        "nvml_w": 691.423,
+        "active_board_w": 690.8342530566312,
+        "incremental_energy_uj": 640235.7719672391,
+        "active_board_energy_uj": 773832.9737006978,
+        "effective_window_clock_mhz": 1828.2657704609392,
+        "temperature_c": 67.5,
+        "samples": 40,
+        "phase_seconds": 3.009624388
+      }
+    ],
+    "serial_ring": [
+      {
+        "time_us": 1348.9500854326332,
+        "elapsed_wall_us_per_period": 1349.8082466032608,
+        "device_duty": 0.999364234754983,
+        "board_w": 660.0395823946523,
+        "nvml_w": 659.5329999999999,
+        "active_board_w": 660.3836048799429,
+        "incremental_energy_uj": 729937.9205783608,
+        "active_board_energy_uj": 890824.5202211093,
+        "effective_window_clock_mhz": 1865.68908368257,
+        "temperature_c": 68.0,
+        "samples": 40,
+        "phase_seconds": 3.027407505
+      },
+      {
+        "time_us": 1344.4483435672262,
+        "elapsed_wall_us_per_period": 1345.3538451086956,
+        "device_duty": 0.9993269417226096,
+        "board_w": 684.5916763226517,
+        "nvml_w": 681.905,
+        "active_board_w": 684.9724283603113,
+        "incremental_energy_uj": 760560.360873888,
+        "active_board_energy_uj": 920910.0466982409,
+        "effective_window_clock_mhz": 1876.490774828386,
+        "temperature_c": 73,
+        "samples": 39,
+        "phase_seconds": 3.0147324920000003
+      }
+    ],
+    "overlapped_ring": [
+      {
+        "time_us": 1238.5096045640798,
+        "elapsed_wall_us_per_period": 1239.4303575721153,
+        "device_duty": 0.999257115978796,
+        "board_w": 690.6106423818587,
+        "nvml_w": 689.263,
+        "active_board_w": 691.0353992351116,
+        "incremental_energy_uj": 708139.3963832365,
+        "active_board_energy_uj": 855853.9790464591,
+        "effective_window_clock_mhz": 1838.362190519329,
+        "temperature_c": 70,
+        "samples": 41,
+        "phase_seconds": 3.099610767
+      },
+      {
+        "time_us": 1241.9576553198008,
+        "elapsed_wall_us_per_period": 1242.853828125,
+        "device_duty": 0.999278939498017,
+        "board_w": 691.7888564388913,
+        "nvml_w": 689.971,
+        "active_board_w": 692.2019764884344,
+        "incremental_energy_uj": 711559.7188932486,
+        "active_board_energy_uj": 859685.5437273078,
+        "effective_window_clock_mhz": 1825.5348042839341,
+        "temperature_c": 72,
+        "samples": 41,
+        "phase_seconds": 3.095739343
+      }
+    ],
+    "allgather_first": [
+      {
+        "time_us": 1408.4427410906012,
+        "elapsed_wall_us_per_period": 1409.3006825284092,
+        "device_duty": 0.9993912289630991,
+        "board_w": 650.8780259154472,
+        "nvml_w": 651.1595,
+        "active_board_w": 651.2018518285767,
+        "incremental_energy_uj": 749198.3505752581,
+        "active_board_energy_uj": 917180.521192716,
+        "effective_window_clock_mhz": 1867.7006166017788,
+        "temperature_c": 70.0,
+        "samples": 40,
+        "phase_seconds": 3.0702656630000003
+      }
+    ]
+  }
+}
