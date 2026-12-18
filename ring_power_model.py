@@ -168,14 +168,14 @@ def score_run(run):
 def add_validation_ranges(estimates, report, layout):
     same_layout = [schedules[layout] for schedules in report["cases"].values() if layout in schedules]
     for method, prediction in estimates.items():
+        residual_rows = [row["errors_pct"][method] for row in same_layout if method in row["errors_pct"]]
         ranges = {}
         for key in METRICS:
-            residuals = [row["errors_pct"][method][key] for row in same_layout
-                         if key in row["errors_pct"].get(method, {})]
+            residuals = [row[key] for row in residual_rows if key in row]
             if residuals:
                 ranges[key] = observed_interval(prediction[key], residuals)
         prediction["observed_ranges"] = ranges
-        prediction["range_validation_count"] = len(same_layout)
+        prediction["range_validation_count"] = len(residual_rows)
     return estimates
 
 

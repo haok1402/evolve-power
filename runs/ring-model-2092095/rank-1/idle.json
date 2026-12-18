@@ -1,0 +1,9 @@
+{
+  "power_w": 119.75114773971336,
+  "host_start_ns": 3188779312357573,
+  "host_end_ns": 3188781512427312,
+  "nvml_w": 120.258,
+  "temperature_c": 36.0,
+  "cap_w": 700.0,
+  "memory_clock_mhz": 3201.0
+}

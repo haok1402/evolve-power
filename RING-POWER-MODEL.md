@@ -89,3 +89,49 @@ GPUs. The second suite sets aside 2,560, 5,120, and 7,168 tokens for
 validation. None of these sizes informed the coefficients or the
 choice of measurement anchors.
 [Second holdouts](schedules/ring-power-saturation-holdout.json) · [Frozen forecasts](runs/ring-power-saturation-predictions.json)
+
+| Method on the second holdout set | Mean power error | Worst power error | Within 2% |
+|---|---:|---:|---:|
+| Layout-conditioned energy and time | 1.65% | 5.71% | 8/12 |
+| Cap headroom, two anchors | 3.88% | 8.30% | 4/12 |
+| Cap headroom, extra measured midpoint | 3.91% | 8.22% | 4/12 |
+| Two-second replay | 0.41% | 1.36% | 12/12 |
+
+The headroom model overpredicted the shortest cases. Adding the midpoint
+did not improve its average power error. This rules out using a smooth
+saturation curve as a 2% predictor for these variants.
+[Second-set measured scores](runs/ring-model-2092095/score.json)
+
+## What the model can support
+
+Across both holdout sets, measured average power ranged from 446 to
+685 W per GPU. The layout-conditioned zero-GPU model averaged 3.14%
+absolute power error and was within 2% for nine of 24 cases. The
+two-second replay estimates were within 2% for all 24 cases.
+
+| Replay estimate | Mean absolute error | Worst absolute error |
+|---|---:|---:|
+| Mean board power per GPU | 0.56% | 1.66% |
+| Energy across both GPUs | 0.52% | 1.65% |
+| Slowest-rank period | 0.14% | 0.59% |
+
+The short measurement cost 3.83–4.08 summed GPU seconds per new
+schedule because the two boards replayed together. Whole experiment
+allocations were 144 and 145 wall seconds on two GPUs, including CUDA
+initialization, correctness checks, controls, and the longer validation.
+The error figures describe differences between the short and four-second
+windows on the tested rank pairs. They establish repeatability for these
+workloads over that interval. Long thermal drift, different parallel
+layouts, and peak power require additional evidence.
+[First-set scores](runs/ring-model-2091984/score.json) · [Second-set scores](runs/ring-model-2092095/score.json) · [Slurm accounting](runs/ring-power-model-accounting.psv)
+
+A zero-GPU forecast with empirical error ranges can be generated from
+historical residuals for the same layout. Each displayed range uses
+only the methods scored in the supplied report and is an observed
+envelope from three other sequence lengths.
+
+```bash
+python3 -B ring_power_model.py predict runs/ring-attention-2088408 5120 overlapped_ring \
+  --midpoint-run runs/ring-model-2091984 \
+  --validation runs/ring-model-2092095/score.json
+```

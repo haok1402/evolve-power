@@ -14,3 +14,7 @@ transformer-constant-incremental-energy,transformer-prefill-128,4,0,7.5051,10.97
 ring-attention-additive,ring-attention-nvlink-2048-8192,8,2,4.8407,15.6643,6,0,runs/ring-attention-2088408/score.json; 8.5613 pct energy MAPE and two devices during communication calibration
 ring-conditioned-energy-time,ring-model-interpolation-I,12,9,1.3283,4.4607,,0,runs/ring-model-2091984/score.json; power 4.6215 pct MAPE
 ring-short-replay,ring-model-interpolation-I,12,12,0.1376,0.5927,,4,runs/ring-model-2091984/score.json; power 0.7220 pct MAPE and two GPUs
+ring-conditioned-energy-time,ring-model-interpolation-II,12,8,1.6902,6.0677,,0,runs/ring-model-2092095/score.json; power 1.6528 pct MAPE
+ring-headroom-two-anchor,ring-model-interpolation-II,12,8,1.6902,6.0677,,0,runs/ring-model-2092095/score.json; power 3.8839 pct MAPE
+ring-headroom-intermediate-anchor,ring-model-interpolation-II,12,6,2.3666,6.1884,,0,runs/ring-model-2092095/score.json; power 3.9113 pct MAPE and four additional short calibration replays
+ring-short-replay,ring-model-interpolation-II,12,12,0.1434,0.3779,,4,runs/ring-model-2092095/score.json; power 0.4062 pct MAPE and two GPUs

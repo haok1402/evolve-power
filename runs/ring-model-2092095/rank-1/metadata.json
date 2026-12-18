@@ -1,0 +1,30 @@
+{
+  "job_id": "2092095",
+  "node": "pool1-00802",
+  "rank": 1,
+  "uuid": "51b43dae-b726-f111-976a-df13df99d662",
+  "gpu": "NVIDIA H200",
+  "torch": "2.14.1+cu132",
+  "spec": {
+    "anchor_run": "runs/ring-attention-2088408",
+    "anchors": [
+      2048,
+      8192
+    ],
+    "midpoint_run": "runs/ring-model-2091984",
+    "midpoint_tokens": 4096,
+    "held_out_tokens": [
+      2560,
+      5120,
+      7168
+    ],
+    "layouts": [
+      "preloaded",
+      "serial_ring",
+      "overlapped_ring",
+      "allgather_first"
+    ],
+    "short_seconds": 2.0,
+    "validation_seconds": 4.0
+  }
+}

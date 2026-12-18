@@ -1,0 +1,1016 @@
+{
+  "cases": {
+    "2560": {
+      "preloaded": {
+        "actual": {
+          "time_us": 214.20102160837916,
+          "pair_energy_mj": 211.37061404420965,
+          "mean_board_w_per_gpu": 493.3931044237868
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 194.7423373947333,
+            "pair_energy_mj": 197.00992715600364,
+            "mean_board_w_per_gpu": 505.82202563552994
+          },
+          "conditioned_energy_time": {
+            "time_us": 201.20393738175449,
+            "pair_energy_mj": 209.89195603750545,
+            "mean_board_w_per_gpu": 521.5900811107556
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 509.9501854271717
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 532.8549617303166,
+            "time_us": 201.20393738175449,
+            "pair_energy_mj": 214.4250327070876
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 533.9545180175007,
+            "time_us": 200.94532283373934,
+            "pair_energy_mj": 214.59132600312074
+          },
+          "short_replay": {
+            "time_us": 214.2145819451711,
+            "pair_energy_mj": 211.30657036777032,
+            "mean_board_w_per_gpu": 493.2123864981678
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -9.084309714088057,
+            "pair_energy_mj": -6.794079183212465,
+            "mean_board_w_per_gpu": 2.519070716697258
+          },
+          "conditioned_energy_time": {
+            "time_us": -6.06770412626092,
+            "pair_energy_mj": -0.699557037949905,
+            "mean_board_w_per_gpu": 5.714910977505228
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 3.355758492555583
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 41.87470269117377
+          },
+          "two_anchor_headroom": {
+            "time_us": -6.06770412626092,
+            "pair_energy_mj": 1.445053597771695,
+            "mean_board_w_per_gpu": 7.998056104293494
+          },
+          "piecewise_headroom": {
+            "time_us": -6.188438633535109,
+            "pair_energy_mj": 1.5237273986616895,
+            "mean_board_w_per_gpu": 8.220912134774139
+          },
+          "short_replay": {
+            "time_us": 0.006330659251818638,
+            "pair_energy_mj": -0.030299233755326505,
+            "mean_board_w_per_gpu": -0.03662757424022223
+          }
+        },
+        "replay_gpu_seconds": 4.006239796
+      },
+      "serial_ring": {
+        "actual": {
+          "time_us": 311.34592692057294,
+          "pair_energy_mj": 277.416111611868,
+          "mean_board_w_per_gpu": 445.511066028237
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 289.0069132361383,
+            "pair_energy_mj": 248.7934143144183,
+            "mean_board_w_per_gpu": 430.42813669847607
+          },
+          "conditioned_energy_time": {
+            "time_us": 301.00739015129784,
+            "pair_energy_mj": 274.3238563666448,
+            "mean_board_w_per_gpu": 455.67628128458756
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 447.85064461975213
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 470.37355234203324,
+            "time_us": 301.00739015129784,
+            "pair_energy_mj": 283.1718307733407
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 468.04882746450954,
+            "time_us": 298.8762002694488,
+            "pair_energy_mj": 279.77731018632693
+          },
+          "short_replay": {
+            "time_us": 312.05832064151764,
+            "pair_energy_mj": 277.08291406921484,
+            "mean_board_w_per_gpu": 443.9601442121433
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -7.174981829819638,
+            "pair_energy_mj": -10.317604529579604,
+            "mean_board_w_per_gpu": -3.3855341606273237
+          },
+          "conditioned_energy_time": {
+            "time_us": -3.3205948353108083,
+            "pair_energy_mj": -1.1146631777283256,
+            "mean_board_w_per_gpu": 2.2816975899104364
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 0.5251448886270493
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 57.1229209277673
+          },
+          "two_anchor_headroom": {
+            "time_us": -3.3205948353108083,
+            "pair_energy_mj": 2.0747602322122694,
+            "mean_board_w_per_gpu": 5.580666387357569
+          },
+          "piecewise_headroom": {
+            "time_us": -4.005103511216079,
+            "pair_energy_mj": 0.8511396691200268,
+            "mean_board_w_per_gpu": 5.0588555829147674
+          },
+          "short_replay": {
+            "time_us": 0.22881099746214772,
+            "pair_energy_mj": -0.12010749509724361,
+            "mean_board_w_per_gpu": -0.3481219512503464
+          }
+        },
+        "replay_gpu_seconds": 4.009761093
+      },
+      "overlapped_ring": {
+        "actual": {
+          "time_us": 272.9803986482687,
+          "pair_energy_mj": 263.9882762599428,
+          "mean_board_w_per_gpu": 483.5297288141334
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 213.5287097088448,
+            "pair_energy_mj": 230.1292322734257,
+            "mean_board_w_per_gpu": 538.8718748575225
+          },
+          "conditioned_energy_time": {
+            "time_us": 264.344436526742,
+            "pair_energy_mj": 261.5603770411503,
+            "mean_board_w_per_gpu": 494.73403049034835
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 486.01944974242315
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 523.6781676420696,
+            "time_us": 264.344436526742,
+            "pair_energy_mj": 276.8628202933993
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 519.9967915502339,
+            "time_us": 261.17342232080495,
+            "pair_energy_mj": 271.6186832900256
+          },
+          "short_replay": {
+            "time_us": 272.73332288390714,
+            "pair_energy_mj": 263.5491135995514,
+            "mean_board_w_per_gpu": 483.1626564967546
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -21.778739145306382,
+            "pair_energy_mj": -12.82596502625628,
+            "mean_board_w_per_gpu": 11.445448489613419
+          },
+          "conditioned_energy_time": {
+            "time_us": -3.1635832331881053,
+            "pair_energy_mj": -0.919699637116389,
+            "mean_board_w_per_gpu": 2.317189824851873
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 0.514905450466463
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 44.76876152305347
+          },
+          "two_anchor_headroom": {
+            "time_us": -3.1635832331881053,
+            "pair_energy_mj": 4.876937800366288,
+            "mean_board_w_per_gpu": 8.303199666006279
+          },
+          "piecewise_headroom": {
+            "time_us": -4.32521030298475,
+            "pair_energy_mj": 2.890434051915758,
+            "mean_board_w_per_gpu": 7.541845012412507
+          },
+          "short_replay": {
+            "time_us": -0.09051044162329269,
+            "pair_energy_mj": -0.16635688016650718,
+            "mean_board_w_per_gpu": -0.0759151496804722
+          }
+        },
+        "replay_gpu_seconds": 4.025942227
+      },
+      "allgather_first": {
+        "actual": {
+          "time_us": 322.32555613986085,
+          "pair_energy_mj": 294.85531186741576,
+          "mean_board_w_per_gpu": 457.3874243770398
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 300.8711339238232,
+            "pair_energy_mj": 262.0113447140384,
+            "mean_board_w_per_gpu": 435.4212072407989
+          },
+          "conditioned_energy_time": {
+            "time_us": 314.6028149620344,
+            "pair_energy_mj": 290.71417833363313,
+            "mean_board_w_per_gpu": 462.0336572142812
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 455.0450767944258
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 470.5451219023102,
+            "time_us": 314.6028149620344,
+            "pair_energy_mj": 296.06963983424083
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 474.9428349472527,
+            "time_us": 312.9810032416052,
+            "pair_energy_mj": 297.2961699284065
+          },
+          "short_replay": {
+            "time_us": 322.44211559494335,
+            "pair_energy_mj": 293.4666444407694,
+            "mean_board_w_per_gpu": 455.06872434962344
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -6.656134398083013,
+            "pair_energy_mj": -11.139011519027997,
+            "mean_board_w_per_gpu": -4.802540683351497
+          },
+          "conditioned_energy_time": {
+            "time_us": -2.39594442039075,
+            "pair_energy_mj": -1.4044629237151884,
+            "mean_board_w_per_gpu": 1.0158199787782873
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -0.5121145571075236
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 53.0431233332219
+          },
+          "two_anchor_headroom": {
+            "time_us": -2.39594442039075,
+            "pair_energy_mj": 0.41183859267595047,
+            "mean_board_w_per_gpu": 2.8767073216302785
+          },
+          "piecewise_headroom": {
+            "time_us": -2.899103940179326,
+            "pair_energy_mj": 0.8278155294310308,
+            "mean_board_w_per_gpu": 3.8381926643749287
+          },
+          "short_replay": {
+            "time_us": 0.0361620271375207,
+            "pair_energy_mj": -0.4709657146250712,
+            "mean_board_w_per_gpu": -0.5069444203837481
+          }
+        },
+        "replay_gpu_seconds": 4.012583019
+      }
+    },
+    "5120": {
+      "preloaded": {
+        "actual": {
+          "time_us": 546.5811815442918,
+          "pair_energy_mj": 680.3703855885695,
+          "mean_board_w_per_gpu": 622.3873127741741
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 532.0867220487506,
+            "pair_energy_mj": 639.4040803428207,
+            "mean_board_w_per_gpu": 600.8457398456163
+          },
+          "conditioned_energy_time": {
+            "time_us": 537.7175739797293,
+            "pair_energy_mj": 663.6864837362631,
+            "mean_board_w_per_gpu": 617.1329670557527
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 588.6246786223433
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 640.9125314007133,
+            "time_us": 537.7175739797293,
+            "pair_energy_mj": 689.2598630359972
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 642.0709899443113,
+            "time_us": 536.1658866916384,
+            "pair_energy_mj": 688.5131232849395
+          },
+          "short_replay": {
+            "time_us": 547.9655013634608,
+            "pair_energy_mj": 682.0863659057843,
+            "mean_board_w_per_gpu": 622.3807559131011
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -2.6518401995818786,
+            "pair_energy_mj": -6.0211770108585805,
+            "mean_board_w_per_gpu": -3.461120187771871
+          },
+          "conditioned_energy_time": {
+            "time_us": -1.6216452127970293,
+            "pair_energy_mj": -2.4521793137533,
+            "mean_board_w_per_gpu": -0.8442244259448617
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -5.424698328335175
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 12.470158956146115
+          },
+          "two_anchor_headroom": {
+            "time_us": -1.6216452127970293,
+            "pair_energy_mj": 1.3065644295698897,
+            "mean_board_w_per_gpu": 2.976477548034606
+          },
+          "piecewise_headroom": {
+            "time_us": -1.9055348417276852,
+            "pair_energy_mj": 1.1968095421034386,
+            "mean_board_w_per_gpu": 3.162609000238281
+          },
+          "short_replay": {
+            "time_us": 0.2532688401854388,
+            "pair_energy_mj": 0.25221267026933614,
+            "mean_board_w_per_gpu": -0.0010535017244794886
+          }
+        },
+        "replay_gpu_seconds": 3.8302316570000006
+      },
+      "serial_ring": {
+        "actual": {
+          "time_us": 713.5480679571629,
+          "pair_energy_mj": 812.7885381360734,
+          "mean_board_w_per_gpu": 569.5401435694647
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 698.0515233667759,
+            "pair_energy_mj": 738.4498941622143,
+            "mean_board_w_per_gpu": 528.9365250580593
+          },
+          "conditioned_energy_time": {
+            "time_us": 710.9567024661686,
+            "pair_energy_mj": 807.3915929417607,
+            "mean_board_w_per_gpu": 567.8205087180967
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 546.1338074602248
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 601.1819355296186,
+            "time_us": 710.9567024661686,
+            "pair_energy_mj": 854.8286529327328
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 598.1501630435046,
+            "time_us": 698.1695631750744,
+            "pair_energy_mj": 835.2204760903661
+          },
+          "short_replay": {
+            "time_us": 716.2448872219433,
+            "pair_energy_mj": 804.7615120693355,
+            "mean_board_w_per_gpu": 561.7921512785357
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -2.171759028757858,
+            "pair_energy_mj": -9.146123559313002,
+            "mean_board_w_per_gpu": -7.129193432605363
+          },
+          "conditioned_energy_time": {
+            "time_us": -0.3631662122515644,
+            "pair_energy_mj": -0.6640036050076792,
+            "mean_board_w_per_gpu": -0.30193391471768916
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -4.109690313056058
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 22.906174025400116
+          },
+          "two_anchor_headroom": {
+            "time_us": -0.3631662122515644,
+            "pair_energy_mj": 5.172331156769006,
+            "mean_board_w_per_gpu": 5.555673698757402
+          },
+          "piecewise_headroom": {
+            "time_us": -2.1552163719139594,
+            "pair_energy_mj": 2.7598738050286453,
+            "mean_board_w_per_gpu": 5.023354331923469
+          },
+          "short_replay": {
+            "time_us": 0.3779450027103559,
+            "pair_energy_mj": -0.9875909526413706,
+            "mean_board_w_per_gpu": -1.3603944126519663
+          }
+        },
+        "replay_gpu_seconds": 4.03944675
+      },
+      "overlapped_ring": {
+        "actual": {
+          "time_us": 635.2687103407724,
+          "pair_energy_mj": 781.2817138920503,
+          "mean_board_w_per_gpu": 614.922237766876
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 532.0867220487506,
+            "pair_energy_mj": 697.4102678934639,
+            "mean_board_w_per_gpu": 655.3539479505806
+          },
+          "conditioned_energy_time": {
+            "time_us": 640.714848353588,
+            "pair_energy_mj": 772.7327065694478,
+            "mean_board_w_per_gpu": 603.0238791524025
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 579.4900988163578
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 655.9352900822505,
+            "time_us": 640.714848353588,
+            "pair_energy_mj": 840.5349598296317
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 653.1172171138542,
+            "time_us": 621.6887631179656,
+            "pair_energy_mj": 812.0712697571195
+          },
+          "short_replay": {
+            "time_us": 633.4500885009766,
+            "pair_energy_mj": 787.4531045552129,
+            "mean_board_w_per_gpu": 621.5589190449682
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -16.242258844556122,
+            "pair_energy_mj": -10.735109309133906,
+            "mean_board_w_per_gpu": 6.575093190731662
+          },
+          "conditioned_energy_time": {
+            "time_us": 0.857296750833858,
+            "pair_energy_mj": -1.0942285184193823,
+            "mean_board_w_per_gpu": -1.9349371162251439
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -5.7620519757412
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 13.835531878321493
+          },
+          "two_anchor_headroom": {
+            "time_us": 0.857296750833858,
+            "pair_energy_mj": 7.58410761240067,
+            "mean_board_w_per_gpu": 6.6696323203915275
+          },
+          "piecewise_headroom": {
+            "time_us": -2.1376697768606068,
+            "pair_energy_mj": 3.9409031745651912,
+            "mean_board_w_per_gpu": 6.21135112720681
+          },
+          "short_replay": {
+            "time_us": -0.2862759978876084,
+            "pair_energy_mj": 0.7899059396154318,
+            "mean_board_w_per_gpu": 1.0792716331407437
+          }
+        },
+        "replay_gpu_seconds": 4.063941748
+      },
+      "allgather_first": {
+        "actual": {
+          "time_us": 740.0494406620661,
+          "pair_energy_mj": 834.6439111340424,
+          "mean_board_w_per_gpu": 563.9109127542545
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 720.197832847299,
+            "pair_energy_mj": 762.5154561044658,
+            "mean_board_w_per_gpu": 529.3791659229689
+          },
+          "conditioned_energy_time": {
+            "time_us": 743.3288495865946,
+            "pair_energy_mj": 835.4647664247994,
+            "mean_board_w_per_gpu": 561.9752057850618
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 542.6149810680954
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 582.8359215863649,
+            "time_us": 743.3288495865946,
+            "pair_energy_mj": 866.4775101810706
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 589.4443028283985,
+            "time_us": 733.5979792640194,
+            "pair_energy_mj": 864.8302988872036
+          },
+          "short_replay": {
+            "time_us": 739.6292001008987,
+            "pair_energy_mj": 831.523156358826,
+            "mean_board_w_per_gpu": 562.1216389546216
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -2.682470484270272,
+            "pair_energy_mj": -8.641823664845838,
+            "mean_board_w_per_gpu": -6.1236174101730985
+          },
+          "conditioned_energy_time": {
+            "time_us": 0.443133761657144,
+            "pair_energy_mj": 0.09834796370129517,
+            "mean_board_w_per_gpu": -0.34326467628340573
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -3.776470929095066
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 24.13308275611461
+          },
+          "two_anchor_headroom": {
+            "time_us": 0.443133761657144,
+            "pair_energy_mj": 3.814033580353504,
+            "mean_board_w_per_gpu": 3.356028125023647
+          },
+          "piecewise_headroom": {
+            "time_us": -0.8717608640140373,
+            "pair_energy_mj": 3.616678603950585,
+            "mean_board_w_per_gpu": 4.5279120330255385
+          },
+          "short_replay": {
+            "time_us": -0.05678547108844967,
+            "pair_energy_mj": -0.37390253898529346,
+            "mean_board_w_per_gpu": -0.317297246633097
+          }
+        },
+        "replay_gpu_seconds": 3.981968188
+      }
+    },
+    "7168": {
+      "preloaded": {
+        "actual": {
+          "time_us": 908.0089571628165,
+          "pair_energy_mj": 1226.7331437548794,
+          "mean_board_w_per_gpu": 675.5071819929811
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 910.7768491216532,
+            "pair_energy_mj": 1163.214872462068,
+            "mean_board_w_per_gpu": 638.5839042702196
+          },
+          "conditioned_energy_time": {
+            "time_us": 904.3514666937879,
+            "pair_energy_mj": 1202.3319574913705,
+            "mean_board_w_per_gpu": 664.7481658248245
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 651.5642731784806
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 674.2832015658919,
+            "time_us": 904.3514666937879,
+            "pair_energy_mj": 1219.5780046061946
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 674.4523783939761,
+            "time_us": 903.6273459593455,
+            "pair_energy_mj": 1218.9072253282336
+          },
+          "short_replay": {
+            "time_us": 908.3779975771904,
+            "pair_energy_mj": 1227.579035869817,
+            "mean_board_w_per_gpu": 675.6983541785435
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": 0.30483090910087274,
+            "pair_energy_mj": -5.177839338259815,
+            "mean_board_w_per_gpu": -5.466008164979841
+          },
+          "conditioned_energy_time": {
+            "time_us": -0.4028033468366776,
+            "pair_energy_mj": -1.98911934414846,
+            "mean_board_w_per_gpu": -1.5927315733955338
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -3.5444343824532987
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 3.625841243427863
+          },
+          "two_anchor_headroom": {
+            "time_us": -0.4028033468366776,
+            "pair_energy_mj": -0.5832677779279538,
+            "mean_board_w_per_gpu": -0.18119428774658886
+          },
+          "piecewise_headroom": {
+            "time_us": -0.48255153970748754,
+            "pair_energy_mj": -0.6379479079444805,
+            "mean_board_w_per_gpu": -0.1561498718478438
+          },
+          "short_replay": {
+            "time_us": 0.040642816512193036,
+            "pair_energy_mj": 0.068954859436543,
+            "mean_board_w_per_gpu": 0.028300540787484785
+          }
+        },
+        "replay_gpu_seconds": 3.953478897
+      },
+      "serial_ring": {
+        "actual": {
+          "time_us": 1129.9169906755774,
+          "pair_energy_mj": 1440.8725140010583,
+          "mean_board_w_per_gpu": 637.6010476395973
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 1134.1018308209746,
+            "pair_energy_mj": 1300.0705476102444,
+            "mean_board_w_per_gpu": 573.1718758751696
+          },
+          "conditioned_energy_time": {
+            "time_us": 1117.3543362758376,
+            "pair_energy_mj": 1420.1413759519523,
+            "mean_board_w_per_gpu": 635.492846738891
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 624.760337732603
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 649.6629347272369,
+            "time_us": 1117.3543362758376,
+            "pair_energy_mj": 1451.8073944703292
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 649.1533251892475,
+            "time_us": 1111.3870046066604,
+            "pair_energy_mj": 1442.9211392250625
+          },
+          "short_replay": {
+            "time_us": 1129.2844670159477,
+            "pair_energy_mj": 1438.7155822389404,
+            "mean_board_w_per_gpu": 637.0031751347126
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": 0.3703670428829575,
+            "pair_energy_mj": -9.771993359761632,
+            "mean_board_w_per_gpu": -10.104935053501695
+          },
+          "conditioned_energy_time": {
+            "time_us": -1.1118210013134289,
+            "pair_energy_mj": -1.4387905833208703,
+            "mean_board_w_per_gpu": -0.33064577113084415
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -2.0139097880297774
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 9.786519735405719
+          },
+          "two_anchor_headroom": {
+            "time_us": -1.1118210013134289,
+            "pair_energy_mj": 0.7589068680966538,
+            "mean_board_w_per_gpu": 1.8917608639905437
+          },
+          "piecewise_headroom": {
+            "time_us": -1.6399422454775103,
+            "pair_energy_mj": 0.14217949222414816,
+            "mean_board_w_per_gpu": 1.8118347817051017
+          },
+          "short_replay": {
+            "time_us": -0.055979657342042355,
+            "pair_energy_mj": -0.14969622511075142,
+            "mean_board_w_per_gpu": -0.09376905936682167
+          }
+        },
+        "replay_gpu_seconds": 4.052800550000001
+      },
+      "overlapped_ring": {
+        "actual": {
+          "time_us": 1024.4131406148274,
+          "pair_energy_mj": 1402.447967544335,
+          "mean_board_w_per_gpu": 684.5128747092313
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 910.7768491216532,
+            "pair_energy_mj": 1244.8469477105698,
+            "mean_board_w_per_gpu": 683.3984355833657
+          },
+          "conditioned_energy_time": {
+            "time_us": 1022.4698800311395,
+            "pair_energy_mj": 1361.3911759828313,
+            "mean_board_w_per_gpu": 665.7365671942189
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 654.2666180755054
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 685.468221300525,
+            "time_us": 1022.4698800311395,
+            "pair_energy_mj": 1401.7412199966127
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 685.1648162033757,
+            "time_us": 1013.5910402545157,
+            "pair_energy_mj": 1388.9538376027474
+          },
+          "short_replay": {
+            "time_us": 1026.8980105717976,
+            "pair_energy_mj": 1395.7920137103474,
+            "mean_board_w_per_gpu": 679.6156966616102
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -11.092818608805866,
+            "pair_energy_mj": -11.237566275611787,
+            "mean_board_w_per_gpu": -0.16280762087038658
+          },
+          "conditioned_energy_time": {
+            "time_us": -0.1896950074773196,
+            "pair_energy_mj": -2.927509077815804,
+            "mean_board_w_per_gpu": -2.7430174374716065
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -4.418654162870772
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 2.2625031409887475
+          },
+          "two_anchor_headroom": {
+            "time_us": -0.1896950074773196,
+            "pair_energy_mj": -0.05039385161359489,
+            "mean_board_w_per_gpu": 0.13956590541843727
+          },
+          "piecewise_headroom": {
+            "time_us": -1.056419517794993,
+            "pair_energy_mj": -0.9621839992549286,
+            "mean_board_w_per_gpu": 0.09524167013241769
+          },
+          "short_replay": {
+            "time_us": 0.24256521694741018,
+            "pair_energy_mj": -0.4745954208655534,
+            "mean_board_w_per_gpu": -0.7154252649669068
+          }
+        },
+        "replay_gpu_seconds": 4.076641711000001
+      },
+      "allgather_first": {
+        "actual": {
+          "time_us": 1172.5227649395283,
+          "pair_energy_mj": 1465.2552486293746,
+          "mean_board_w_per_gpu": 624.8301919771015
+        },
+        "predictions": {
+          "isolated_composition": {
+            "time_us": 1164.4738113357685,
+            "pair_energy_mj": 1332.8142147866013,
+            "mean_board_w_per_gpu": 572.2817472630533
+          },
+          "conditioned_energy_time": {
+            "time_us": 1168.4783954432614,
+            "pair_energy_mj": 1454.1714519231564,
+            "mean_board_w_per_gpu": 622.2500379955752
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": 612.6709044870312
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 700.0
+          },
+          "two_anchor_headroom": {
+            "mean_board_w_per_gpu": 631.5659520986419,
+            "time_us": 1168.4783954432614,
+            "pair_energy_mj": 1475.9423406496337
+          },
+          "piecewise_headroom": {
+            "mean_board_w_per_gpu": 632.8775533496986,
+            "time_us": 1163.9373226260598,
+            "pair_energy_mj": 1473.259609991959
+          },
+          "short_replay": {
+            "time_us": 1173.0566391578088,
+            "pair_energy_mj": 1461.3635487543638,
+            "mean_board_w_per_gpu": 622.8870371525895
+          }
+        },
+        "errors_pct": {
+          "isolated_composition": {
+            "time_us": -0.6864645910883427,
+            "pair_energy_mj": -9.038768771970684,
+            "mean_board_w_per_gpu": -8.41003610081218
+          },
+          "conditioned_energy_time": {
+            "time_us": -0.344928867668981,
+            "pair_energy_mj": -0.7564413583630691,
+            "mean_board_w_per_gpu": -0.4129368290226476
+          },
+          "interpolated_watts": {
+            "mean_board_w_per_gpu": -1.9460147166697639
+          },
+          "always_cap": {
+            "mean_board_w_per_gpu": 12.030437867453948
+          },
+          "two_anchor_headroom": {
+            "time_us": -0.344928867668981,
+            "pair_energy_mj": 0.7293672573605248,
+            "mean_board_w_per_gpu": 1.0780145082661452
+          },
+          "piecewise_headroom": {
+            "time_us": -0.7322196694331429,
+            "pair_energy_mj": 0.5462776106805789,
+            "mean_board_w_per_gpu": 1.287927740356687
+          },
+          "short_replay": {
+            "time_us": 0.04553209833055849,
+            "pair_energy_mj": -0.2655987670851956,
+            "mean_board_w_per_gpu": -0.3109892654776236
+          }
+        },
+        "replay_gpu_seconds": 4.061246084
+      }
+    }
+  },
+  "metrics": {
+    "isolated_composition": {
+      "time_us": {
+        "mape_pct": 6.7414145663617715,
+        "worst_abs_pct": 21.778739145306382,
+        "within_2_pct": 3,
+        "cases": 12
+      },
+      "pair_energy_mj": {
+        "mape_pct": 9.237255128985966,
+        "worst_abs_pct": 12.82596502625628,
+        "within_2_pct": 0,
+        "cases": 12
+      },
+      "mean_board_w_per_gpu": {
+        "mape_pct": 5.7987837676446325,
+        "worst_abs_pct": 11.445448489613419,
+        "within_2_pct": 1,
+        "cases": 12
+      }
+    },
+    "conditioned_energy_time": {
+      "time_us": {
+        "mape_pct": 1.6901930646655488,
+        "worst_abs_pct": 6.06770412626092,
+        "within_2_pct": 8,
+        "cases": 12
+      },
+      "pair_energy_mj": {
+        "mape_pct": 1.296583545086639,
+        "worst_abs_pct": 2.927509077815804,
+        "within_2_pct": 10,
+        "cases": 12
+      },
+      "mean_board_w_per_gpu": {
+        "mape_pct": 1.652775842936463,
+        "worst_abs_pct": 5.714910977505228,
+        "within_2_pct": 8,
+        "cases": 12
+      }
+    },
+    "interpolated_watts": {
+      "mean_board_w_per_gpu": {
+        "mape_pct": 2.9919873320839776,
+        "worst_abs_pct": 5.7620519757412,
+        "within_2_pct": 4,
+        "cases": 12
+      }
+    },
+    "always_cap": {
+      "mean_board_w_per_gpu": {
+        "mape_pct": 24.821646506539587,
+        "worst_abs_pct": 57.1229209277673,
+        "within_2_pct": 0,
+        "cases": 12
+      }
+    },
+    "two_anchor_headroom": {
+      "time_us": {
+        "mape_pct": 1.6901930646655488,
+        "worst_abs_pct": 6.06770412626092,
+        "within_2_pct": 8,
+        "cases": 12
+      },
+      "pair_energy_mj": {
+        "mape_pct": 2.4006302297598334,
+        "worst_abs_pct": 7.58410761240067,
+        "within_2_pct": 7,
+        "cases": 12
+      },
+      "mean_board_w_per_gpu": {
+        "mape_pct": 3.8839147280763764,
+        "worst_abs_pct": 8.303199666006279,
+        "within_2_pct": 4,
+        "cases": 12
+      }
+    },
+    "piecewise_headroom": {
+      "time_us": {
+        "mape_pct": 2.366597601237057,
+        "worst_abs_pct": 6.188438633535109,
+        "within_2_pct": 6,
+        "cases": 12
+      },
+      "pair_energy_mj": {
+        "mape_pct": 1.6579975654067085,
+        "worst_abs_pct": 3.9409031745651912,
+        "within_2_pct": 8,
+        "cases": 12
+      },
+      "mean_board_w_per_gpu": {
+        "mape_pct": 3.9113488292427077,
+        "worst_abs_pct": 8.220912134774139,
+        "within_2_pct": 4,
+        "cases": 12
+      }
+    },
+    "short_replay": {
+      "time_us": {
+        "mape_pct": 0.14340076887323638,
+        "worst_abs_pct": 0.3779450027103559,
+        "within_2_pct": 12,
+        "cases": 12
+      },
+      "pair_energy_mj": {
+        "mape_pct": 0.34584889147113534,
+        "worst_abs_pct": 0.9875909526413706,
+        "within_2_pct": 12,
+        "cases": 12
+      },
+      "mean_board_w_per_gpu": {
+        "mape_pct": 0.406175835025326,
+        "worst_abs_pct": 1.3603944126519663,
+        "within_2_pct": 12,
+        "cases": 12
+      }
+    }
+  }
+}

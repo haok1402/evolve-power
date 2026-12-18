@@ -1,0 +1,56 @@
+{
+  "2560": {
+    "preloaded": {
+      "relative_rms": 0.0006983500206843019,
+      "max_absolute": 0.0009765625
+    },
+    "serial_ring": {
+      "relative_rms": 0.0006983500206843019,
+      "max_absolute": 0.0009765625
+    },
+    "overlapped_ring": {
+      "relative_rms": 0.0006983500206843019,
+      "max_absolute": 0.0009765625
+    },
+    "allgather_first": {
+      "relative_rms": 0.0006983500206843019,
+      "max_absolute": 0.0009765625
+    }
+  },
+  "5120": {
+    "preloaded": {
+      "relative_rms": 0.0006683726096525788,
+      "max_absolute": 0.0009765625
+    },
+    "serial_ring": {
+      "relative_rms": 0.0006683726096525788,
+      "max_absolute": 0.0009765625
+    },
+    "overlapped_ring": {
+      "relative_rms": 0.0006683726096525788,
+      "max_absolute": 0.0009765625
+    },
+    "allgather_first": {
+      "relative_rms": 0.0006683726096525788,
+      "max_absolute": 0.0009765625
+    }
+  },
+  "7168": {
+    "preloaded": {
+      "relative_rms": 0.0006504545453935862,
+      "max_absolute": 0.00048828125
+    },
+    "serial_ring": {
+      "relative_rms": 0.0006504545453935862,
+      "max_absolute": 0.00048828125
+    },
+    "overlapped_ring": {
+      "relative_rms": 0.0006504545453935862,
+      "max_absolute": 0.00048828125
+    },
+    "allgather_first": {
+      "relative_rms": 0.0006504545453935862,
+      "max_absolute": 0.00048828125
+    }
+  }
+}
