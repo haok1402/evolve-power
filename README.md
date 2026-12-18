@@ -50,10 +50,9 @@ collected by varying duty cycle and background traffic can confound frequency,
 cache behavior, temperature, and contention. The corresponding context is
 recorded with each sample. [NVML device commands](https://docs.nvidia.com/deploy/nvml-api/latest/api/group__nvmlDeviceCommands.html)
 
-[Joule](https://arxiv.org/abs/2611.32440) models an energy balance with measured
-event counts and voltage scaling. [Dédale](https://arxiv.org/abs/2612.19598)
-models shared-resource contention and controller dynamics for concurrent
-kernels. These are candidate designs for comparison on this cluster.
+The [GPU power literature survey](REPORT.md#gpu-power-literature-for-infra-rsi)
+covers energy-based kernel optimization, shared power and communication,
+telemetry limits, and evaluating infra-RSI changes under free clocks.
 
 ## Predict a new schedule
 

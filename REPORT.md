@@ -147,3 +147,74 @@ effective clock where the profile supports them, and a historical residual
 range when supplied. A residual range describes its validation set and
 does not establish a future coverage probability. Schedule makespan and
 individual activity timing need separate evidence. [CLI and schema](README.md)
+
+## GPU power literature for infra-RSI
+
+The board governor responds to power from the whole workload. For a repeated
+region that sustains the cap, `time = board energy / average board power`
+gives `time ≈ board energy / enforced cap`. A candidate can run the same
+number of compute cycles faster by reducing memory traffic and sustaining a
+higher clock. When the region has idle time or mixed cap states, measure time
+and energy together. For attention and collective overlap, charge extra work
+and stalls as well as changes in clock. [Joule, §2–3](https://arxiv.org/html/2611.32440v1)
+
+| Study | What it established and under which conditions |
+|---|---|
+| Joule (Liu et al., 2026 preprint) | A calibrated voltage/frequency and data-path model obtained **0.69% mean and 2.39% worst** held-out-family energy error on B200 given measured events. It demonstrates the value of reducing traffic even when its latency is hidden. The error describes the tested kernel families with hardware counters. [Paper, §5.2](https://arxiv.org/html/2611.32440v1) |
+| Dédale-Sim (Jiang et al., 2026 preprint) | An event-driven model tracks shared resources, power-control delays, and temperature-dependent leakage. On 700 W H100, mean time and energy errors were **3.4% and 3.5%** for GEMM beside all-reduce, and **3.0% and 2.9%** for distributed training steps. The method used calibration across clocks and a trace per workload. [Paper, §4–5](https://arxiv.org/html/2612.19598v1) |
+| H100/H200 power-capping study (Ujeniya et al., 2026 preprint) | The 200–700 W sweep compared DGEMM, a memory-bandwidth benchmark, and ViT. H200 memory draw consumed a meaningful part of the board budget, and limiting power affected SM clock and performance differently by workload. These cap sweeps establish the mechanism across Hopper cards. The local measurements below use the cluster's existing cap. [Paper, §3–5](https://arxiv.org/html/2604.11391v1) |
+| Wattchmen (Tran et al., ICS 2026) | Instruction energies from microbenchmarks plus measured instruction counts, cache behavior, and duration gave **12% mean absolute percentage energy error** on H100 across the study workloads. Useful for attribution and coarse screening. [Paper](https://arxiv.org/abs/2603.26435) |
+| ET (Tran et al., AsHES 2026) | Estimates collective energy per byte using component measurements and network profiling across devices and message sizes. This is a starting point for calibrating a particular transport. Compute/collective overlap still needs a timing and shared-power model. [Paper](https://impact.ornl.gov/en/publications/et-bridging-the-gap-on-energy-telemetry-for-multi-gpu-communicati/) |
+| Part-time Power Measurements (Yang et al., 2024) | External measurements and pulse workloads found that `nvidia-smi` missed parts of the activity on the tested A100s and H100s. NVIDIA documents a one-second board-power reporting average on H200-class GPUs and a cumulative energy query. Use the cumulative counter over repeated windows and validate timing separately. A reporting window gives no measurement of the governor's response time. [Paper](https://arxiv.org/abs/2312.02741) · [NVML telemetry](https://docs.nvidia.com/deploy/nvml-api/latest/api/group__nvmlDeviceQueries.html) |
+| Not All GPUs Are Created Equal (Sinha et al., 2022) | Large-scale measurements show performance variation among nominally identical devices. Use the same GPU or same rank placement when measuring a small software speedup. [Paper](https://arxiv.org/abs/2208.11035) |
+
+### What the local measurements add
+
+- A continuous GEMM warmed enough to slow by about **2%** in 24 seconds at
+  nearly constant measured cycles. Within-run warm block medians spanned
+  **0.59–0.71%** across the three GPUs tested above. An apparent speedup at
+  that scale needs a paired repeatability interval. A measured active clock
+  explains many GEMM changes, while some attention activities still miss by
+  **3.7–5.8%** with their observed clocks and isolated cycle estimates.
+  [Per-operation measurements](PER-OPERATION.md)
+- On one H200, changing only buffer reuse raised LayerNorm from **421 W to
+  449 W** with the same operation sequence and data values. Shape and op name
+  leave out memory-system state. For cost predictions, include the actual
+  implementation, shape, buffer reuse, and concurrent activity.
+  [One-GPU test](ONE-GPU-POWER-CURVE.md)
+- At 8,192 tokens on two H200s, overlapping the NCCL exchange raised average
+  power from **664 to 692 W per GPU** and lowered time from **1.347 to 1.240
+  ms**. Additive composition got the overlapped case's watts within **0.21%**
+  and predicted a period **8.4% too short**. A two-second replay on an actual
+  pair had at most **1.66%** error in mean power against longer windows on the
+  tested holdouts. That compares averages on matched two-rank NVLink layouts.
+  [Ring measurements](RING-ATTENTION-POWER.md) · [Replay holdouts](RING-POWER-MODEL.md)
+
+### Proposed infra-RSI evaluation
+
+1. **Screen changes in the execution graph.** Keep streams, dependencies,
+   and buffer reuse. Use measured cycles where stable, cache and HBM traffic
+   where relevant, and a conservative residual range for free-clock timing.
+   For collective nodes include the actual algorithm, protocol, rank layout,
+   link traffic, and overlap. The single GPU can measure local kernels and
+   memory effects. Link and contention measurements must come from the target
+   path or a previously characterized equivalent. Trace-based graph
+   transformations and topology modeling have independent precedents.
+   [Daydream](https://www.usenix.org/conference/atc20/presentation/zhu-hongyu) · [ASTRA-sim 2.0](https://arxiv.org/abs/2303.14006) · [SpecRSI dispatch checks](spec-rsi.md)
+2. **Rank close candidates with paired, free-clock timings.** Alternate
+   warmed baseline and candidate blocks on the same device or rank placement
+   (for example ABBA), under the same data, prelude, and operational load.
+   Record unprofiled step or serving latency, joules per unit of work, and
+   baseline drift. Measure active clock and traffic in a separate diagnostic
+   run when needed. Nsight Compute's default clock and cache controls can
+   change the measurement context. For in-context counters use
+   `--clock-control none` and, when cache reuse matters, `--cache-control none`
+   with an appropriate application or range replay.
+   [Nsight Compute profiling guide](https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#clock-control)
+3. **Accept measured critical-path gains.** Report the paired speedup and its
+   repeatability interval at the clocks the workload actually gets. Treat a
+   higher clock caused by lower energy per unit of work as a genuine gain.
+   If the interval overlaps zero, call the ranking unresolved for that
+   context. Confirm changes to the collective path with a short replay using
+   the intended topology when available. A 2% error claim for board energy,
+   elapsed time, or individual kernels requires validation for that metric.
