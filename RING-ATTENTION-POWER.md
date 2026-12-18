@@ -95,3 +95,51 @@ round. Multi-hop rings, inter-node links, tensor-parallel reductions,
 and backward passes remain outside these measurements. The test used
 two GPUs for 140 Slurm seconds, including setup, controls, and timing.
 [Predicted and measured scores](runs/ring-attention-2088408/score.json) · [Run directory](runs/ring-attention-2088408/)
+
+## What a single GPU can calibrate
+
+One GPU can replay each rank's local attention and merge in turn,
+preloading the peer's K/V tensors. This supplies a compute and memory
+reference. A ring forecast also needs the communication service time,
+overlap, and the change in energy when attention and communication
+share the device. Collective name, payload size, and static topology
+identify the operation but leave its realized behavior uncertain.
+
+We checked whether exact timing would be enough by granting the model
+more information than a single GPU can collect. For each of the six
+communication schedules, we used its measured period. The estimated
+incremental energy was the measured preloaded attention energy plus
+the measured energy of the standalone exchange or AllGather. Adding
+idle energy over the actual period yielded the board-power estimate.
+
+| Tokens | Schedule | Measured mean W per GPU | Estimate with exact timing | Power error |
+|---:|---|---:|---:|---:|
+| 2,048 | Serialized exchange | 428.2 | 412.0 | −3.79% |
+| 2,048 | Overlapped exchange | 467.3 | 454.1 | −2.83% |
+| 2,048 | AllGather first | 437.5 | 417.3 | −4.62% |
+| 8,192 | Serialized exchange | 664.1 | 623.6 | −6.09% |
+| 8,192 | Overlapped exchange | 691.7 | 666.5 | −3.63% |
+| 8,192 | AllGather first | 647.7 | 611.8 | −5.54% |
+
+This is a diagnostic using measured target times, not a prospective
+forecast. At 8,192 tokens the serialized schedule's 2% budget is
+about 17.9 mJ per GPU per period when time is known. The additive
+estimate leaves 109 mJ unexplained across the pair, or 54 mJ per GPU
+on average. That residual includes changes to the surrounding
+computation. Assigning it entirely to the link would be unjustified.
+[Source measurements](runs/ring-attention-2088408/)
+
+The single-GPU curve test gives another check on which inputs are
+needed. Giving the operator-only model the exact segment boundaries
+still left 5.87% mean error for rotated buffers. Supplying the buffer
+pattern in addition to the boundaries reduced the mean error to
+2.09%, with a 5.38% worst miss in one-second bins. These diagnostics
+show that timing and memory reuse carry independent information.
+[Single-GPU curve study](ONE-GPU-POWER-CURVE.md)
+
+A one-GPU-only setup can supply local profiles and a range of plausible
+ring forecasts under stated link assumptions. A 2% claim for a real
+ring needs independent evidence of the link behavior and its interaction
+with compute, for example an existing characterization of the same
+hardware and overlap regime. This study does not establish a universal
+minimum set of counters or a 2% result from local profiles alone.
