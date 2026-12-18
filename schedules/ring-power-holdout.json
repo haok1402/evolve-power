@@ -1,0 +1,8 @@
+{
+  "anchor_run": "runs/ring-attention-2088408",
+  "anchors": [2048, 8192],
+  "held_out_tokens": [3072, 4096, 6144],
+  "layouts": ["preloaded", "serial_ring", "overlapped_ring", "allgather_first"],
+  "short_seconds": 2.0,
+  "validation_seconds": 4.0
+}
