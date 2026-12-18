@@ -1,0 +1,32 @@
+{
+  "job_id": "2092261",
+  "node": "pool1-00078",
+  "gpu": "NVIDIA H200",
+  "uuid": "1aa0ea96-bb46-8091-e686-ad73d52fca2c",
+  "torch": "2.14.1+cu132",
+  "torch_cuda": "13.2",
+  "spec": {
+    "seed": 7113,
+    "buffer_versions": 8,
+    "calls_per_period": 8,
+    "periods_per_graph": 2,
+    "graphs_per_batch": 8,
+    "calibration_seconds": 3.0,
+    "nominal_segment_seconds": 2.5,
+    "held_out_order": [
+      "norm",
+      "gemm",
+      "attention",
+      "norm",
+      "attention",
+      "gemm"
+    ],
+    "variant_order": [
+      "reuse",
+      "rotate",
+      "rotate",
+      "reuse"
+    ],
+    "curve_bin_seconds": 1.0
+  }
+}

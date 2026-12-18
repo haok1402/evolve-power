@@ -18,3 +18,6 @@ ring-conditioned-energy-time,ring-model-interpolation-II,12,8,1.6902,6.0677,,0,r
 ring-headroom-two-anchor,ring-model-interpolation-II,12,8,1.6902,6.0677,,0,runs/ring-model-2092095/score.json; power 3.8839 pct MAPE
 ring-headroom-intermediate-anchor,ring-model-interpolation-II,12,6,2.3666,6.1884,,0,runs/ring-model-2092095/score.json; power 3.9113 pct MAPE and four additional short calibration replays
 ring-short-replay,ring-model-interpolation-II,12,12,0.1434,0.3779,,4,runs/ring-model-2092095/score.json; power 0.4062 pct MAPE and two GPUs
+operator-only-time-curve,single-h200-buffer-reuse,30,,,,3,0,runs/onegpu-power-curve-2092261/score.json; power 2.3377 pct mean error on one-second bins
+operator-only-time-curve,single-h200-buffer-rotation,30,,,,3,0,runs/onegpu-power-curve-2092261/score.json; power 10.4479 pct mean error on one-second bins
+buffer-aware-time-curve,single-h200-buffer-rotation,30,,,,6,0,runs/onegpu-power-curve-2092261/score.json; power 2.0566 pct mean error on one-second bins

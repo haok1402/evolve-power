@@ -1,0 +1,914 @@
+{
+  "curve_bin_seconds": 1.0,
+  "trials": {
+    "0": {
+      "pattern": "reuse",
+      "actual_duration_s": 15.036448577,
+      "predicted_duration_s": {
+        "ops_only": 15.004149059196568,
+        "buffer_pattern_known": 15.004149059196568
+      },
+      "bins": [
+        {
+          "start_s": 0.0,
+          "end_s": 1.0,
+          "actual_w": 421.3860136440056,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.505133674700999,
+            "buffer_pattern_known": -2.505133674700999
+          }
+        },
+        {
+          "start_s": 1.0,
+          "end_s": 2.0,
+          "actual_w": 422.0113144064541,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.6495933424086515,
+            "buffer_pattern_known": -2.6495933424086515
+          }
+        },
+        {
+          "start_s": 2.0,
+          "end_s": 3.0,
+          "actual_w": 566.8225094329395,
+          "predicted_w": {
+            "ops_only": 553.4263301923487,
+            "buffer_pattern_known": 553.4263301923487
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.363381661393893,
+            "buffer_pattern_known": -2.363381661393893
+          }
+        },
+        {
+          "start_s": 3.0,
+          "end_s": 4.0,
+          "actual_w": 684.0018600900526,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 695.866224449772
+          },
+          "signed_errors_pct": {
+            "ops_only": 1.7345514759502745,
+            "buffer_pattern_known": 1.7345514759502745
+          }
+        },
+        {
+          "start_s": 4.0,
+          "end_s": 5.0,
+          "actual_w": 686.805061287755,
+          "predicted_w": {
+            "ops_only": 695.6404382786897,
+            "buffer_pattern_known": 695.6404382786897
+          },
+          "signed_errors_pct": {
+            "ops_only": 1.2864461095217328,
+            "buffer_pattern_known": 1.2864461095217328
+          }
+        },
+        {
+          "start_s": 5.0,
+          "end_s": 6.0,
+          "actual_w": 479.6948362700847,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 468.984082776285
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.2328265146821735,
+            "buffer_pattern_known": -2.2328265146821735
+          }
+        },
+        {
+          "start_s": 6.0,
+          "end_s": 7.0,
+          "actual_w": 480.9381955603251,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 468.984082776285
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.48558190935797,
+            "buffer_pattern_known": -2.48558190935797
+          }
+        },
+        {
+          "start_s": 7.0,
+          "end_s": 8.0,
+          "actual_w": 458.2350025354787,
+          "predicted_w": {
+            "ops_only": 440.02754967062583,
+            "buffer_pattern_known": 440.02754967062583
+          },
+          "signed_errors_pct": {
+            "ops_only": -3.973387620785951,
+            "buffer_pattern_known": -3.973387620785951
+          }
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 9.0,
+          "actual_w": 422.05042214947497,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.6586139581615043,
+            "buffer_pattern_known": -2.6586139581615043
+          }
+        },
+        {
+          "start_s": 9.0,
+          "end_s": 10.0,
+          "actual_w": 423.3545979388527,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.958481444184591,
+            "buffer_pattern_known": -2.958481444184591
+          }
+        },
+        {
+          "start_s": 10.0,
+          "end_s": 11.0,
+          "actual_w": 483.2900348150389,
+          "predicted_w": {
+            "ops_only": 468.87942568275673,
+            "buffer_pattern_known": 468.87942568275673
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.981772454256637,
+            "buffer_pattern_known": -2.981772454256637
+          }
+        },
+        {
+          "start_s": 11.0,
+          "end_s": 12.0,
+          "actual_w": 484.0712896413688,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 468.984082776285
+          },
+          "signed_errors_pct": {
+            "ops_only": -3.1167324292794563,
+            "buffer_pattern_known": -3.1167324292794563
+          }
+        },
+        {
+          "start_s": 12.0,
+          "end_s": 13.0,
+          "actual_w": 598.5725509434209,
+          "predicted_w": {
+            "ops_only": 581.3203867840066,
+            "buffer_pattern_known": 581.3203867840066
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.882217724856051,
+            "buffer_pattern_known": -2.882217724856051
+          }
+        },
+        {
+          "start_s": 13.0,
+          "end_s": 14.0,
+          "actual_w": 683.9942829577913,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 695.866224449772
+          },
+          "signed_errors_pct": {
+            "ops_only": 1.7356784680484294,
+            "buffer_pattern_known": 1.7356784680484294
+          }
+        },
+        {
+          "start_s": 14.0,
+          "end_s": 15.0,
+          "actual_w": 687.0978642047633,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 695.866224449772
+          },
+          "signed_errors_pct": {
+            "ops_only": 1.2761443022613728,
+            "buffer_pattern_known": 1.2761443022613728
+          }
+        }
+      ]
+    },
+    "1": {
+      "pattern": "rotate",
+      "actual_duration_s": 16.169713811,
+      "predicted_duration_s": {
+        "ops_only": 15.004149059196568,
+        "buffer_pattern_known": 16.18073808752646
+      },
+      "bins": [
+        {
+          "start_s": 0.0,
+          "end_s": 1.0,
+          "actual_w": 449.72414035788375,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": -8.64850386087852,
+            "buffer_pattern_known": -2.1159892123881585
+          }
+        },
+        {
+          "start_s": 1.0,
+          "end_s": 2.0,
+          "actual_w": 452.9625259671742,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": -9.301607271259805,
+            "buffer_pattern_known": -2.815795827156997
+          }
+        },
+        {
+          "start_s": 2.0,
+          "end_s": 3.0,
+          "actual_w": 451.7888285561445,
+          "predicted_w": {
+            "ops_only": 553.4263301923487,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": 22.49668323163807,
+            "buffer_pattern_known": -2.5633220127973533
+          }
+        },
+        {
+          "start_s": 3.0,
+          "end_s": 4.0,
+          "actual_w": 722.2578533956026,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 686.043331728051
+          },
+          "signed_errors_pct": {
+            "ops_only": -3.6540452723018313,
+            "buffer_pattern_known": -5.014071013183685
+          }
+        },
+        {
+          "start_s": 4.0,
+          "end_s": 5.0,
+          "actual_w": 714.5041269443415,
+          "predicted_w": {
+            "ops_only": 695.6404382786897,
+            "buffer_pattern_known": 692.9426489361632
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.6401091266364696,
+            "buffer_pattern_known": -3.017684180550273
+          }
+        },
+        {
+          "start_s": 5.0,
+          "end_s": 6.0,
+          "actual_w": 612.5627752271259,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 597.3231376168785
+          },
+          "signed_errors_pct": {
+            "ops_only": -23.439016906896583,
+            "buffer_pattern_known": -2.4878491195611585
+          }
+        },
+        {
+          "start_s": 6.0,
+          "end_s": 7.0,
+          "actual_w": 501.3022345035118,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 489.24573511068513
+          },
+          "signed_errors_pct": {
+            "ops_only": -6.446839751120315,
+            "buffer_pattern_known": -2.4050360367468437
+          }
+        },
+        {
+          "start_s": 7.0,
+          "end_s": 8.0,
+          "actual_w": 503.2701509584784,
+          "predicted_w": {
+            "ops_only": 440.02754967062583,
+            "buffer_pattern_known": 489.24573511068513
+          },
+          "signed_errors_pct": {
+            "ops_only": -12.566332648063261,
+            "buffer_pattern_known": -2.786657587596586
+          }
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 9.0,
+          "actual_w": 454.5234205057214,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 444.6395169374381
+          },
+          "signed_errors_pct": {
+            "ops_only": -9.613077746659682,
+            "buffer_pattern_known": -2.1745641967769402
+          }
+        },
+        {
+          "start_s": 9.0,
+          "end_s": 10.0,
+          "actual_w": 451.4846579990382,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": -9.004719554256779,
+            "buffer_pattern_known": -2.4976777697408803
+          }
+        },
+        {
+          "start_s": 10.0,
+          "end_s": 11.0,
+          "actual_w": 451.7988769253682,
+          "predicted_w": {
+            "ops_only": 468.87942568275673,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": 3.7805646781654323,
+            "buffer_pattern_known": -2.565489082629413
+          }
+        },
+        {
+          "start_s": 11.0,
+          "end_s": 12.0,
+          "actual_w": 496.4780567313003,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 483.47558035954336
+          },
+          "signed_errors_pct": {
+            "ops_only": -5.537802443078643,
+            "buffer_pattern_known": -2.6189428103554624
+          }
+        },
+        {
+          "start_s": 12.0,
+          "end_s": 13.0,
+          "actual_w": 501.3044665226366,
+          "predicted_w": {
+            "ops_only": 581.3203867840066,
+            "buffer_pattern_known": 489.24573511068513
+          },
+          "signed_errors_pct": {
+            "ops_only": 15.961541459307327,
+            "buffer_pattern_known": -2.405470570728885
+          }
+        },
+        {
+          "start_s": 13.0,
+          "end_s": 14.0,
+          "actual_w": 561.1578466270456,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 554.9466936450166
+          },
+          "signed_errors_pct": {
+            "ops_only": 24.00543423431012,
+            "buffer_pattern_known": -1.1068459648853612
+          }
+        },
+        {
+          "start_s": 14.0,
+          "end_s": 15.0,
+          "actual_w": 683.2728677259728,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 692.9426489361632
+          },
+          "signed_errors_pct": {
+            "ops_only": 1.8430933406900163,
+            "buffer_pattern_known": 1.4152151602876861
+          }
+        }
+      ]
+    },
+    "2": {
+      "pattern": "rotate",
+      "actual_duration_s": 16.175693649,
+      "predicted_duration_s": {
+        "ops_only": 15.004149059196568,
+        "buffer_pattern_known": 16.18073808752646
+      },
+      "bins": [
+        {
+          "start_s": 0.0,
+          "end_s": 1.0,
+          "actual_w": 437.4407011213772,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": -6.08333205790651,
+            "buffer_pattern_known": 0.6326171602080821
+          }
+        },
+        {
+          "start_s": 1.0,
+          "end_s": 2.0,
+          "actual_w": 446.63742779096594,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": -8.01717340446334,
+            "buffer_pattern_known": -1.4395125281729482
+          }
+        },
+        {
+          "start_s": 2.0,
+          "end_s": 3.0,
+          "actual_w": 448.18252383742026,
+          "predicted_w": {
+            "ops_only": 553.4263301923487,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": 23.482353897651297,
+            "buffer_pattern_known": -1.7792969049162388
+          }
+        },
+        {
+          "start_s": 3.0,
+          "end_s": 4.0,
+          "actual_w": 712.8509566949365,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 686.043331728051
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.382648446445601,
+            "buffer_pattern_known": -3.7606213073173578
+          }
+        },
+        {
+          "start_s": 4.0,
+          "end_s": 5.0,
+          "actual_w": 705.2400308549817,
+          "predicted_w": {
+            "ops_only": 695.6404382786897,
+            "buffer_pattern_known": 692.9426489361632
+          },
+          "signed_errors_pct": {
+            "ops_only": -1.3611808967585404,
+            "buffer_pattern_known": -1.7437158103334016
+          }
+        },
+        {
+          "start_s": 5.0,
+          "end_s": 6.0,
+          "actual_w": 611.5276130938738,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 597.3231376168785
+          },
+          "signed_errors_pct": {
+            "ops_only": -23.309418457234464,
+            "buffer_pattern_known": -2.322785622897916
+          }
+        },
+        {
+          "start_s": 6.0,
+          "end_s": 7.0,
+          "actual_w": 493.71144261687624,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 489.24573511068513
+          },
+          "signed_errors_pct": {
+            "ops_only": -5.008463994580714,
+            "buffer_pattern_known": -0.9045177244669467
+          }
+        },
+        {
+          "start_s": 7.0,
+          "end_s": 8.0,
+          "actual_w": 494.765526829802,
+          "predicted_w": {
+            "ops_only": 440.02754967062583,
+            "buffer_pattern_known": 489.24573511068513
+          },
+          "signed_errors_pct": {
+            "ops_only": -11.063417758692374,
+            "buffer_pattern_known": -1.1156378971034608
+          }
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 9.0,
+          "actual_w": 447.83478226033554,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 444.6395169374381
+          },
+          "signed_errors_pct": {
+            "ops_only": -8.2631034949613,
+            "buffer_pattern_known": -0.7134919951438667
+          }
+        },
+        {
+          "start_s": 9.0,
+          "end_s": 10.0,
+          "actual_w": 444.1184048766771,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": -7.495450266284564,
+            "buffer_pattern_known": -0.8804811445176197
+          }
+        },
+        {
+          "start_s": 10.0,
+          "end_s": 11.0,
+          "actual_w": 444.80707774523785,
+          "predicted_w": {
+            "ops_only": 468.87942568275673,
+            "buffer_pattern_known": 440.20802606240557
+          },
+          "signed_errors_pct": {
+            "ops_only": 5.411862612336016,
+            "buffer_pattern_known": -1.0339430087635382
+          }
+        },
+        {
+          "start_s": 11.0,
+          "end_s": 12.0,
+          "actual_w": 489.1669557423411,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 483.47558035954336
+          },
+          "signed_errors_pct": {
+            "ops_only": -4.125968185121442,
+            "buffer_pattern_known": -1.1634832067020429
+          }
+        },
+        {
+          "start_s": 12.0,
+          "end_s": 13.0,
+          "actual_w": 495.7481844142195,
+          "predicted_w": {
+            "ops_only": 581.3203867840066,
+            "buffer_pattern_known": 489.24573511068513
+          },
+          "signed_errors_pct": {
+            "ops_only": 17.261223552618745,
+            "buffer_pattern_known": -1.3116435940592974
+          }
+        },
+        {
+          "start_s": 13.0,
+          "end_s": 14.0,
+          "actual_w": 544.263856893703,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 554.9466936450166
+          },
+          "signed_errors_pct": {
+            "ops_only": 27.854571938933216,
+            "buffer_pattern_known": 1.9628047345058297
+          }
+        },
+        {
+          "start_s": 14.0,
+          "end_s": 15.0,
+          "actual_w": 673.1371969144363,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 692.9426489361632
+          },
+          "signed_errors_pct": {
+            "ops_only": 3.3765817190792857,
+            "buffer_pattern_known": 2.942260821792675
+          }
+        }
+      ]
+    },
+    "3": {
+      "pattern": "reuse",
+      "actual_duration_s": 15.01986973,
+      "predicted_duration_s": {
+        "ops_only": 15.004149059196568,
+        "buffer_pattern_known": 15.004149059196568
+      },
+      "bins": [
+        {
+          "start_s": 0.0,
+          "end_s": 1.0,
+          "actual_w": 411.0849849227846,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -0.062092807185132326,
+            "buffer_pattern_known": -0.062092807185132326
+          }
+        },
+        {
+          "start_s": 1.0,
+          "end_s": 2.0,
+          "actual_w": 417.6672580514958,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -1.637075256428966,
+            "buffer_pattern_known": -1.637075256428966
+          }
+        },
+        {
+          "start_s": 2.0,
+          "end_s": 3.0,
+          "actual_w": 551.2422924893433,
+          "predicted_w": {
+            "ops_only": 553.4263301923487,
+            "buffer_pattern_known": 553.4263301923487
+          },
+          "signed_errors_pct": {
+            "ops_only": 0.3962028553982311,
+            "buffer_pattern_known": 0.3962028553982311
+          }
+        },
+        {
+          "start_s": 3.0,
+          "end_s": 4.0,
+          "actual_w": 669.6947996502118,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 695.866224449772
+          },
+          "signed_errors_pct": {
+            "ops_only": 3.9079629725704335,
+            "buffer_pattern_known": 3.9079629725704335
+          }
+        },
+        {
+          "start_s": 4.0,
+          "end_s": 5.0,
+          "actual_w": 672.6988950941038,
+          "predicted_w": {
+            "ops_only": 695.6404382786897,
+            "buffer_pattern_known": 695.6404382786897
+          },
+          "signed_errors_pct": {
+            "ops_only": 3.4103732519698227,
+            "buffer_pattern_known": 3.4103732519698227
+          }
+        },
+        {
+          "start_s": 5.0,
+          "end_s": 6.0,
+          "actual_w": 472.3344392934421,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 468.984082776285
+          },
+          "signed_errors_pct": {
+            "ops_only": -0.7093187026905867,
+            "buffer_pattern_known": -0.7093187026905867
+          }
+        },
+        {
+          "start_s": 6.0,
+          "end_s": 7.0,
+          "actual_w": 481.9637656538996,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 468.984082776285
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.6930827175367766,
+            "buffer_pattern_known": -2.6930827175367766
+          }
+        },
+        {
+          "start_s": 7.0,
+          "end_s": 8.0,
+          "actual_w": 458.0819608201441,
+          "predicted_w": {
+            "ops_only": 440.02754967062583,
+            "buffer_pattern_known": 440.02754967062583
+          },
+          "signed_errors_pct": {
+            "ops_only": -3.9413058565314185,
+            "buffer_pattern_known": -3.9413058565314185
+          }
+        },
+        {
+          "start_s": 8.0,
+          "end_s": 9.0,
+          "actual_w": 417.6468162346354,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -1.6322608610707334,
+            "buffer_pattern_known": -1.6322608610707334
+          }
+        },
+        {
+          "start_s": 9.0,
+          "end_s": 10.0,
+          "actual_w": 418.72385965893386,
+          "predicted_w": {
+            "ops_only": 410.82973071572945,
+            "buffer_pattern_known": 410.82973071572945
+          },
+          "signed_errors_pct": {
+            "ops_only": -1.8852828089697238,
+            "buffer_pattern_known": -1.8852828089697238
+          }
+        },
+        {
+          "start_s": 10.0,
+          "end_s": 11.0,
+          "actual_w": 477.10151736944505,
+          "predicted_w": {
+            "ops_only": 468.87942568275673,
+            "buffer_pattern_known": 468.87942568275673
+          },
+          "signed_errors_pct": {
+            "ops_only": -1.7233421792539616,
+            "buffer_pattern_known": -1.7233421792539616
+          }
+        },
+        {
+          "start_s": 11.0,
+          "end_s": 12.0,
+          "actual_w": 481.3553337187963,
+          "predicted_w": {
+            "ops_only": 468.984082776285,
+            "buffer_pattern_known": 468.984082776285
+          },
+          "signed_errors_pct": {
+            "ops_only": -2.5700870180319857,
+            "buffer_pattern_known": -2.5700870180319857
+          }
+        },
+        {
+          "start_s": 12.0,
+          "end_s": 13.0,
+          "actual_w": 588.7958139778158,
+          "predicted_w": {
+            "ops_only": 581.3203867840066,
+            "buffer_pattern_known": 581.3203867840066
+          },
+          "signed_errors_pct": {
+            "ops_only": -1.2696128294979458,
+            "buffer_pattern_known": -1.2696128294979458
+          }
+        },
+        {
+          "start_s": 13.0,
+          "end_s": 14.0,
+          "actual_w": 668.0913814774624,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 695.866224449772
+          },
+          "signed_errors_pct": {
+            "ops_only": 4.157341905965972,
+            "buffer_pattern_known": 4.157341905965972
+          }
+        },
+        {
+          "start_s": 14.0,
+          "end_s": 15.0,
+          "actual_w": 673.6747626176335,
+          "predicted_w": {
+            "ops_only": 695.866224449772,
+            "buffer_pattern_known": 695.866224449772
+          },
+          "signed_errors_pct": {
+            "ops_only": 3.2940913128333804,
+            "buffer_pattern_known": 3.2940913128333804
+          }
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "reuse": {
+      "ops_only": {
+        "mape_pct": 2.337665880859492,
+        "worst_abs_pct": 4.157341905965972,
+        "within_2_pct": 12,
+        "bins": 30
+      },
+      "buffer_pattern_known": {
+        "mape_pct": 2.337665880859492,
+        "worst_abs_pct": 4.157341905965972,
+        "within_2_pct": 12,
+        "bins": 30
+      }
+    },
+    "rotate": {
+      "ops_only": {
+        "mape_pct": 10.447870740277676,
+        "worst_abs_pct": 27.854571938933216,
+        "within_2_pct": 2,
+        "bins": 30
+      },
+      "buffer_pattern_known": {
+        "mape_pct": 2.0565808002095634,
+        "worst_abs_pct": 5.014071013183685,
+        "within_2_pct": 14,
+        "bins": 30
+      }
+    }
+  },
+  "phase_comparisons": {
+    "norm": {
+      "measured_board_w": {
+        "reuse": 420.66726150593354,
+        "rotate": 449.1759181742723
+      },
+      "measurement_ranges_w": {
+        "reuse": [
+          420.2292153371498,
+          422.7394736415552
+        ],
+        "rotate": [
+          447.0123664976555,
+          451.0191510898246
+        ]
+      },
+      "contrast_w": 28.508656668338745,
+      "minimax_relative_error_pct": 3.277447858914044,
+      "minimax_from_closest_repeats_pct": 2.7907837311635006
+    },
+    "gemm": {
+      "measured_board_w": {
+        "reuse": 695.0643427767741,
+        "rotate": 694.7697924623005
+      },
+      "measurement_ranges_w": {
+        "reuse": [
+          693.6438517428181,
+          696.7981744690933
+        ],
+        "rotate": [
+          690.4849200203267,
+          695.7589262084056
+        ]
+      },
+      "contrast_w": 0.29455031447355395,
+      "minimax_relative_error_pct": 0.021193199030392674,
+      "minimax_from_closest_repeats_pct": 0.0
+    },
+    "attention": {
+      "measured_board_w": {
+        "reuse": 482.87553713477314,
+        "rotate": 498.28926405455826
+      },
+      "measurement_ranges_w": {
+        "reuse": [
+          478.8744439781133,
+          486.1120000901248
+        ],
+        "rotate": [
+          497.4418687248352,
+          498.45773689335886
+        ]
+      },
+      "contrast_w": 15.41372691978512,
+      "minimax_relative_error_pct": 1.5709620749848725,
+      "minimax_from_closest_repeats_pct": 1.1519316830466297
+    }
+  }
+}

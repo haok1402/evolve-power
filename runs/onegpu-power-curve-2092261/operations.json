@@ -1,0 +1,26 @@
+[
+  {
+    "op": "norm",
+    "calls": 281856
+  },
+  {
+    "op": "gemm",
+    "calls": 11776
+  },
+  {
+    "op": "attention",
+    "calls": 24704
+  },
+  {
+    "op": "norm",
+    "calls": 281856
+  },
+  {
+    "op": "attention",
+    "calls": 24704
+  },
+  {
+    "op": "gemm",
+    "calls": 11776
+  }
+]

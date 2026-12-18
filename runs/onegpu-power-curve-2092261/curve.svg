@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="493" viewBox="0 0 910 493">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#253746">
+<text x="35" y="32" font-size="21" text-anchor="start" font-weight="bold">One H200, identical operations and input values</text>
+<text x="35" y="52" font-size="13" text-anchor="start" font-weight="normal">Average board power (W) in one-second bins</text>
+<line x1="83" y1="74" x2="108" y2="74" stroke="#172f48" stroke-width="2" stroke-dasharray=""/>
+<text x="114" y="78" font-size="12" text-anchor="start" font-weight="normal">Measured</text>
+<line x1="269" y1="74" x2="294" y2="74" stroke="#bd550b" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="300" y="78" font-size="12" text-anchor="start" font-weight="normal">Operator-only forecast</text>
+<line x1="455" y1="74" x2="480" y2="74" stroke="#00806e" stroke-width="2" stroke-dasharray="2 3"/>
+<text x="486" y="78" font-size="12" text-anchor="start" font-weight="normal">Buffer-aware forecast</text>
+<text x="83" y="105" font-size="14" text-anchor="start" font-weight="bold">Reuse one set of buffers</text>
+<line x1="83" y1="266.0" x2="875" y2="266.0" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="270.0" font-size="11" text-anchor="end" font-weight="normal">400</text>
+<line x1="83" y1="244.43" x2="875" y2="244.43" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="248.43" font-size="11" text-anchor="end" font-weight="normal">450</text>
+<line x1="83" y1="222.86" x2="875" y2="222.86" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="226.86" font-size="11" text-anchor="end" font-weight="normal">500</text>
+<line x1="83" y1="201.29" x2="875" y2="201.29" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="205.29" font-size="11" text-anchor="end" font-weight="normal">550</text>
+<line x1="83" y1="179.71" x2="875" y2="179.71" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="183.71" font-size="11" text-anchor="end" font-weight="normal">600</text>
+<line x1="83" y1="158.14" x2="875" y2="158.14" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="162.14" font-size="11" text-anchor="end" font-weight="normal">650</text>
+<line x1="83" y1="136.57" x2="875" y2="136.57" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="140.57" font-size="11" text-anchor="end" font-weight="normal">700</text>
+<line x1="83" y1="115.0" x2="875" y2="115.0" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="119.0" font-size="11" text-anchor="end" font-weight="normal">750</text>
+<line x1="83" y1="115" x2="83" y2="266" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="83" y1="266" x2="875" y2="266" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="83.0" y1="266" x2="83.0" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="188.6" y1="266" x2="188.6" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="294.2" y1="266" x2="294.2" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="399.8" y1="266" x2="399.8" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="505.4" y1="266" x2="505.4" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="611.0" y1="266" x2="611.0" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="716.6" y1="266" x2="716.6" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="822.2" y1="266" x2="822.2" y2="270" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<polyline points="83.0,256.77 135.8,256.77 135.8,256.5 188.6,256.5 188.6,194.03 241.4,194.03 241.4,143.47 294.2,143.47 294.2,142.26 347.0,142.26 347.0,231.62 399.8,231.62 399.8,231.08 452.6,231.08 452.6,240.88 505.4,240.88 505.4,256.49 558.2,256.49 558.2,255.92 611.0,255.92 611.0,230.07 663.8,230.07 663.8,229.73 716.6,229.73 716.6,180.33 769.4,180.33 769.4,143.48 822.2,143.48 822.2,142.14 875.0,142.14" fill="none" stroke="#172f48" stroke-width="2.1" stroke-dasharray=""/>
+<polyline points="83.0,261.33 135.8,261.33 135.8,261.33 188.6,261.33 188.6,199.81 241.4,199.81 241.4,138.35 294.2,138.35 294.2,138.45 347.0,138.45 347.0,236.24 399.8,236.24 399.8,236.24 452.6,236.24 452.6,248.73 505.4,248.73 505.4,261.33 558.2,261.33 558.2,261.33 611.0,261.33 611.0,236.28 663.8,236.28 663.8,236.24 716.6,236.24 716.6,187.77 769.4,187.77 769.4,138.35 822.2,138.35 822.2,138.35 875.0,138.35" fill="none" stroke="#bd550b" stroke-width="2.1" stroke-dasharray="8 4"/>
+<text x="83" y="295" font-size="14" text-anchor="start" font-weight="bold">Rotate eight identical copies</text>
+<line x1="83" y1="456.0" x2="875" y2="456.0" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="460.0" font-size="11" text-anchor="end" font-weight="normal">400</text>
+<line x1="83" y1="434.43" x2="875" y2="434.43" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="438.43" font-size="11" text-anchor="end" font-weight="normal">450</text>
+<line x1="83" y1="412.86" x2="875" y2="412.86" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="416.86" font-size="11" text-anchor="end" font-weight="normal">500</text>
+<line x1="83" y1="391.29" x2="875" y2="391.29" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="395.29" font-size="11" text-anchor="end" font-weight="normal">550</text>
+<line x1="83" y1="369.71" x2="875" y2="369.71" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="373.71" font-size="11" text-anchor="end" font-weight="normal">600</text>
+<line x1="83" y1="348.14" x2="875" y2="348.14" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="352.14" font-size="11" text-anchor="end" font-weight="normal">650</text>
+<line x1="83" y1="326.57" x2="875" y2="326.57" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="330.57" font-size="11" text-anchor="end" font-weight="normal">700</text>
+<line x1="83" y1="305.0" x2="875" y2="305.0" stroke="#e3e9ed" stroke-width="1" stroke-dasharray=""/>
+<text x="73" y="309.0" font-size="11" text-anchor="end" font-weight="normal">750</text>
+<line x1="83" y1="305" x2="83" y2="456" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="83" y1="456" x2="875" y2="456" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<line x1="83.0" y1="456" x2="83.0" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="83.0" y="472" font-size="11" text-anchor="middle" font-weight="normal">0</text>
+<line x1="188.6" y1="456" x2="188.6" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="188.6" y="472" font-size="11" text-anchor="middle" font-weight="normal">2</text>
+<line x1="294.2" y1="456" x2="294.2" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="294.2" y="472" font-size="11" text-anchor="middle" font-weight="normal">4</text>
+<line x1="399.8" y1="456" x2="399.8" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="399.8" y="472" font-size="11" text-anchor="middle" font-weight="normal">6</text>
+<line x1="505.4" y1="456" x2="505.4" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="505.4" y="472" font-size="11" text-anchor="middle" font-weight="normal">8</text>
+<line x1="611.0" y1="456" x2="611.0" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="611.0" y="472" font-size="11" text-anchor="middle" font-weight="normal">10</text>
+<line x1="716.6" y1="456" x2="716.6" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="716.6" y="472" font-size="11" text-anchor="middle" font-weight="normal">12</text>
+<line x1="822.2" y1="456" x2="822.2" y2="460" stroke="#adb8c0" stroke-width="1" stroke-dasharray=""/>
+<text x="822.2" y="472" font-size="11" text-anchor="middle" font-weight="normal">14</text>
+<polyline points="83.0,434.55 135.8,434.55 135.8,433.15 188.6,433.15 188.6,433.66 241.4,433.66 241.4,316.97 294.2,316.97 294.2,320.31 347.0,320.31 347.0,364.29 399.8,364.29 399.8,412.3 452.6,412.3 452.6,411.45 505.4,411.45 505.4,432.48 558.2,432.48 558.2,433.79 611.0,433.79 611.0,433.65 663.8,433.65 663.8,414.38 716.6,414.38 716.6,412.29 769.4,412.29 769.4,386.47 822.2,386.47 822.2,333.79 875.0,333.79" fill="none" stroke="#172f48" stroke-width="2.1" stroke-dasharray=""/>
+<polyline points="83.0,451.33 135.8,451.33 135.8,451.33 188.6,451.33 188.6,389.81 241.4,389.81 241.4,328.35 294.2,328.35 294.2,328.45 347.0,328.45 347.0,426.24 399.8,426.24 399.8,426.24 452.6,426.24 452.6,438.73 505.4,438.73 505.4,451.33 558.2,451.33 558.2,451.33 611.0,451.33 611.0,426.28 663.8,426.28 663.8,426.24 716.6,426.24 716.6,377.77 769.4,377.77 769.4,328.35 822.2,328.35 822.2,328.35 875.0,328.35" fill="none" stroke="#bd550b" stroke-width="2.1" stroke-dasharray="8 4"/>
+<polyline points="83.0,438.65 135.8,438.65 135.8,438.65 188.6,438.65 188.6,438.65 241.4,438.65 241.4,332.59 294.2,332.59 294.2,329.62 347.0,329.62 347.0,370.87 399.8,370.87 399.8,417.5 452.6,417.5 452.6,417.5 505.4,417.5 505.4,436.74 558.2,436.74 558.2,438.65 611.0,438.65 611.0,438.65 663.8,438.65 663.8,419.99 716.6,419.99 716.6,417.5 769.4,417.5 769.4,389.15 822.2,389.15 822.2,329.62 875.0,329.62" fill="none" stroke="#00806e" stroke-width="2.1" stroke-dasharray="2 3"/>
+<text x="480" y="485" font-size="13" text-anchor="middle" font-weight="normal">Elapsed time (seconds)</text>
+</g></svg>

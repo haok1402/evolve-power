@@ -7,7 +7,7 @@ import math
 import os
 from pathlib import Path
 import socket
-from statistics import linear_regression, mean, median
+from statistics import mean, median
 import time
 
 import torch
@@ -18,7 +18,7 @@ from gpu_clock import Clock
 from power_budget import compose, transformer_schedule
 from predict import read_json
 from replay import Replay, write_rows
-from telemetry import Telemetry
+from telemetry import Telemetry, energy_slope
 
 
 def random(shape, scale=1.0):
@@ -98,17 +98,6 @@ class PowerTelemetry(Telemetry):
 
 def save(path, data):
     path.write_text(json.dumps(data, indent=2) + "\n")
-
-
-def energy_slope(samples):
-    usable = [row for row in samples if row["energy_j"] is not None]
-    if len(usable) < 8:
-        raise RuntimeError("Fewer than eight NVML cumulative energy samples in the measurement window")
-    epoch, offset = usable[0]["host_ns"], usable[0]["energy_j"]
-    return linear_regression(
-        [(row["host_ns"] - epoch) * 1e-9 for row in usable],
-        [row["energy_j"] - offset for row in usable],
-    ).slope
 
 
 def idle_reference(telemetry):

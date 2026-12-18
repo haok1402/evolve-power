@@ -2,6 +2,7 @@
 
 import ctypes as C
 import csv
+from statistics import linear_regression
 import threading
 import time
 
@@ -57,3 +58,14 @@ class Telemetry:
         self.stop.set()
         self.thread.join()
         self.call("nvmlShutdown")
+
+
+def energy_slope(samples):
+    usable = [row for row in samples if row["energy_j"] is not None]
+    if len(usable) < 8:
+        raise RuntimeError("Fewer than eight NVML cumulative energy samples in the measurement window")
+    epoch, offset = usable[0]["host_ns"], usable[0]["energy_j"]
+    return linear_regression(
+        [(row["host_ns"] - epoch) * 1e-9 for row in usable],
+        [row["energy_j"] - offset for row in usable],
+    ).slope

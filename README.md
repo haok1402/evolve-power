@@ -103,3 +103,7 @@ H200s.
 
 The [ring power model study](RING-POWER-MODEL.md) scores shape and layout
 interpolation against short replay on unseen sequence lengths.
+
+The [one-GPU power curve test](ONE-GPU-POWER-CURVE.md) holds the operator
+sequence fixed and changes buffer reuse to measure the uncertainty in an
+operator-only forecast.
