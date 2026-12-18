@@ -100,3 +100,6 @@ schedules. The power-budget CLI accepts new mixtures of profiled operations.
 The [ring-attention follow-up](RING-ATTENTION-POWER.md) compares preloaded
 K/V, a serialized NCCL exchange, overlapped exchange, and AllGather on two
 H200s.
+
+The [ring power model study](RING-POWER-MODEL.md) scores shape and layout
+interpolation against short replay on unseen sequence lengths.
